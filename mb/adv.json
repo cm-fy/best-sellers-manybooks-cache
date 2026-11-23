@@ -249,15 +249,6 @@
   },
   {
     "rank": "27",
-    "title": "Gulliver's Travels",
-    "authors": "Jonathan Swift",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6763.jpg",
-    "source_url": "https://manybooks.net/titles/swiftjonetext97gltrv10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "28",
     "title": "The Thirty-Nine Steps",
     "authors": "John Buchan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1285.jpg",
@@ -266,7 +257,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "28",
     "title": "Robinson Crusoe",
     "authors": "Daniel Defoe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2118.jpg",
@@ -275,7 +266,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "29",
     "title": "The Man in the Iron Mask",
     "authors": "Alexandre Dumas",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3354.jpg",
@@ -284,11 +275,20 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "30",
     "title": "Around the World in 80 Days",
     "authors": "Jules Verne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7151.jpg",
     "source_url": "https://manybooks.net/titles/vernejuletext9480day11.html",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "31",
+    "title": "The Curse of Capistrano",
+    "authors": "Harrington Strong",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-16521.jpg",
+    "source_url": "https://manybooks.net/titles/mcculleyjother07Curse_of_Capistrano.html",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }
