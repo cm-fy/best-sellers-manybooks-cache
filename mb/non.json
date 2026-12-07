@@ -15,20 +15,6 @@
   },
   {
     "rank": "2",
-    "title": "The Communist Manifesto",
-    "authors": "Karl Marx / Frederick Engels",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4741.jpg",
-    "source_url": "https://manybooks.net/titles/marxengelsetext93manif12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "One of the world's most influential political manuscripts. Commissioned by the Communist League and written by communist theorists Karl Marx and Friedrich Engels, it laid out the League's purposes and program. It presents an analytical approach to the class struggle (historical and present) and the problems of capitalism, rather than a prediction of communism's potential future forms.--Wikipedia",
-    "excerpt": "we find almost everywhere a complicated arrangement of society into various orders, a manifold gradation of social rank. In ancient Rome we have patricians, knights, plebeians, slaves; in the Middle Ages, feudal lords, vassals, guild-masters, journeymen, apprentices, serfs; in almost all of these classes, again, subordinate gradations.\n\nThe modern bourgeois society that has sprouted from the ruins of feudal society has not done away with class antagonisms. It has but established new classes, new conditions of oppression, new forms of struggle in place of the old ones. Our epoch, the epoch of the bourgeoisie, possesses, however, this distinctive feature: it has simplified the class antagonisms: Society as a whole is more and more splitting up into two great hostile camps, into two great classes, directly facing each other: Bourgeoisie and Proletariat.\n\nFrom the serfs of the Middle Ages sprang the chartered burghers of the earliest towns. From these burgesses the first elements of the bourgeoisie we",
-    "published": 1888,
-    "pages": 43,
-    "downloads": 216953
-  },
-  {
-    "rank": "3",
     "title": "The Age of Reason",
     "authors": "D. J. Medley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5421.jpg",
@@ -42,7 +28,7 @@
     "downloads": 134182
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "How to Use Your Mind",
     "authors": "Harry Dexter Kitson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7949.jpg",
@@ -56,7 +42,7 @@
     "downloads": 108895
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "Oliver Twist",
     "authors": "Charles Dickens",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-2199.jpg",
@@ -70,7 +56,7 @@
     "downloads": 71235
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "10,000 Dreams Interpreted",
     "authors": "Gustavus Hindman Miller",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4941.jpg",
@@ -84,7 +70,7 @@
     "downloads": 64232
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "An Inquiry into the Nature and Causes of the Wealth of…",
     "authors": "Adam Smith / Germain Garnier",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6487.jpg",
@@ -98,7 +84,7 @@
     "downloads": 61335
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "The Power of Concentration",
     "authors": "Theron Q. Dumont",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2388.jpg",
@@ -112,16 +98,21 @@
     "downloads": 65536
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "'Oh, Well, You Know How Women Are!' AND 'Isn't That Ju…",
     "authors": "Irvin S. Cobb / Mary Roberts Rinehart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19691.jpg",
     "source_url": "https://manybooks.net/titles/cobbirvi2425924259-8.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "'Oh, Well, You Know How Women Are!' by Cobb; 'Isn't That Just Like a Man!' by Rinehart.",
+    "excerpt": "managers of big city shops once lifted the rule prescribing certain modes for their female working staffs--if they should give their women clerks a free hand in choosing their own wardrobes for store hours--well, you know how women are!\n\nNevertheless and to the contrary notwithstanding, I will admit while I am on this phase of my topic that there likewise is something to be said in dispraise of my own sex too. In the other--and better half of this literary double sketch-team act, my admired and talented friend, Mrs. Mary Roberts Rinehart, cites chapter and verse to prove the unaccountable vagaries of some men in the matter of dress. There she made but one mistake--a mistake of under-estimation. She mentioned specifically some men; she should have included all men.\n\nThe only imaginable reason why any rational he-biped of adult age clings to the habiliments ordained for him by the custom and the tailors of this generation, is because he is used to them. A man can stand anything once he gets used to",
+    "published": 1920,
+    "pages": 39,
+    "downloads": 57960
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "Gulliver's Travels",
     "authors": "Jonathan Swift",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6763.jpg",
@@ -130,7 +121,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "Relativity - The Special and General Theory",
     "authors": "Albert Einstein",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-2473.jpg",
@@ -139,7 +130,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "Beyond Good and Evil",
     "authors": "Friedrich Wilhelm Nietzsche",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5306.jpg",
@@ -148,7 +139,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Flatland (illustrated version)",
     "authors": "Edwin A. Abbott",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-438.jpg",
@@ -157,7 +148,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "The 2008 CIA World Factbook",
     "authors": "United States. Central Intelligence Agency",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24527.jpg",
@@ -166,7 +157,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "Hacker Crackdown",
     "authors": "Bruce Sterling",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6617.jpg",
@@ -175,7 +166,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "The Rights of Man",
     "authors": "Thomas Paine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5424.jpg",
@@ -184,7 +175,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "365 Foreign Dishes",
     "authors": "Unknown",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11098.jpg",
@@ -193,7 +184,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "Self Help",
     "authors": "Samuel Smiles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6485.jpg",
@@ -202,7 +193,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "Whose Body?",
     "authors": "Dorothy L. Sayers",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-16116.jpg",
@@ -211,7 +202,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "Gitanjali",
     "authors": "Rabindranath Tagore",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-65541.jpg",
@@ -220,7 +211,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "Amusements in Mathematics",
     "authors": "Henry Ernest Dudeney",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11606.jpg",
@@ -229,7 +220,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "Approaching Zero",
     "authors": "Paul Mungo",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22524.jpg",
@@ -238,7 +229,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Humility",
     "authors": "Andrew Murray",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-20080.jpg",
@@ -247,7 +238,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "From Darkness To Light",
     "authors": "Danielle Anderson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Light_20and_20color_20enhanced_2021.jpg",
@@ -256,7 +247,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "24",
     "title": "Love for a Deaf Rebel",
     "authors": "Derrick King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Love_20for_20a_20Deaf_20Rebel_20eBook_20Edition.jpg",
@@ -265,7 +256,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "25",
     "title": "Breadcrumbs: A Collection of Spiritual and Philosophic…",
     "authors": "Francis J. Shaw",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/bread.jpg",
@@ -274,7 +265,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "26",
     "title": "Hold that Thought",
     "authors": "Dave Mason / Chana Mason",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/hold.jpg",
@@ -283,7 +274,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "27",
     "title": "Cozy Mysteries Cookbook",
     "authors": "Hope Callaghan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Cook_20Book.jpg",
@@ -292,7 +283,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "28",
     "title": "Gulliver's Travels",
     "authors": "Jonathan Swift",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6763.jpg",

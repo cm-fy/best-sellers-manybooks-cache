@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:40:44.952423+00:00",
+  "generated_at": "2026-12-07T12:23:20.816785+00:00",
   "source": "https://manybooks.net/categories",
   "lists": [
     {
@@ -294,7 +294,7 @@
       "slug": "non",
       "label": "Non-fiction",
       "code": "NON",
-      "count": 29,
+      "count": 28,
       "status": "ok",
       "error": ""
     },
@@ -326,7 +326,7 @@
       "slug": "phi",
       "label": "Philosophy",
       "code": "PHI",
-      "count": 24,
+      "count": 23,
       "status": "ok",
       "error": ""
     },

@@ -1,20 +1,6 @@
 [
   {
     "rank": "1",
-    "title": "The Communist Manifesto",
-    "authors": "Karl Marx / Frederick Engels",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4741.jpg",
-    "source_url": "https://manybooks.net/titles/marxengelsetext93manif12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "One of the world's most influential political manuscripts. Commissioned by the Communist League and written by communist theorists Karl Marx and Friedrich Engels, it laid out the League's purposes and program. It presents an analytical approach to the class struggle (historical and present) and the problems of capitalism, rather than a prediction of communism's potential future forms.--Wikipedia",
-    "excerpt": "we find almost everywhere a complicated arrangement of society into various orders, a manifold gradation of social rank. In ancient Rome we have patricians, knights, plebeians, slaves; in the Middle Ages, feudal lords, vassals, guild-masters, journeymen, apprentices, serfs; in almost all of these classes, again, subordinate gradations.\n\nThe modern bourgeois society that has sprouted from the ruins of feudal society has not done away with class antagonisms. It has but established new classes, new conditions of oppression, new forms of struggle in place of the old ones. Our epoch, the epoch of the bourgeoisie, possesses, however, this distinctive feature: it has simplified the class antagonisms: Society as a whole is more and more splitting up into two great hostile camps, into two great classes, directly facing each other: Bourgeoisie and Proletariat.\n\nFrom the serfs of the Middle Ages sprang the chartered burghers of the earliest towns. From these burgesses the first elements of the bourgeoisie we",
-    "published": 1888,
-    "pages": 43,
-    "downloads": 216953
-  },
-  {
-    "rank": "2",
     "title": "The Kama Sutra of Vatsayayana",
     "authors": "Sir Richard Francis Burton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-9609.jpg",
@@ -28,7 +14,7 @@
     "downloads": 175139
   },
   {
-    "rank": "3",
+    "rank": "2",
     "title": "The Age of Reason",
     "authors": "D. J. Medley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5421.jpg",
@@ -42,7 +28,7 @@
     "downloads": 134182
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Siddhartha",
     "authors": "Herman Hesse",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3520.jpg",
@@ -56,7 +42,7 @@
     "downloads": 134461
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "The Sense of Beauty",
     "authors": "George Santayana",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-22302.jpg",
@@ -65,7 +51,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "Palmistry for All",
     "authors": "Cheiro",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15945.jpg",
@@ -74,7 +60,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "The Analysis of Mind",
     "authors": "Bertrand Russell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6031.jpg",
@@ -83,7 +69,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "Meditations",
     "authors": "Emperor of Rome Marcus Aurelius",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-692.jpg",
@@ -92,7 +78,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "The Bhagavad-Gita",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-43.jpg",
@@ -101,7 +87,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "Analyzing Character",
     "authors": "Arthur Newcomb / Katherine M. H. Blackford",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-10625.jpg",
@@ -110,7 +96,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "The Prince",
     "authors": "Niccolò Machiavelli",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4652.jpg",
@@ -119,7 +105,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "The Pilgrim's Progress",
     "authors": "John Bunyan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1338.jpg",
@@ -128,7 +114,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Etiquette",
     "authors": "Emily Post",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12105.jpg",
@@ -137,7 +123,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "How to Analyze People on Sight",
     "authors": "Elsie Lincoln Benedict / Ralph Paine Benedict",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-25948.jpg",
@@ -146,7 +132,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "The Power of Concentration",
     "authors": "Theron Q. Dumont",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2388.jpg",
@@ -155,7 +141,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "Dream Psychology",
     "authors": "Sigmund Freud",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-10112.jpg",
@@ -164,7 +150,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "Applied Psychology: Driving Power of Thought",
     "authors": "Warren Hilton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28376.jpg",
@@ -173,7 +159,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "The Bible",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-44.jpg",
@@ -182,7 +168,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "Applied Psychology: Making Your Own World",
     "authors": "Warren Hilton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-23743.jpg",
@@ -191,7 +177,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "Beyond Good and Evil",
     "authors": "Friedrich Wilhelm Nietzsche",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5306.jpg",
@@ -200,7 +186,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "Complete Hypnotism, Mesmerism, Mind-Reading and Spritu…",
     "authors": "A. Alpheus",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14760.jpg",
@@ -209,7 +195,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "The Book of Business Etiquette",
     "authors": "Nella Braddy Henney",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18535.jpg",
@@ -218,7 +204,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Hymns and Hymnwriters of Denmark",
     "authors": "Jens Christian Aaberg",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24959.jpg",
@@ -227,7 +213,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "Siddhartha",
     "authors": "Herman Hesse",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3520.jpg",
