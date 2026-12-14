@@ -1,74 +1,20 @@
 [
   {
     "rank": "1",
-    "title": "Emma",
-    "authors": "Jane Austen",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-693.jpg",
-    "source_url": "https://manybooks.net/titles/austenjaetext94emma11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The main character, Emma Woodhouse, is described in the opening paragraph as ''handsome, clever, and rich'' but is also rather spoiled. As a result of the recent marriage of her former governess, Emma prides herself on her ability to matchmake, and proceeds to take under her wing an illegitimate orphan, Harriet Smith, whom she hopes to marry off to the vicar, Mr Elton. So confident is she that she persuades Harriet to reject a proposal from a young farmer who is a much more suitable partner for the girl.",
-    "excerpt": "sly.\"\n\n\"Only one more, papa; only for Mr. Elton. Poor Mr. Elton! You like Mr. Elton, papa,--I must look about for a wife for him. There is nobody in Highbury who deserves him--and he has been here a whole year, and has fitted up his house so comfortably, that it would be a shame to have him single any longer--and I thought when he was joining their hands to-day, he looked so very much as if he would like to have the same kind office done for him! I think very well of Mr. Elton, and this is the only way I have of doing him a service.\"\n\n\"Mr. Elton is a very pretty young man, to be sure, and a very good young man, and I have a great regard for him. But if you want to shew him any attention, my dear, ask him to come and dine with us some day. That will be a much better thing. I dare say Mr. Knightley will be so kind as to meet him.\"\n\n\"With a great deal of pleasure, sir, at any time,\" said Mr. Knightley, laughing, \"and I agree with you entirely, that it will be a much better thing. Invite him to",
-    "published": 1815,
-    "pages": 380,
-    "downloads": 306554
-  },
-  {
-    "rank": "2",
-    "title": "Adventures of Huckleberry Finn",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7032.jpg",
-    "source_url": "https://manybooks.net/titles/twainmaretext93hfinn12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "3",
-    "title": "The $30,000 Bequest",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-142.jpg",
-    "source_url": "https://manybooks.net/titles/twainmaretext94beqst12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "4",
-    "title": "Three Men in a Boat",
-    "authors": "Jerome K. Jerome",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3986.jpg",
-    "source_url": "https://manybooks.net/titles/jeromejeetext953boat10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
     "title": "'Oh, Well, You Know How Women Are!' AND 'Isn't That Ju…",
     "authors": "Irvin S. Cobb / Mary Roberts Rinehart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19691.jpg",
     "source_url": "https://manybooks.net/titles/cobbirvi2425924259-8.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "'Oh, Well, You Know How Women Are!' by Cobb; 'Isn't That Just Like a Man!' by Rinehart.",
+    "excerpt": "managers of big city shops once lifted the rule prescribing certain modes for their female working staffs--if they should give their women clerks a free hand in choosing their own wardrobes for store hours--well, you know how women are!\n\nNevertheless and to the contrary notwithstanding, I will admit while I am on this phase of my topic that there likewise is something to be said in dispraise of my own sex too. In the other--and better half of this literary double sketch-team act, my admired and talented friend, Mrs. Mary Roberts Rinehart, cites chapter and verse to prove the unaccountable vagaries of some men in the matter of dress. There she made but one mistake--a mistake of under-estimation. She mentioned specifically some men; she should have included all men.\n\nThe only imaginable reason why any rational he-biped of adult age clings to the habiliments ordained for him by the custom and the tailors of this generation, is because he is used to them. A man can stand anything once he gets used to",
+    "published": 1920,
+    "pages": 39,
+    "downloads": 57960
   },
   {
-    "rank": "6",
-    "title": "The Canterville Ghost",
-    "authors": "Oscar Wilde",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-9763.jpg",
-    "source_url": "https://manybooks.net/titles/wildeosc14521452214522-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
-    "title": "Eve's Diary",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-11892.jpg",
-    "source_url": "https://manybooks.net/titles/twainmar85258525.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "8",
+    "rank": "2",
     "title": "The Hacker's Dictionary",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-230.jpg",
@@ -77,7 +23,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "3",
     "title": "Pygmalion",
     "authors": "George Bernard Shaw",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6377.jpg",
@@ -86,7 +32,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "4",
     "title": "'A Comedy of Errors' in Seven Acts",
     "authors": "Spokeshave",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16490.jpg",
@@ -95,7 +41,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "5",
     "title": "An Ideal Husband",
     "authors": "Oscar Wilde",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-7499.jpg",
@@ -104,7 +50,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "6",
     "title": "The Best American Humorous Short Stories",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-8040.jpg",
@@ -113,7 +59,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "7",
     "title": "The 'Mind the Paint' Girl",
     "authors": "Arthur Wing Pinero",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-17360.jpg",
@@ -122,7 +68,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "8",
     "title": "Petite Confessions",
     "authors": "Vicki Lesage",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41.jpg",
@@ -131,7 +77,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "9",
     "title": "The Adventure of the Eleven Cuff-Buttons",
     "authors": "James Francis Thierry",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-26516.jpg",
@@ -140,7 +86,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "10",
     "title": "Jokes For All Occasions",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16589.jpg",
@@ -149,7 +95,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "11",
     "title": "Buddy Holly is Alive and Well on Ganymede",
     "authors": "Bradley Denton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24994.jpg",
@@ -158,7 +104,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "12",
     "title": "''George Washington's'' Last Duel",
     "authors": "Thomas Nelson Page",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-18517.jpg",
@@ -167,16 +113,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
-    "title": "Candide",
-    "authors": "Voltaire",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7187.jpg",
-    "source_url": "https://manybooks.net/titles/voltaireetext03candi10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "20",
+    "rank": "13",
     "title": "Pirates",
     "authors": "Colin Campbell Clements",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-31518.jpg",
@@ -185,7 +122,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "14",
     "title": "Call It Chemistry",
     "authors": "D.J. Van Oss",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51rsxoF54pL.jpeg",
@@ -194,7 +131,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "15",
     "title": "Best Laid Plans",
     "authors": "Robyn Kelly",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/bestlaid.jpg",
@@ -203,7 +140,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "16",
     "title": "Trouble Triangle",
     "authors": "Travis Casey",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/troubletriange.jpg",
@@ -212,7 +149,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "17",
     "title": "Fields' Guide to Abduction",
     "authors": "Julie Mulhern",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/julie.jpg",
@@ -221,7 +158,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "18",
     "title": "Petite Confessions",
     "authors": "Vicki Lesage",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51TtY_2B1hdHL.jpg",
@@ -230,16 +167,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
-    "title": "Emma",
-    "authors": "Jane Austen",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-693.jpg",
-    "source_url": "https://manybooks.net/titles/austenjaetext94emma11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "27",
+    "rank": "19",
     "title": "Petite Confessions",
     "authors": "Vicki Lesage",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41.jpg",

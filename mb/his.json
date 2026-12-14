@@ -68,15 +68,6 @@
   },
   {
     "rank": "8",
-    "title": "The Outline of History",
-    "authors": "H. G. Wells",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20370.jpg",
-    "source_url": "https://manybooks.net/titles/wellshgother08Outline_of_History.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "9",
     "title": "Hymns and Hymnwriters of Denmark",
     "authors": "Jens Christian Aaberg",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24959.jpg",
@@ -85,7 +76,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "The Rights of Man",
     "authors": "Thomas Paine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5424.jpg",
@@ -94,7 +85,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "'A Comedy of Errors' in Seven Acts",
     "authors": "Spokeshave",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16490.jpg",
@@ -103,7 +94,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "The River War",
     "authors": "Winston Churchill",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1722.jpg",
@@ -112,7 +103,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Alexander the Great",
     "authors": "Jacob Abbott",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-25970.jpg",
@@ -121,7 +112,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "Anne of the Island",
     "authors": "Lucy Maud Montgomery",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-5037.jpg",
@@ -130,7 +121,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "The Decameron of Giovanni Boccaccio",
     "authors": "Giovanni Boccaccio",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19242.jpg",
@@ -139,7 +130,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "Abraham Lincoln",
     "authors": "Thomas Mears Eddy",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13884.jpg",
@@ -148,7 +139,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "Hackers, Heroes of the Computer Revolution",
     "authors": "Steven Levy",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4377.jpg",
@@ -157,7 +148,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "The Antiquities of the Jews",
     "authors": "Flavius Josephus",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4043.jpg",
@@ -166,7 +157,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "...After a Few Words...",
     "authors": "Randall Garrett",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-19464.jpg",
@@ -175,7 +166,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "The Age of Invention",
     "authors": "Holland Thompson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6903.jpg",
@@ -184,7 +175,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
@@ -193,7 +184,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "Luck and Love in 1902",
     "authors": "Jody Gorran",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81vHxrusMQL._SL1500_.jpg",
@@ -202,7 +193,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "No Room For Regret",
     "authors": "Janeen Ann O'Connell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81hak1VUzmL._SL1500_.jpg",
@@ -211,7 +202,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "The Legend Is Born",
     "authors": "Gerald Knight",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51afeKdygtL.jpg",
@@ -220,7 +211,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "24",
     "title": "The Making of a Matchmaker",
     "authors": "Tess Thompson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51BWlPvGsHL.jpg",
@@ -229,7 +220,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "25",
     "title": "Olivia, Mourning",
     "authors": "Yael Politis",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/A1HwyYcs8uL._SL1500_.jpg",
@@ -238,7 +229,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "26",
     "title": "Infinity: The Fifth Bride of Pharaoh",
     "authors": "Catalina DuBois",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/2a_20swap_0.jpg",
@@ -247,7 +238,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "27",
     "title": "High Plains Holiday",
     "authors": "Simone Beaudelaire",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/514cFos_2BVZL.jpeg",
@@ -256,7 +247,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "28",
     "title": "If Not For The Knight",
     "authors": "Debbie Boek",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41urtL1-cFL.jpeg",
@@ -265,7 +256,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "29",
     "title": "From Across the Room",
     "authors": "Gina L. Mulligan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/fromacrosstheroom.jpg",
@@ -274,7 +265,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "30",
     "title": "Mail Order Bride: Westward Winds",
     "authors": "Linda Bridey",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/mail.jpg",
@@ -283,7 +274,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "31",
     "title": "A Queen's Spy",
     "authors": "Sam Burnell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/queen.jpg",

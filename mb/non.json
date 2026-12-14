@@ -118,28 +118,14 @@
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6763.jpg",
     "source_url": "https://manybooks.net/titles/swiftjonetext97gltrv10.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "A satire on human nature and a parody of the \"travellers' tales\" literary genre, this is widely considered Swift's greatest work as well as one of the indisputable classics of English literature. Transcribed from the 1892 George Bell and Son edition.",
+    "excerpt": "I cannot tell; but conclude they were all lost. For my own part, I swam as fortune directed me, and was pushed forward by wind and tide. I often let my legs drop, and could feel no bottom; but when I was almost gone, and able to struggle no longer, I found myself within my depth; and by this time the storm was much abated. The declivity was so small, that I walked near a mile before I got to the shore, which I conjectured was about eight o'clock in the evening. I then advanced forward near half a mile, but could not discover any sign of houses or inhabitants; at least I was in so weak a condition, that I did not observe them. I was extremely tired, and with that, and the heat of the weather, and about half a pint of brandy that I drank as I left the ship, I found myself much inclined to sleep. I lay down on the grass, which was very short and soft, where I slept sounder than ever I remembered to have done in my life, and, as I reckoned, about nine hours; for when I awaked, it was just day-light. I atte",
+    "published": 1726,
+    "downloads": 59142
   },
   {
     "rank": "10",
-    "title": "Relativity - The Special and General Theory",
-    "authors": "Albert Einstein",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-2473.jpg",
-    "source_url": "https://manybooks.net/titles/einsteinetext04relat10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "11",
-    "title": "Beyond Good and Evil",
-    "authors": "Friedrich Wilhelm Nietzsche",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5306.jpg",
-    "source_url": "https://manybooks.net/titles/nietzscheetext03bygdv10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "12",
     "title": "Flatland (illustrated version)",
     "authors": "Edwin A. Abbott",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-438.jpg",
@@ -148,7 +134,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "11",
     "title": "The 2008 CIA World Factbook",
     "authors": "United States. Central Intelligence Agency",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24527.jpg",
@@ -157,7 +143,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "12",
     "title": "Hacker Crackdown",
     "authors": "Bruce Sterling",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6617.jpg",
@@ -166,7 +152,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "13",
     "title": "The Rights of Man",
     "authors": "Thomas Paine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5424.jpg",
@@ -175,7 +161,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "14",
     "title": "365 Foreign Dishes",
     "authors": "Unknown",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11098.jpg",
@@ -184,7 +170,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "15",
     "title": "Self Help",
     "authors": "Samuel Smiles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6485.jpg",
@@ -193,7 +179,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "16",
     "title": "Whose Body?",
     "authors": "Dorothy L. Sayers",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-16116.jpg",
@@ -202,7 +188,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "17",
     "title": "Gitanjali",
     "authors": "Rabindranath Tagore",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-65541.jpg",
@@ -211,7 +197,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "18",
     "title": "Amusements in Mathematics",
     "authors": "Henry Ernest Dudeney",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11606.jpg",
@@ -220,7 +206,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "19",
     "title": "Approaching Zero",
     "authors": "Paul Mungo",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22524.jpg",
@@ -229,7 +215,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "20",
     "title": "Humility",
     "authors": "Andrew Murray",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-20080.jpg",
@@ -238,7 +224,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "21",
     "title": "From Darkness To Light",
     "authors": "Danielle Anderson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Light_20and_20color_20enhanced_2021.jpg",
@@ -247,7 +233,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "22",
     "title": "Love for a Deaf Rebel",
     "authors": "Derrick King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Love_20for_20a_20Deaf_20Rebel_20eBook_20Edition.jpg",
@@ -256,7 +242,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "23",
     "title": "Breadcrumbs: A Collection of Spiritual and Philosophic…",
     "authors": "Francis J. Shaw",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/bread.jpg",
@@ -265,7 +251,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "24",
     "title": "Hold that Thought",
     "authors": "Dave Mason / Chana Mason",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/hold.jpg",
@@ -274,7 +260,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "25",
     "title": "Cozy Mysteries Cookbook",
     "authors": "Hope Callaghan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Cook_20Book.jpg",
@@ -283,7 +269,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "26",
     "title": "Gulliver's Travels",
     "authors": "Jonathan Swift",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6763.jpg",

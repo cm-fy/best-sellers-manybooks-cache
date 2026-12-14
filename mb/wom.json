@@ -37,15 +37,6 @@
   },
   {
     "rank": "4",
-    "title": "In His Steps",
-    "authors": "Charles M. Sheldon",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-13443.jpg",
-    "source_url": "https://manybooks.net/titles/seldoncetext03nhstp10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
     "title": "The Ladies Book of Useful Information",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-21797.jpg",
@@ -54,7 +45,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "Evelina",
     "authors": "Fanny Burney",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-1383.jpg",
@@ -63,7 +54,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "Woman",
     "authors": "William J. Robinson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-17339.jpg",
@@ -72,7 +63,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "Around the World in Seventy-Two Days",
     "authors": "Nellie Bly",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13587.jpg",
@@ -81,7 +72,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "The Business of Being a Woman",
     "authors": "Ida M. Tarbell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11480.jpg",
@@ -90,7 +81,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "The Job",
     "authors": "Sinclair Lewis",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20897.jpg",
@@ -99,7 +90,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "Love for a Deaf Rebel",
     "authors": "Derrick King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Love_20for_20a_20Deaf_20Rebel_20eBook_20Edition.jpg",
@@ -108,7 +99,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "Herland",
     "authors": "Charlotte Perkins Gilman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2857.jpg",
@@ -117,7 +108,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Characteristics of Women",
     "authors": "Mrs. Jameson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-21624.jpg",
@@ -126,7 +117,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "The American Country Girl",
     "authors": "Martha Foote Crow",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28268.jpg",
@@ -135,7 +126,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "Camilla",
     "authors": "Madame D'Arblay",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-17760.jpg",
@@ -144,7 +135,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "Balcony Stories",
     "authors": "Grace Elizabeth King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12348.jpg",
@@ -153,7 +144,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "The Swiss Family Robinson",
     "authors": "Johann David Wyss",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-30055.jpg",
@@ -162,7 +153,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "Japanese Girls and Women",
     "authors": "Alice Mabel Bacon",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-27803.jpg",
@@ -171,7 +162,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "Memoirs of an Arabian Princess",
     "authors": "Emily Ruete",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-14483.jpg",
@@ -180,7 +171,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "Man and Wife",
     "authors": "Wilkie Collins",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1802.jpg",
@@ -189,7 +180,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "In Defense of Women",
     "authors": "H. L. Mencken",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-4856.jpg",
@@ -198,7 +189,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "The Egoist",
     "authors": "George Meredith",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4864.jpg",
@@ -207,7 +198,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Manners and Social Usages",
     "authors": "Mrs John M. E. W. Sherwood",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6415.jpg",
@@ -216,7 +207,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "Love for a Deaf Rebel",
     "authors": "Derrick King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Love_20for_20a_20Deaf_20Rebel_20eBook_20Edition.jpg",

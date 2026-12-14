@@ -31,24 +31,6 @@
   },
   {
     "rank": "4",
-    "title": "Meditations",
-    "authors": "Emperor of Rome Marcus Aurelius",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-692.jpg",
-    "source_url": "https://manybooks.net/titles/aureliusetext01medma10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
-    "title": "The Bhagavad-Gita",
-    "authors": "—",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-43.jpg",
-    "source_url": "https://manybooks.net/titles/anonetext00bgita10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "6",
     "title": "The Pilgrim's Progress",
     "authors": "John Bunyan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1338.jpg",
@@ -57,7 +39,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "5",
     "title": "The Bible",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-44.jpg",
@@ -66,7 +48,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "6",
     "title": "The Bishop's Apron",
     "authors": "W. Somerset Maugham",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-47523.jpg",
@@ -75,7 +57,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "7",
     "title": "Hymns and Hymnwriters of Denmark",
     "authors": "Jens Christian Aaberg",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24959.jpg",
@@ -84,7 +66,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "8",
     "title": "Sowing and Reaping",
     "authors": "Dwight L. Moody",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-26126.jpg",
@@ -93,7 +75,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "9",
     "title": "'Jesus Himself'",
     "authors": "Andrew Murray",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-21459.jpg",
@@ -102,7 +84,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "10",
     "title": "The Antichrist",
     "authors": "Friedrich Wilhelm Nietzsche",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-14453.jpg",
@@ -111,7 +93,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "11",
     "title": "The Imitation of Christ",
     "authors": "Thomas À Kempis",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-4081.jpg",
@@ -120,7 +102,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "12",
     "title": "Humility",
     "authors": "Andrew Murray",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-20080.jpg",
@@ -129,7 +111,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "13",
     "title": "The Confessions of Saint Augustine",
     "authors": "Saint Augustine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-689.jpg",
@@ -138,7 +120,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "14",
     "title": "The Antiquities of the Jews",
     "authors": "Flavius Josephus",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4043.jpg",
@@ -147,7 +129,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "15",
     "title": "Worlds Unseen",
     "authors": "Rachel Starr Thomson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28930.jpg",
@@ -156,7 +138,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "16",
     "title": "The King James Bible",
     "authors": "Various Authors",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20394.jpg",
@@ -165,7 +147,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "17",
     "title": "Fourteen Lessons in Yogi Philosophy and Oriental Occul…",
     "authors": "Yogi Ramacharaka",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14900.jpg",
@@ -174,7 +156,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "18",
     "title": "Fox's Book of Martyrs",
     "authors": "John Foxe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18015.jpg",
@@ -183,7 +165,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "19",
     "title": "'Me and Nobbles'",
     "authors": "Amy le Feuvre",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-17903.jpg",
@@ -192,7 +174,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "20",
     "title": "The Abiding Presence of the Holy Ghost in the Soul",
     "authors": "Bede Jarrett",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-30068.jpg",
@@ -201,7 +183,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "21",
     "title": "Summa Theologica",
     "authors": "Saint Thomas Aquinas",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14066.jpg",
@@ -210,7 +192,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "22",
     "title": "Deadly Alliances",
     "authors": "Candle Sutton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41azwFGlKeL.jpg",
@@ -219,7 +201,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "23",
     "title": "Breadcrumbs: A Collection of Spiritual and Philosophic…",
     "authors": "Francis J. Shaw",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/bread.jpg",
@@ -228,7 +210,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "24",
     "title": "Siddhartha",
     "authors": "Herman Hesse",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3520.jpg",

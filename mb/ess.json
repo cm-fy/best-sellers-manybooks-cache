@@ -15,29 +15,20 @@
   },
   {
     "rank": "2",
-    "title": "Walden",
-    "authors": "Henry David Thoreau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6908.jpg",
-    "source_url": "https://manybooks.net/titles/thoreauhetext95waldn10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "When I wrote the following pages, or rather the bulk of them, I lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only. I lived there two years and two months. At present I am a sojourner in civilized life again.",
-    "excerpt": ", if not before. It is said that Deucalion and Pyrrha created men by throwing stones over their heads behind them:--\n\nInde genus durum sumus, experiensque laborum,\n\nEt documenta damus qua simus origine nati.\n\nOr, as Raleigh rhymes it in his sonorous way,--\n\n\"From thence our kind hard-hearted is, enduring pain and care, Approving that our bodies of a stony nature are.\"\n\nSo much for a blind obedience to a blundering oracle, throwing the stones over their heads behind them, and not seeing where they fell.\n\nMost men, even in this comparatively free country, through mere ignorance and mistake, are so occupied with the factitious cares and superfluously coarse labors of life that its finer fruits cannot be plucked by them. Their fingers, from excessive toil, are too clumsy and tremble too much for that. Actually, the laboring man has not leisure for a true integrity day by day; he cannot afford to sustain the manliest relations to men; his labor would be depreciated in the ma",
-    "published": 1854,
-    "pages": 244,
-    "downloads": 84361
-  },
-  {
-    "rank": "3",
     "title": "'Oh, Well, You Know How Women Are!' AND 'Isn't That Ju…",
     "authors": "Irvin S. Cobb / Mary Roberts Rinehart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19691.jpg",
     "source_url": "https://manybooks.net/titles/cobbirvi2425924259-8.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "'Oh, Well, You Know How Women Are!' by Cobb; 'Isn't That Just Like a Man!' by Rinehart.",
+    "excerpt": "managers of big city shops once lifted the rule prescribing certain modes for their female working staffs--if they should give their women clerks a free hand in choosing their own wardrobes for store hours--well, you know how women are!\n\nNevertheless and to the contrary notwithstanding, I will admit while I am on this phase of my topic that there likewise is something to be said in dispraise of my own sex too. In the other--and better half of this literary double sketch-team act, my admired and talented friend, Mrs. Mary Roberts Rinehart, cites chapter and verse to prove the unaccountable vagaries of some men in the matter of dress. There she made but one mistake--a mistake of under-estimation. She mentioned specifically some men; she should have included all men.\n\nThe only imaginable reason why any rational he-biped of adult age clings to the habiliments ordained for him by the custom and the tailors of this generation, is because he is used to them. A man can stand anything once he gets used to",
+    "published": 1920,
+    "pages": 39,
+    "downloads": 57960
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Sowing and Reaping",
     "authors": "Dwight L. Moody",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-26126.jpg",
@@ -46,7 +37,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "Self Help",
     "authors": "Samuel Smiles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6485.jpg",
@@ -55,7 +46,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "The Art of Money Getting",
     "authors": "P. T. Barnum",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-891.jpg",
@@ -64,7 +55,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "Abraham Lincoln",
     "authors": "Thomas Mears Eddy",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13884.jpg",
@@ -73,7 +64,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "Emerson's Essays",
     "authors": "Ralph Waldo Emerson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-10803.jpg",
@@ -82,7 +73,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "Business Hints for Men and Women",
     "authors": "Alfred Rochefort Calhoun",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-1493.jpg",
@@ -91,7 +82,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "Pageant of Summer",
     "authors": "Richard Jefferies",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-15841.jpg",
@@ -100,7 +91,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "'The Bitter Chain of Slavery': Reflections on Slavery …",
     "authors": "Keith Bradley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16320.jpg",
@@ -109,7 +100,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "Man and Superman",
     "authors": "George Bernard Shaw",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-21578.jpg",
@@ -118,7 +109,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Ideas of Good and Evil",
     "authors": "William Butler Yeats",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28212.jpg",
@@ -127,7 +118,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "The Complete Essays of Michel de Montaigne",
     "authors": "Michel de Montaigne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5023.jpg",
@@ -136,7 +127,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "The Art of Writing",
     "authors": "Robert Louis Stevenson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6630.jpg",
@@ -145,7 +136,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "The Elements of Drawing",
     "authors": "John Ruskin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-25639.jpg",
@@ -154,7 +145,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "All Complex Ecosystems Have Parasites",
     "authors": "Cory Doctorow",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-10020.jpg",
@@ -163,7 +154,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "The Coming Technological Singularity",
     "authors": "Vernor Vinge",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-10345.jpg",
@@ -172,7 +163,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "The Business Career in its Public Relations",
     "authors": "Albert Shaw",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24949.jpg",
@@ -181,7 +172,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "An Essay Concerning Humane Understanding, Volume I.",
     "authors": "John Locke",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-10615.jpg",
@@ -190,7 +181,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "Essays of Francis Bacon",
     "authors": "Francis Bacon",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-717.jpg",
@@ -199,7 +190,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "The Black",
     "authors": "William James",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-22103.jpg",
@@ -208,7 +199,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Adventures in Criticism",
     "authors": "Arthur Thomas Quiller-Couch",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-10924.jpg",
@@ -217,7 +208,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "''Colony,''--or ''Free State''? ''Dependence,''--or ''…",
     "authors": "Alpheus Henry Snow",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11434.jpg",
@@ -226,20 +217,11 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "24",
     "title": "Breadcrumbs: A Collection of Spiritual and Philosophic…",
     "authors": "Francis J. Shaw",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/bread.jpg",
     "source_url": "https://manybooks.net/titles/breadcrumbs-a-collection-of-spiritual-and-philosophical-essays",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "26",
-    "title": "Walden",
-    "authors": "Henry David Thoreau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6908.jpg",
-    "source_url": "https://manybooks.net/titles/thoreauhetext95waldn10.html",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

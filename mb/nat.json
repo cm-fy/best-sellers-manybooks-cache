@@ -1,29 +1,19 @@
 [
   {
     "rank": "1",
-    "title": "Walden",
-    "authors": "Henry David Thoreau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6908.jpg",
-    "source_url": "https://manybooks.net/titles/thoreauhetext95waldn10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "When I wrote the following pages, or rather the bulk of them, I lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only. I lived there two years and two months. At present I am a sojourner in civilized life again.",
-    "excerpt": ", if not before. It is said that Deucalion and Pyrrha created men by throwing stones over their heads behind them:--\n\nInde genus durum sumus, experiensque laborum,\n\nEt documenta damus qua simus origine nati.\n\nOr, as Raleigh rhymes it in his sonorous way,--\n\n\"From thence our kind hard-hearted is, enduring pain and care, Approving that our bodies of a stony nature are.\"\n\nSo much for a blind obedience to a blundering oracle, throwing the stones over their heads behind them, and not seeing where they fell.\n\nMost men, even in this comparatively free country, through mere ignorance and mistake, are so occupied with the factitious cares and superfluously coarse labors of life that its finer fruits cannot be plucked by them. Their fingers, from excessive toil, are too clumsy and tremble too much for that. Actually, the laboring man has not leisure for a true integrity day by day; he cannot afford to sustain the manliest relations to men; his labor would be depreciated in the ma",
-    "published": 1854,
-    "pages": 244,
-    "downloads": 84361
-  },
-  {
-    "rank": "2",
     "title": "Pageant of Summer",
     "authors": "Richard Jefferies",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-15841.jpg",
     "source_url": "https://manybooks.net/titles/jefferie414414.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "excerpt": "ny bar buoyantly glides over the golden buttercups. He hums to himself as he goes, so happy is he. He knows no skep, no cunning work in glass receives his labour, no artificial saccharine aids him when the beams of the sun are cold, there is no step to his house that he may alight in comfort; the way is not made clear for him that he may start straight for the flowers, nor are any sown for him. He has no shelter if the storm descends suddenly; he has no dome of twisted straw well thatched and tiled to retreat to. The butcher-bird, with a beak like a crooked iron nail, drives him to the ground, and leaves him pierced with a thorn but no hail of shot revenges his tortures. The grass stiffens at nightfall (in autumn), and he must creep where he may, if possibly he may escape the frost. No one cares for the humble-bee. But down to the flowering nettle in the mossy-sided ditch, up into the tall elm, winding in and out and round the branched buttercups, along the banks of the brook, far inside the deepest wood, awa",
+    "published": 1914,
+    "pages": 0,
+    "downloads": 20327
   },
   {
-    "rank": "3",
+    "rank": "2",
     "title": "Agriculture for Beginners",
     "authors": "Daniel Harvey Hill / Frank Lincoln Stevens / Charles William Burkett",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16241.jpg",
@@ -32,7 +22,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Adventures in Friendship",
     "authors": "David Grayson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12246.jpg",
@@ -41,7 +31,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "Home Vegetable Gardening",
     "authors": "F. F. Rockwell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5954.jpg",
@@ -50,7 +40,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "The Adventures of Buster Bear",
     "authors": "Thornton W. Burgess",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18386.jpg",
@@ -59,7 +49,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "The Art of Perfumery",
     "authors": "George William Septimus Piesse",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11126.jpg",
@@ -68,7 +58,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "An Elementary Study of Insects",
     "authors": "Leonard Haseman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18983.jpg",
@@ -77,7 +67,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "The Book of Nature Myths",
     "authors": "Florence Holbrook",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18041.jpg",
@@ -86,7 +76,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "Edge of the Jungle",
     "authors": "William Beebe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-21335.jpg",
@@ -95,7 +85,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "Happy Jack",
     "authors": "Thornton W. Burgess",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-20930.jpg",
@@ -104,7 +94,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "About Orchids",
     "authors": "Frederick Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11774.jpg",
@@ -113,7 +103,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Camp Life in the Woods and the Tricks of Trapping and …",
     "authors": "William Hamilton Gibson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-11931.jpg",
@@ -122,7 +112,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "Science of Trapping",
     "authors": "Elmer Harry Kreps",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-29313.jpg",
@@ -131,16 +121,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
-    "title": "Nature",
-    "authors": "Ralph Waldo Emerson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24725.jpg",
-    "source_url": "https://manybooks.net/titles/emersonr2943329433-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
+    "rank": "14",
     "title": "The Adventures of Maya the Bee",
     "authors": "Waldemar Bonsels",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-17978.jpg",
@@ -149,7 +130,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "15",
     "title": "In the Wilderness",
     "authors": "Charles Dudley Warner",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-7272.jpg",
@@ -158,7 +139,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "16",
     "title": "The Peacock 'At Home'",
     "authors": "Catherine Ann Turner Dorset",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-18826.jpg",
@@ -167,7 +148,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "17",
     "title": "Daddy's Bedtime Bird Stories",
     "authors": "Mary Graham Bonner",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-31470.jpg",
@@ -176,7 +157,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "18",
     "title": "The Adventures of Danny Meadow Mouse",
     "authors": "Thornton W. Burgess",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20759.jpg",
@@ -185,7 +166,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "19",
     "title": "The Burgess Bird Book for Children",
     "authors": "Thornton W. Burgess",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1353.jpg",
@@ -194,7 +175,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "20",
     "title": "The Adventures of Reddy Fox",
     "authors": "Thornton W. Burgess",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1350.jpg",
@@ -203,7 +184,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "21",
     "title": "Astronomy for Amateurs",
     "authors": "Camille Flammarion",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-20716.jpg",
@@ -212,7 +193,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "22",
     "title": "Wild Animals at Home",
     "authors": "Ernest Thompson Seton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-23249.jpg",
@@ -221,11 +202,110 @@
     "manybooks_format": "EPUB"
   },
   {
+    "rank": "23",
+    "title": "The Paladin Chronicles",
+    "authors": "—",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "24",
+    "title": "The Meaning of Androsia",
+    "authors": "Eric Bush",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71ptosLYoRL._SL1360_.jpg",
+    "source_url": "https://manybooks.net/titles/the-meaning-of-androsia",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
     "rank": "25",
-    "title": "Walden",
-    "authors": "Henry David Thoreau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6908.jpg",
-    "source_url": "https://manybooks.net/titles/thoreauhetext95waldn10.html",
+    "title": "Hope In Cripple Creek",
+    "authors": "Sara R Turnquist",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/hope-in-cripple-creek",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "26",
+    "title": "Grandfather's Pigments",
+    "authors": "Leo Di Lux",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/grandfathers-pigments",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "27",
+    "title": "Echoes Rising",
+    "authors": "Sandra Boyle",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61ukauOWE-L._SL1500__0.jpg",
+    "source_url": "https://manybooks.net/titles/echoes-rising",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "28",
+    "title": "The Ranch went Quiet",
+    "authors": "Sandra Boyle",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover_md.jpg",
+    "source_url": "https://manybooks.net/titles/the-ranch-went-quiet",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "29",
+    "title": "Sea Of Dreams",
+    "authors": "DA Henneman",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
+    "source_url": "https://manybooks.net/titles/sea-of-dreams",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "30",
+    "title": "Breeze Spells and Bridegrooms",
+    "authors": "Sarah Wallace and S.O. Callahan",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/breeze-spells-and-bridegrooms",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "31",
+    "title": "The Elephant in the Ivy",
+    "authors": "Alexander Greengaard",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/9154AjFyUfL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-elephant-in-the-ivy",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "32",
+    "title": "Sam Says NO!",
+    "authors": "Dean R Giles",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81iVW7uMLUL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/sam-says-no",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "33",
+    "title": "The Billionaire’s Secret Heart",
+    "authors": "Ivy Layne",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-billionaires-secret-heart",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "34",
+    "title": "A Convenient Risk",
+    "authors": "Sara R Turnquist",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
+    "source_url": "https://manybooks.net/titles/a-convenient-risk",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

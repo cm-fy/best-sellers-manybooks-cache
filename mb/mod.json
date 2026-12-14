@@ -15,20 +15,6 @@
   },
   {
     "rank": "2",
-    "title": "Anthem",
-    "authors": "Ayn Rand",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5832.jpg",
-    "source_url": "https://manybooks.net/titles/randaynetext98anthm10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "\"A dystopian fiction novella by Ayn Rand, first published in 1938. It takes place at some unspecified future date when mankind has entered another dark age as a result of the evils of irrationality and collectivism and the weaknesses of socialistic thinking and economics.\"--Wikipedia",
-    "excerpt": "hey reach their fifteenth year. Then they go to work. In the Home of the Students we arose when the big bell rang in the tower and we went to our beds when it rang again. Before we removed our garments, we stood in the great sleeping hall, and we raised our right arms, and we said all together with the three Teachers at the head:\n\n\"We are nothing. Mankind is all. By the grace of our brothers are we allowed our lives. We exist through, by and for our brothers who are the State. Amen.\"\n\nThen we slept. The sleeping halls were white and clean and bare of all things save one hundred beds.\n\nWe, Equality 7-2521, were not happy in those years in the Home of the Students. It was not that the learning was too hard for us. It was that the learning was too easy. This is a great sin, to be born with a head which is too quick. It is not good to be different from our brothers, but it is evil to be superior to them. The Teachers told us so, and they frowned when they looked upon us.\n\nSo we fought against thi",
-    "published": 1938,
-    "pages": 70,
-    "downloads": 71069
-  },
-  {
-    "rank": "3",
     "title": "The Accused",
     "authors": "Harold R. Daniels",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19469.jpg",
@@ -42,7 +28,7 @@
     "downloads": 75986
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "No Orchids for Miss Blandish",
     "authors": "James Hadley Chase",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-21936.jpg",
@@ -56,21 +42,7 @@
     "downloads": 58777
   },
   {
-    "rank": "5",
-    "title": "Accelerando",
-    "authors": "Charles Stross",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-10610.jpg",
-    "source_url": "https://manybooks.net/titles/strosscother05accelerando-txt.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The book is a collection of nine short stories telling the tale of three generations of a highly dysfunctional family before, during, and after a technological singularity. It was originally written as a series of novelettes and novellas, all published in Asimov's Science Fiction magazine in the period 2001 to 2004. The first three stories follow the character of \"venture altruist\" Manfred Macx starting in the early 21st Century, the second three stories follow his daughter Amber, and the final three focus largely on her son Sirhan in the completely transformed world at the end of the century. Winner of the 2006 Locus Award for Best Science Fiction Novel. Copyright (c) Charles Stross, 2005.",
-    "excerpt": "parody of bacterial plasmid exchange, so fast that, by the time the windfall tax demands are served, the targets don't exist anymore, even though the same staff are working on the same software in the same Mumbai cubicle farms.\n\nWelcome to the twenty-first century.\n\nThe permanent floating meatspace party Manfred is hooking up with is a strange attractor for some of the American exiles cluttering up the cities of Europe this decade - not trustafarians, but honest-to-God political dissidents, draft dodgers, and terminal outsourcing victims. It's the kind of place where weird connections are made and crossed lines make new short circuits into the future, like the street cafes of Switzerland where the pre Great War Russian exiles gathered. Right now it's located in the back of De Wildemann's, a three-hundred-year old brown cafe with a list of brews that runs to sixteen pages and wooden walls stained the color of stale beer. The air is thick with the smells of tobacco, brewer's yeast, and melatonin sp",
-    "published": 2005,
-    "pages": 819,
-    "downloads": 49405
-  },
-  {
-    "rank": "6",
+    "rank": "4",
     "title": "A Brief History of the Internet",
     "authors": "Maxwell Fuller / Michael Hart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3300.jpg",
@@ -84,7 +56,7 @@
     "downloads": 51858
   },
   {
-    "rank": "7",
+    "rank": "5",
     "title": "A History of China",
     "authors": "Wolfram Eberhard",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-8235.jpg",
@@ -97,7 +69,7 @@
     "downloads": 48912
   },
   {
-    "rank": "8",
+    "rank": "6",
     "title": "Agent to the Stars",
     "authors": "John Scalzi",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12996.jpg",
@@ -106,7 +78,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "7",
     "title": "The 2008 CIA World Factbook",
     "authors": "United States. Central Intelligence Agency",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24527.jpg",
@@ -115,7 +87,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "8",
     "title": "The Hacker's Dictionary",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-230.jpg",
@@ -124,7 +96,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "9",
     "title": "The Almost Perfect Murder",
     "authors": "Hulbert Footner",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-29224.jpg",
@@ -133,7 +105,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "10",
     "title": "Hacker Crackdown",
     "authors": "Bruce Sterling",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6617.jpg",
@@ -142,7 +114,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "11",
     "title": "Hymns and Hymnwriters of Denmark",
     "authors": "Jens Christian Aaberg",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24959.jpg",
@@ -151,7 +123,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "12",
     "title": "The Case of Charles Dexter Ward",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-13126.jpg",
@@ -160,7 +132,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "13",
     "title": "''And That's How It Was, Officer''",
     "authors": "Ralph Sholto",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27939.jpg",
@@ -169,7 +141,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "14",
     "title": "2 B R O 2 B",
     "authors": "Kurt Vonnegut",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16767.jpg",
@@ -178,7 +150,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "15",
     "title": "The Shadow Over Innsmouth",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-13097.jpg",
@@ -187,7 +159,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "16",
     "title": "Approaching Zero",
     "authors": "Paul Mungo",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22524.jpg",
@@ -196,7 +168,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "17",
     "title": "For the Win",
     "authors": "Cory Doctorow",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27708.jpg",
@@ -205,7 +177,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "18",
     "title": "Accidental Death",
     "authors": "Peter Baily",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-19958.jpg",
@@ -214,7 +186,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "19",
     "title": "The Aliens",
     "authors": "Murray Leinster",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19571.jpg",
@@ -223,7 +195,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "20",
     "title": "The Way of the Bow",
     "authors": "Paulo Coelho",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-25525.jpg",
@@ -232,7 +204,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "21",
     "title": "2012",
     "authors": "Mike Cooper",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-23132.jpg",
@@ -241,7 +213,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "22",
     "title": "3D Graphics Modelling and Rendering mini-HOWTO",
     "authors": "Dane Jarvis",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-20811.jpg",
@@ -250,7 +222,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "23",
     "title": "Petite Confessions",
     "authors": "Vicki Lesage",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41.jpg",

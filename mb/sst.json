@@ -1,20 +1,6 @@
 [
   {
     "rank": "1",
-    "title": "The $30,000 Bequest",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-142.jpg",
-    "source_url": "https://manybooks.net/titles/twainmaretext94beqst12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The $30,000 Bequest -- A Dog's Tale -- Was It Heaven? Or Hell? -- A Cure for the Blues -- The Enemy Conquered; or, Love Triumphant -- The Californian's Tale -- A Helpless Situation -- A Telephonic Conversation -- Edward Mills and George Benton: A Tale -- The Five Boons of Life -- The First Writing-machines -- Italian without a Master -- Italian with Grammar -- A Burlesque Biography -- How to Tell a Story -- General Washington's Negro Body-servant -- Wit Inspirations of the \"Two-year-olds\" -- An Entertaining Article -- A Letter to the Secretary of the Treasury -- Amended Obituaries -- A Monument to Adam -- A Humane Word from Satan -- Introduction to \"The New Guide of the -- Conversation in Portuguese and English\" -- Advice to Little Girls -- Post-mortem Poetry -- The Danger of Lying in Bed -- Portrait of King William III -- Does the Race of Man Love a Lord? -- Extracts from Adam's Diary -- Eve's Diary",
-    "excerpt": "\"I didn't mean so bad as that, Aleck; I didn't really mean immoral piety, I only meant--meant--well, conventional piety, you know; er--shop piety; the--the--why, YOU know what I mean. Aleck--the--well, where you put up that plated article and play it for solid, you know, without intending anything improper, but just out of trade habit, ancient policy, petrified custom, loyalty to--to--hang it, I can't find the right words, but YOU know what I mean, Aleck, and that there isn't any harm in it. I'll try again. You see, it's this way. If a person--\"\n\n\"You have said quite enough,\" said Aleck, coldly; \"let the subject be dropped.\"\n\n\"I'M willing,\" fervently responded Sally, wiping the sweat from his forehead and looking the thankfulness he had no words for. Then, musingly, he apologized to himself. \"I certainly held threes-- I KNOW it--but I drew and didn't fill. That's where I'm so often weak in the game. If I had stood pat--but I didn't. I never do. I don't know enough.\"\n\nConfessedly defea",
-    "published": 1906,
-    "pages": 510,
-    "downloads": 194891
-  },
-  {
-    "rank": "2",
     "title": "The Machine Stops",
     "authors": "E. M. Forster",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-17173.jpg",
@@ -28,7 +14,7 @@
     "downloads": 57845
   },
   {
-    "rank": "3",
+    "rank": "2",
     "title": "Clarimonde",
     "authors": "Théophile Gautier",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-18294.jpg",
@@ -42,7 +28,7 @@
     "downloads": 56027
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "The Adventure of the Cardboard Box",
     "authors": "Arthur Conan Doyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2279.jpg",
@@ -56,7 +42,7 @@
     "downloads": 51082
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "Beauty and the Beast",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15431.jpg",
@@ -68,16 +54,7 @@
     "downloads": 58898
   },
   {
-    "rank": "6",
-    "title": "Eve's Diary",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-11892.jpg",
-    "source_url": "https://manybooks.net/titles/twainmar85258525.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
+    "rank": "5",
     "title": "The Adventure of the Dying Detective",
     "authors": "Arthur Conan Doyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2281.jpg",
@@ -86,7 +63,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "6",
     "title": "''And That's How It Was, Officer''",
     "authors": "Ralph Sholto",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27939.jpg",
@@ -95,7 +72,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "7",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5720.jpg",
@@ -104,7 +81,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "8",
     "title": "2 B R O 2 B",
     "authors": "Kurt Vonnegut",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16767.jpg",
@@ -113,7 +90,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "9",
     "title": "Accidental Death",
     "authors": "Peter Baily",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-19958.jpg",
@@ -122,7 +99,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "10",
     "title": "The Aliens",
     "authors": "Murray Leinster",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19571.jpg",
@@ -131,7 +108,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "11",
     "title": "The Front Yard and other Italian stories",
     "authors": "Constance Fenimore Woolson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-38517.jpg",
@@ -140,7 +117,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "12",
     "title": "The Way of the Bow",
     "authors": "Paulo Coelho",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-25525.jpg",
@@ -149,16 +126,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
-    "title": "Dubliners",
-    "authors": "James Joyce",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4048.jpg",
-    "source_url": "https://manybooks.net/titles/joycejametext01dblnr11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
+    "rank": "13",
     "title": "The Adventure of the Bruce-Partington Plans",
     "authors": "Arthur Conan Doyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2278.jpg",
@@ -167,7 +135,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "14",
     "title": "...After a Few Words...",
     "authors": "Randall Garrett",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-19464.jpg",
@@ -176,7 +144,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "15",
     "title": "The Adventure of the Devil's Foot",
     "authors": "Arthur Conan Doyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2280.jpg",
@@ -185,7 +153,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "16",
     "title": "Advanced Chemistry",
     "authors": "Jack G. Huekels",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22417.jpg",
@@ -194,7 +162,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "17",
     "title": "The Best American Humorous Short Stories",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-8040.jpg",
@@ -203,7 +171,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "18",
     "title": "The Best Short Stories of 1918",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-31527.jpg",
@@ -212,7 +180,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "19",
     "title": "Hellhounds of the Cosmos",
     "authors": "Clifford Donald Simak",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22509.jpg",
@@ -221,7 +189,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "20",
     "title": "The Black Bag",
     "authors": "P. H. Solomon",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41DaRMlW6mL.jpg",
@@ -230,7 +198,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "21",
     "title": "Daredevils",
     "authors": "T.K. Eldridge",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/hughes_20new1.jpg",
@@ -239,7 +207,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "22",
     "title": "Becoming Bader",
     "authors": "T.K. Eldridge",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/winthrop3.jpg",
@@ -248,7 +216,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "23",
     "title": "Zoltan",
     "authors": "Lyndon Hardy",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/zoltan.jpg",
@@ -257,7 +225,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "24",
     "title": "A Mother's Love",
     "authors": "Sean Deville",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/aml.jpg",
@@ -266,7 +234,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "25",
     "title": "Heartknocks",
     "authors": "Dan Nimak",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/heartknocks.jpg",
@@ -275,7 +243,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "26",
     "title": "Drive",
     "authors": "H.S. Stone",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/drive_cover2_0.jpg",
@@ -284,7 +252,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "27",
     "title": "Shimmer",
     "authors": "Claudette Melanson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Shimmer_COV.jpg",
@@ -293,7 +261,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "28",
     "title": "Winter Trials (Northern Witch #1)",
     "authors": "K.S. Marsden",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/ebook.jpg",

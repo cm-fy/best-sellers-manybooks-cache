@@ -1,34 +1,6 @@
 [
   {
     "rank": "1",
-    "title": "Persuasion",
-    "authors": "Jane Austen",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-698.jpg",
-    "source_url": "https://manybooks.net/titles/austenjaetext94persu11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "Eight years ago, Anne Elliot fell in love with poor but ambitious naval officer Captain Frederick Wentworth -- a choice which Anne's family was dissatisfied with. Lady Russell, friend and mentor to Anne, persuaded the younger woman to break off the match; now, on the verge of spinsterhood, Anne re-encounters Frederick Wentworth as he courts her spirited young neighbour, Louisa Musgrove. (Published posthumously.)",
-    "excerpt": "s, as being Sir Walter, in her apprehension, entitled to a great deal of compassion and consideration under his present difficulties.\n\nThey must retrench; that did not admit of a doubt. But she was very anxious to have it done with the least possible pain to him and Elizabeth. She drew up plans of economy, she made exact calculations, and she did what nobody else thought of doing: she consulted Anne, who never seemed considered by the others as having any interest in the question. She consulted, and in a degree was influenced by her in marking out the scheme of retrenchment which was at last submitted to Sir Walter. Every emendation of Anne's had been on the side of honesty against importance. She wanted more vigorous measures, a more complete reformation, a quicker release from debt, a much higher tone of indifference for everything but justice and equity.\n\n\"If we can persuade your father to all this,\" said Lady Russell, looking over her paper, \"much may be done. If he will adopt these regulation",
-    "published": 1818,
-    "pages": 150,
-    "downloads": 154786
-  },
-  {
-    "rank": "2",
-    "title": "Three Men in a Boat",
-    "authors": "Jerome K. Jerome",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3986.jpg",
-    "source_url": "https://manybooks.net/titles/jeromejeetext953boat10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "Based on a holiday boat trip made by the author and his two real-life friends George and Harris. This humorous travelogue includes local history of towns along the Thames, as well as a few serious and sentimental passages, but remains at its core a comic novel.",
-    "excerpt": "down and wrote out a prescription, and folded it up and gave it me, and I put it in my pocket and went out.\n\nI did not open it. I took it to the nearest chemist's, and handed it in. The man read it, and then handed it back.\n\nHe said he didn't keep it.\n\nI said:\n\n\"You are a chemist?\"\n\nHe said:\n\n\"I am a chemist. If I was a co-operative stores and family hotel combined, I might be able to oblige you. Being only a chemist hampers me.\"\n\nI read the prescription. It ran:\n\n\"1 lb. beefsteak, with 1 pt. bitter beer every 6 hours. 1 ten-mile walk every morning. 1 bed at 11 sharp every night. And don't stuff up your head with things you don't understand.\"\n\nI followed the directions, with the happy result - speaking for myself - that my life was preserved, and is still going on.\n\nIn the present instance, going back to the liver-pill circular, I had the symptoms, beyond all mistake, the chief among them being \"a general disinclination to work of any kind.\"\n\nWhat I suffer in that way no",
-    "published": 1889,
-    "pages": 181,
-    "downloads": 83428
-  },
-  {
-    "rank": "3",
     "title": "Robinson Crusoe",
     "authors": "Daniel Defoe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2118.jpg",
@@ -42,7 +14,7 @@
     "downloads": 63015
   },
   {
-    "rank": "4",
+    "rank": "2",
     "title": "20,000 Leagues Under the Seas (2nd version)",
     "authors": "Jules Verne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7146.jpg",
@@ -51,7 +23,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "5",
+    "rank": "3",
     "title": "The After House",
     "authors": "Mary Roberts Rinehart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-5924.jpg",
@@ -60,7 +32,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "4",
     "title": "Captain Blood",
     "authors": "Rafael Sabatini",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6054.jpg",
@@ -69,7 +41,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "5",
     "title": "Riders to the Sea",
     "authors": "J. M. Synge",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6784.jpg",
@@ -78,7 +50,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "6",
     "title": "Billy Budd",
     "authors": "Herman Melville",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-26723.jpg",
@@ -87,7 +59,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "7",
     "title": "Across the Spanish Main",
     "authors": "Harry Collingwood",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19893.jpg",
@@ -96,7 +68,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "8",
     "title": "20.000 Mijlen onder Zee: Oostelijk Halfrond",
     "authors": "Jules Verne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20193.jpg",
@@ -105,7 +77,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "9",
     "title": "Adventure",
     "authors": "Jack London",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4468.jpg",
@@ -114,25 +86,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
-    "title": "Kidnapped",
-    "authors": "Robert Louis Stevenson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-11159.jpg",
-    "source_url": "https://manybooks.net/titles/stevensonro421421.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "13",
-    "title": "The Sea Wolf",
-    "authors": "Jack London",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4493.jpg",
-    "source_url": "https://manybooks.net/titles/londonjaetext97cwolf10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "14",
+    "rank": "10",
     "title": "The Wreck of the Titan",
     "authors": "Morgan Robertson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20363.jpg",
@@ -141,16 +95,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
-    "title": "The Coral Island",
-    "authors": "Robert Michael Ballantyne",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-748.jpg",
-    "source_url": "https://manybooks.net/titles/ballantyetext96coril10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
+    "rank": "11",
     "title": "The Diary of a U-boat Commander",
     "authors": "Sir King-Hall Stephen",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-194.jpg",
@@ -159,7 +104,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "12",
     "title": "Among Malay Pirates",
     "authors": "G. A. Henty",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3471.jpg",
@@ -168,7 +113,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "13",
     "title": "Blackbeard",
     "authors": "B. Barker",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12963.jpg",
@@ -177,7 +122,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "14",
     "title": "Captains Courageous",
     "authors": "Rudyard Kipling",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4134.jpg",
@@ -186,16 +131,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
-    "title": "The Loss of the S.S. Titanic",
-    "authors": "Lawrence Beesley",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-992.jpg",
-    "source_url": "https://manybooks.net/titles/beesleyletext04lsttn10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "21",
+    "rank": "15",
     "title": "20.000 Mijlen onder Zee: Westelijk Halfrond",
     "authors": "Jules Verne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-8237.jpg",
@@ -204,7 +140,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "16",
     "title": "Jack Mason, the Old Sailor",
     "authors": "Francis Channing Woodworth",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12035.jpg",
@@ -213,7 +149,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "17",
     "title": "Robinson Crusoe",
     "authors": "Daniel Defoe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2118.jpg",

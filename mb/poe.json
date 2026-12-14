@@ -180,15 +180,6 @@
   },
   {
     "rank": "20",
-    "title": "Divina Commedia: Inferno",
-    "authors": "Dante Alighieri",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-1999.jpg",
-    "source_url": "https://manybooks.net/titles/danteetext971ddc809a.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "21",
     "title": "The Madman",
     "authors": "Kahlil Gibran",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2841.jpg",
@@ -197,7 +188,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "Unscrambled Eggs",
     "authors": "Nadia Brown",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/eggs.jpg",
@@ -206,7 +197,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5719.jpg",

@@ -15,20 +15,6 @@
   },
   {
     "rank": "2",
-    "title": "Dracula",
-    "authors": "Bram Stoker",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6694.jpg",
-    "source_url": "https://manybooks.net/titles/stokerbretext95dracu12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The world's best-known vampire story begins by following a naive young Englishman as he visits Transylvania to meet a client, the mysterious Count Dracula. Upon revealing his true nature, Dracula boards a ship for England, where chilling and gruesome disasters begin to befall the people of London...",
-    "excerpt": "ll and opened up the lofty, snow-covered peak of a mountain, which seemed, as we wound on our serpentine way, to be right before us.\n\n\"Look! Isten szek!\"--\"God's seat!\"--and he crossed himself reverently.\n\nAs we wound on our endless way, and the sun sank lower and lower behind us, the shadows of the evening began to creep round us. This was emphasized by the fact that the snowy mountain-top still held the sunset, and seemed to glow out with a delicate cool pink. Here and there we passed Cszeks and slovaks, all in picturesque attire, but I noticed that goitre was painfully prevalent. By the roadside were many crosses, and as we swept by, my companions all crossed themselves. Here and there was a peasant man or woman kneeling before a shrine, who did not even turn round as we approached, but seemed in the self-surrender of devotion to have neither eyes nor ears for the outer world. There were many things new to me. For instance, hay-ricks in the trees, and here and there very beautiful masses of wee",
-    "published": 1897,
-    "pages": 347,
-    "downloads": 168946
-  },
-  {
-    "rank": "3",
     "title": "The Invisible Man",
     "authors": "H. G. Wells",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7340.jpg",
@@ -42,7 +28,7 @@
     "downloads": 131046
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5719.jpg",
@@ -55,20 +41,7 @@
     "downloads": 117928
   },
   {
-    "rank": "5",
-    "title": "Grimms' Fairy Tales",
-    "authors": "Jacob Grimm / Wilhelm Grimm",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3050.jpg",
-    "source_url": "https://manybooks.net/titles/grimmetext01grimm10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "Based on translations of Kinder und Hausmarchen by Edgar Taylor and Marian Edwardes.",
-    "excerpt": "ing at the window where the merrymaking was, and called to him to come in; and he could not withstand the temptation, but went in, and forgot the golden bird and his country in the same manner.\n\nTime passed on again, and the youngest son too wished to set out into the wide world to seek for the golden bird; but his father would not listen to it for a long while, for he was very fond of his son, and was afraid that some ill luck might happen to him also, and prevent his coming back. However, at last it was agreed he should go, for he would not rest at home; and as he came to the wood, he met the fox, and heard the same good counsel. But he was thankful to the fox, and did not attempt his life as his brothers had done; so the fox said, 'Sit upon my tail, and you will travel faster.' So he sat down, and the fox began to run, and away they went over stock and stone so quick that their hair whistled in the wind.\n\nWhen they came to the village, the son followed the fox's counsel, and without looking about him w",
-    "pages": 238,
-    "downloads": 58534
-  },
-  {
-    "rank": "6",
+    "rank": "4",
     "title": "Clarimonde",
     "authors": "Théophile Gautier",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-18294.jpg",
@@ -82,21 +55,7 @@
     "downloads": 56027
   },
   {
-    "rank": "7",
-    "title": "Metamorphosis",
-    "authors": "Franz Kafka",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4056.jpg",
-    "source_url": "https://manybooks.net/titles/kafkafraetext04metam10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "Translated by David Wyllie.",
-    "excerpt": "lerk, while his father continued to speak through the door. \"He isn't well, please believe me. Why else would Gregor have missed a train! The lad only ever thinks about the business. It nearly makes me cross the way he never goes out in the evenings; he's been in town for a week now but stayed home every evening. He sits with us in the kitchen and just reads the paper or studies train timetables. His idea of relaxation is working with his fretsaw. He's made a little frame, for instance, it only took him two or three evenings, you'll be amazed how nice it is; it's hanging up in his room; you'll see it as soon as Gregor opens the door. Anyway, I'm glad you're here; we wouldn't have been able to get Gregor to open the door by ourselves; he's so stubborn; and I'm sure he isn't well, he said this morning that he is, but he isn't.\"\n\n\"I'll be there in a moment\", said Gregor slowly and thoughtfully, but without moving so that he would not miss any word of the conversation. \"Well I can't think of any other wa",
-    "published": 1912,
-    "pages": 53,
-    "downloads": 63411
-  },
-  {
-    "rank": "8",
+    "rank": "5",
     "title": "The Dunwich Horror",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-13096.jpg",
@@ -110,16 +69,20 @@
     "downloads": 41797
   },
   {
-    "rank": "9",
+    "rank": "6",
     "title": "The Case of Charles Dexter Ward",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-13126.jpg",
     "source_url": "https://manybooks.net/titles/lovecrafthother06charlesdexterward.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "excerpt": "successive Gaol Lane and King Street of other periods - he would look upward to the east and see the arched flight of steps to which the highway had to resort in climbing the slope, and downward to the west, glimpsing the old brick colonial schoolhouse that smiles across the road at the ancient Sign of Shakespeare's Head where the Providence Gazette and Country-Journal was printed before the Revolution. Then came the exquisite First Baptist Church of 1775, luxurious with its matchless Gibbs steeple, and the Georgian roofs and cupolas hovering by. Here and to the southward the neighbourhood became better, flowering at last into a marvellous group of early mansions; but still the little ancient lanes led off down the precipice to the west, spectral in their many-gabled archaism and dipping to a riot of iridescent decay where the wicked old water-front recalls its proud East India days amidst polyglot vice and squalor, rotting wharves, and blear-eyed ship-chandleries, with such surviving alley names as Packet, B",
+    "published": 1941,
+    "pages": 129,
+    "downloads": 34479
   },
   {
-    "rank": "10",
+    "rank": "7",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5720.jpg",
@@ -128,7 +91,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "8",
     "title": "The Shadow Over Innsmouth",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-13097.jpg",
@@ -137,7 +100,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "9",
     "title": "The Book of Were-Wolves",
     "authors": "Sabine Baring-Gould",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-881.jpg",
@@ -146,7 +109,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "10",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5723.jpg",
@@ -155,7 +118,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "11",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5722.jpg",
@@ -164,7 +127,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "12",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5721.jpg",
@@ -173,7 +136,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "13",
     "title": "The Dreams in the Witch-House",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28331.jpg",
@@ -182,7 +145,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "14",
     "title": "Color Out of Space",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27854.jpg",
@@ -191,7 +154,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "15",
     "title": "The Horror in the Museum",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28339.jpg",
@@ -200,7 +163,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "16",
     "title": "The Damned",
     "authors": "Algernon Blackwood",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-8129.jpg",
@@ -209,7 +172,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "17",
     "title": "Hypnos",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13148.jpg",
@@ -218,7 +181,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "18",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
@@ -227,7 +190,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "19",
     "title": "The Killing Complex",
     "authors": "K G Leslie",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91b2tyoB0tL._SL1500_.jpg",
@@ -236,7 +199,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "20",
     "title": "The Reaper of Washington County",
     "authors": "Steven Banner",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91l6RAz9eyL._SL1500_.jpg",
@@ -245,7 +208,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "21",
     "title": "Mostly Dark",
     "authors": "Miranda Kate",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/515GTzpfjJL.jpeg",
@@ -254,7 +217,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "22",
     "title": "Fosgate's Game",
     "authors": "David C. Cassidy",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51Kz3Z_2B2Q6L.jpeg",
@@ -263,7 +226,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "23",
     "title": "Devoured",
     "authors": "Jason Brant",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/dev.jpg",
@@ -272,7 +235,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "24",
     "title": "Reality: Mental Damnation",
     "authors": "Konn Lavery",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/reality.jpg",
@@ -281,7 +244,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "25",
     "title": "Beach Town: Apocalypse",
     "authors": "Thomas Maxwell-Harrison",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/beach.jpeg",
@@ -290,7 +253,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "26",
     "title": "Revolt of the Rats",
     "authors": "Reed Blitzerman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/rats.jpg",
@@ -299,7 +262,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "27",
     "title": "Ash - A Thriller",
     "authors": "Jason Brant",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/ash.jpg",
@@ -308,7 +271,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "28",
     "title": "Resurrection: A Zombie Novel",
     "authors": "Michael J. Totten",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/res.jpg",
@@ -317,7 +280,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "29",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5719.jpg",

@@ -15,20 +15,6 @@
   },
   {
     "rank": "2",
-    "title": "The Analysis of Mind",
-    "authors": "Bertrand Russell",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6031.jpg",
-    "source_url": "https://manybooks.net/titles/russellbetext01analmd10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "This book has grown out of an attempt to harmonize two different tendencies, one in psychology, the other in physics, with both of which I find myself in sympathy, although at first sight they might seem inconsistent. On the one hand, many psychologists, especially those of the behaviourist school, tend to adopt what is essentially a materialistic position, as a matter of method if not of metaphysics. They make psychology increasingly dependent on physiology and external observation, and tend to think of matter as something much more solid and indubitable than mind. Meanwhile the physicists, especially Einstein and other exponents of the theory of relativity, have been making \"matter\" less and less material. Their world consists of \"events,\" from which \"matter\" is derived by a logical construction. Whoever reads, for example, Professor Eddington's \"Space, Time and Gravitation\" (Cambridge University Press, 1920), will see that an old-fashioned materialism can receive no support from modern physics. I think that what has permanent value in the outlook of the behaviourists is the feeling that physics is the most fundamental science at present in existence. But this position cannot be called materialistic, if, as seems to be the case, physics does not assume the existence of matter.",
-    "excerpt": "suggestions; also to Mr. A. Wohlgemuth for much very useful information as regards important literature. I have also to acknowledge the help of the editor of this Library of Philosophy, Professor Muirhead, for several suggestions by which I have profited.\n\nThe work has been given in the form of lectures both in London and Peking, and one lecture, that on Desire, has been published in the Athenaeum.\n\nThere are a few allusions to China in this book, all of which were written before I had been in China, and are not intended to be taken by the reader as geographically accurate. I have used \"China\" merely as a synonym for \"a distant country,\" when I wanted illustrations of unfamiliar things.\n\nPeking, January 1921.\n\nCONTENTS\n\nI. Recent Criticisms of \"Consciousness\" II. Instinct and Habit III. Desire and Feeling IV. Influence of Past History on Present Occurrences in Living Organisms V. Psychological and Physical Causal Laws VI. Introspection VII. The Definition of Perception VIII.Sensati",
-    "published": 1921,
-    "pages": 206,
-    "downloads": 93718
-  },
-  {
-    "rank": "3",
     "title": "How to Analyze People on Sight",
     "authors": "Elsie Lincoln Benedict / Ralph Paine Benedict",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-25948.jpg",
@@ -42,7 +28,7 @@
     "downloads": 69881
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Criminal Psychology",
     "authors": "Hans Gross",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3055.jpg",
@@ -56,7 +42,7 @@
     "downloads": 68261
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "Dream Psychology",
     "authors": "Sigmund Freud",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-10112.jpg",
@@ -70,7 +56,7 @@
     "downloads": 60770
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "Applied Psychology: Driving Power of Thought",
     "authors": "Warren Hilton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28376.jpg",
@@ -83,7 +69,7 @@
     "downloads": 58804
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "Applied Psychology: Making Your Own World",
     "authors": "Warren Hilton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-23743.jpg",
@@ -92,7 +78,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "Group Psychology and The Analysis of The Ego",
     "authors": "Sigmund Freud",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-31068.jpg",
@@ -101,7 +87,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "The Book of Courage",
     "authors": "John Thomson Faris",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-27818.jpg",
@@ -110,7 +96,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "Malignant Self Love",
     "authors": "Samuel Vaknin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-7125.jpg",
@@ -119,7 +105,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "Hidden Symbolism of Alchemy and the Occult Arts",
     "authors": "Herbert Silberer",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-23094.jpg",
@@ -128,7 +114,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "The Science of Human Nature",
     "authors": "William Henry Pyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13576.jpg",
@@ -137,7 +123,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "The Trained Memory",
     "authors": "Warren Hilton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12905.jpg",
@@ -146,7 +132,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "The Beautiful",
     "authors": "Vernon Lee",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22422.jpg",
@@ -155,7 +141,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "Leonardo da Vinci",
     "authors": "Sigmund Freud",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-29563.jpg",
@@ -164,7 +150,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "Applied Psychology for Nurses",
     "authors": "Mary F. Porter",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14168.jpg",
@@ -173,7 +159,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "Self Mastery Through Conscious Autosuggestion",
     "authors": "Emile Coué",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-22586.jpg",
@@ -182,7 +168,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "The Achievements of Luther Trant",
     "authors": "Edwin Balmer",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22039.jpg",
@@ -191,7 +177,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "The Expression of Emotion in Man and Animals",
     "authors": "Charles Darwin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2029.jpg",
@@ -200,7 +186,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "The Development Psychology of Psychopathology",
     "authors": "Sam Vaknin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-7116.jpg",
@@ -209,7 +195,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "Power of Mental Imagery",
     "authors": "Warren Hilton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-18106.jpg",
@@ -218,7 +204,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "Psychology",
     "authors": "Robert S. Woodworth",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-26799.jpg",
@@ -227,7 +213,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Child Versus Parent",
     "authors": "Stephen Samuel Wise",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27486.jpg",
@@ -236,7 +222,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "Quit Your Worrying!",
     "authors": "George Wharton James",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-8785.jpg",
@@ -245,7 +231,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "24",
     "title": "Love for a Deaf Rebel",
     "authors": "Derrick King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Love_20for_20a_20Deaf_20Rebel_20eBook_20Edition.jpg",

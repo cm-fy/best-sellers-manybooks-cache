@@ -15,34 +15,6 @@
   },
   {
     "rank": "2",
-    "title": "The Communist Manifesto",
-    "authors": "Karl Marx / Frederick Engels",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4741.jpg",
-    "source_url": "https://manybooks.net/titles/marxengelsetext93manif12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "One of the world's most influential political manuscripts. Commissioned by the Communist League and written by communist theorists Karl Marx and Friedrich Engels, it laid out the League's purposes and program. It presents an analytical approach to the class struggle (historical and present) and the problems of capitalism, rather than a prediction of communism's potential future forms.--Wikipedia",
-    "excerpt": "we find almost everywhere a complicated arrangement of society into various orders, a manifold gradation of social rank. In ancient Rome we have patricians, knights, plebeians, slaves; in the Middle Ages, feudal lords, vassals, guild-masters, journeymen, apprentices, serfs; in almost all of these classes, again, subordinate gradations.\n\nThe modern bourgeois society that has sprouted from the ruins of feudal society has not done away with class antagonisms. It has but established new classes, new conditions of oppression, new forms of struggle in place of the old ones. Our epoch, the epoch of the bourgeoisie, possesses, however, this distinctive feature: it has simplified the class antagonisms: Society as a whole is more and more splitting up into two great hostile camps, into two great classes, directly facing each other: Bourgeoisie and Proletariat.\n\nFrom the serfs of the Middle Ages sprang the chartered burghers of the earliest towns. From these burgesses the first elements of the bourgeoisie we",
-    "published": 1888,
-    "pages": 43,
-    "downloads": 216953
-  },
-  {
-    "rank": "3",
-    "title": "Adventures of Huckleberry Finn",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7032.jpg",
-    "source_url": "https://manybooks.net/titles/twainmaretext93hfinn12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The drifting journey of Huck and his friend Jim, a runaway slave, down the Mississippi River on their raft may be one of the most enduring images of escape and freedom in all of American literature. Although the society it satirized was already history at the time of publication, the book was quite controversial, and has remained so to this day.",
-    "excerpt": "as stumped, and set still. I was most ready to cry; but all at once I thought of a way, and so I offered them Miss Watson--they could kill her. Everybody said:\n\n\"Oh, she'll do. That's all right. Huck can come in.\"\n\nThen they all stuck a pin in their fingers to get blood to sign with, and I made my mark on the paper.\n\n\"Now,\" says Ben Rogers, \"what's the line of business of this Gang?\"\n\n\"Nothing only robbery and murder,\" Tom said.\n\n\"But who are we going to rob?--houses, or cattle, or--\"\n\n\"Stuff! stealing cattle and such things ain't robbery; it's burglary,\" says Tom Sawyer. \"We ain't burglars. That ain't no sort of style. We are highwaymen. We stop stages and carriages on the road, with masks on, and kill the people and take their watches and money.\"\n\n\"Must we always kill the people?\"\n\n\"Oh, certainly. It's best. Some authorities think different, but mostly it's considered best to kill them--except some that you bring to the cave here, and keep them till they're ra",
-    "published": 1884,
-    "pages": 305,
-    "downloads": 210502
-  },
-  {
-    "rank": "4",
     "title": "The Age of Reason",
     "authors": "D. J. Medley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5421.jpg",
@@ -56,7 +28,7 @@
     "downloads": 134182
   },
   {
-    "rank": "5",
+    "rank": "3",
     "title": "Ulysses",
     "authors": "James Joyce",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4050.jpg",
@@ -70,7 +42,7 @@
     "downloads": 109609
   },
   {
-    "rank": "6",
+    "rank": "4",
     "title": "The ''Genius''",
     "authors": "Theodore Dreiser",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-27181.jpg",
@@ -84,7 +56,7 @@
     "downloads": 98474
   },
   {
-    "rank": "7",
+    "rank": "5",
     "title": "The Call of the Wild",
     "authors": "Jack London",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4471.jpg",
@@ -98,7 +70,7 @@
     "downloads": 97823
   },
   {
-    "rank": "8",
+    "rank": "6",
     "title": "Canterbury Tales and Other Poems",
     "authors": "Geoffrey Chaucer",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-1646.jpg",
@@ -112,7 +84,7 @@
     "downloads": 61293
   },
   {
-    "rank": "9",
+    "rank": "7",
     "title": "An Inquiry into the Nature and Causes of the Wealth of…",
     "authors": "Adam Smith / Germain Garnier",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6487.jpg",
@@ -126,25 +98,21 @@
     "downloads": 61335
   },
   {
-    "rank": "10",
+    "rank": "8",
     "title": "The Arabian Nights Entertainments",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-14.jpg",
     "source_url": "https://manybooks.net/titles/anonetext04arnsc10.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "The exact origin of the Tales, which appear in the Arabic as \"The Thousand and One Nights,\" is unknown. The Caliph Haroon al Rusheed, who, figures in so lifelike a manner in many of the stories, was a contemporary of the Emperor Charlemagne, and there is internal evidence that the collection was made in the Arabic language about the end of the tenth century.",
+    "excerpt": "rely delivered from the black vapour which disturbed it. Pray do me the favour to tell me why you were so melancholy, and wherefore you are no longer so.\"\n\nThe king of Tartary continued for some time as if he had been meditating and contriving what he should answer; but at last replied, \"You are my sultan and master; but excuse me, I beseech you, from answering your question.\" \"No, dear brother,\" said the sultan, \"you must answer me, I will take no denial.\" Shaw- zummaun, not being able to withstand these pressing entreaties, replied, \"Well then, brother, I will satisfy you, since you command me ;\" and having told him the story of the queen of Samarcand's treachery \"This,\" said he, \"was the cause of my grief; judge whether I had not sufficient reason for my depression.\"\n\n\"O! my brother,\" said the sultan, (in a tone which shewed what interest he took in the king of Tartary's affliction), \"what a horrible event do you tell me! I commend you for punishing the traitors who offered you such an outrage.",
+    "published": 1890,
+    "pages": 1201,
+    "downloads": 47286
   },
   {
-    "rank": "11",
-    "title": "Eve's Diary",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-11892.jpg",
-    "source_url": "https://manybooks.net/titles/twainmar85258525.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "12",
+    "rank": "9",
     "title": "Ten Days That Shook the World",
     "authors": "John Reed",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-5859.jpg",
@@ -153,7 +121,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "10",
     "title": "The Rights of Man",
     "authors": "Thomas Paine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5424.jpg",
@@ -162,16 +130,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
-    "title": "Candide",
-    "authors": "Voltaire",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-10165.jpg",
-    "source_url": "https://manybooks.net/titles/voltaireother05candide.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "15",
+    "rank": "11",
     "title": "The Decameron of Giovanni Boccaccio",
     "authors": "Giovanni Boccaccio",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19242.jpg",
@@ -180,7 +139,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "12",
     "title": "Candide",
     "authors": "Voltaire",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15396.jpg",
@@ -189,7 +148,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "13",
     "title": "On the Duty of Civil Disobedience",
     "authors": "Henry David Thoreau",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6906.jpg",
@@ -198,7 +157,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "14",
     "title": "Simon Called Peter",
     "authors": "Robert Keable",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-9840.jpg",
@@ -207,7 +166,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "15",
     "title": "Master Flea",
     "authors": "E. T. A. Hoffmann",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-27591.jpg",
@@ -216,7 +175,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "16",
     "title": "Reginald Cruden",
     "authors": "Talbot Baines Reed",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16553.jpg",
@@ -225,7 +184,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "17",
     "title": "Salmelan heinätalkoot",
     "authors": "Olli Wuorinen",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-26659.jpg",
@@ -234,7 +193,16 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "18",
+    "title": "The Paladin Chronicles",
+    "authors": "—",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "19",
     "title": "The Meaning of Androsia",
     "authors": "Eric Bush",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71ptosLYoRL._SL1360_.jpg",
@@ -243,7 +211,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "20",
     "title": "Hope In Cripple Creek",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
@@ -252,7 +220,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "21",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
@@ -261,7 +229,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "22",
     "title": "Echoes Rising",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61ukauOWE-L._SL1500__0.jpg",
@@ -270,7 +238,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "23",
     "title": "The Ranch went Quiet",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover_md.jpg",
@@ -279,7 +247,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "24",
     "title": "Sea Of Dreams",
     "authors": "DA Henneman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
@@ -288,7 +256,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "25",
     "title": "Breeze Spells and Bridegrooms",
     "authors": "Sarah Wallace and S.O. Callahan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
@@ -297,7 +265,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "26",
     "title": "The Elephant in the Ivy",
     "authors": "Alexander Greengaard",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/9154AjFyUfL._SL1500_.jpg",
@@ -306,7 +274,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "27",
     "title": "Sam Says NO!",
     "authors": "Dean R Giles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81iVW7uMLUL._SL1500_.jpg",
@@ -315,7 +283,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "28",
     "title": "The Billionaire’s Secret Heart",
     "authors": "Ivy Layne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
@@ -324,20 +292,11 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "29",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
     "source_url": "https://manybooks.net/titles/a-convenient-risk",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "33",
-    "title": "The Asteroid Heist",
-    "authors": "Rex Hurst",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71SDXK_2BFCUL._SL1500_.jpg",
-    "source_url": "https://manybooks.net/titles/the-asteroid-heist",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

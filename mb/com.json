@@ -132,7 +132,12 @@
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-21578.jpg",
     "source_url": "https://manybooks.net/titles/shawgeor33283328.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "When the brains of the average reader become tangled up in the mazes of Mr. Shaw's latest offering, \"Man and Superman,\" he will wonder, long before its close, whether he, or the author, is crazy. That is, if he takes the book seriously. If he does not, he will enjoy himself thoroughly, but will have failed to appreciate the spirit and intention of the work's creator.",
+    "excerpt": "ave himself from cipherdom, find an affirmative position. His thousand and three affairs of gallantry, after becoming, at most, two immature intrigues leading to sordid and prolonged complications and humiliations, have been discarded altogether as unworthy of his philosophic dignity and compromising to his newly acknowledged position as the founder of a school. Instead of pretending to read Ovid he does actually read Schopenhaur and Nietzsche, studies Westermarck, and is concerned for the future of the race instead of for the freedom of his own instincts. Thus his profligacy and his dare-devil airs have gone the way of his sword and mandoline into the rag shop of anachronisms and superstitions. In fact, he is now more Hamlet than Don Juan; for though the lines put into the actor's mouth to indicate to the pit that Hamlet is a philosopher are for the most part mere harmonious platitude which, with a little debasement of the word-music, would be properer to Pecksniff, yet if you separate the real hero, inartic",
+    "published": 1903,
+    "pages": 176,
+    "downloads": 16501
   },
   {
     "rank": "11",
@@ -262,6 +267,15 @@
   },
   {
     "rank": "25",
+    "title": "The Paladin Chronicles",
+    "authors": "—",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "26",
     "title": "The Meaning of Androsia",
     "authors": "Eric Bush",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71ptosLYoRL._SL1360_.jpg",
@@ -270,7 +284,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "27",
     "title": "Hope In Cripple Creek",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
@@ -279,7 +293,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "28",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
@@ -288,7 +302,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "29",
     "title": "Echoes Rising",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61ukauOWE-L._SL1500__0.jpg",
@@ -297,7 +311,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "30",
     "title": "The Ranch went Quiet",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover_md.jpg",
@@ -306,7 +320,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "31",
     "title": "Sea Of Dreams",
     "authors": "DA Henneman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
@@ -315,7 +329,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "32",
     "title": "Breeze Spells and Bridegrooms",
     "authors": "Sarah Wallace and S.O. Callahan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
@@ -324,7 +338,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "33",
     "title": "The Elephant in the Ivy",
     "authors": "Alexander Greengaard",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/9154AjFyUfL._SL1500_.jpg",
@@ -333,7 +347,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "33",
+    "rank": "34",
     "title": "Sam Says NO!",
     "authors": "Dean R Giles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81iVW7uMLUL._SL1500_.jpg",
@@ -342,7 +356,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "34",
+    "rank": "35",
     "title": "The Billionaire’s Secret Heart",
     "authors": "Ivy Layne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
@@ -351,20 +365,11 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "35",
+    "rank": "36",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
     "source_url": "https://manybooks.net/titles/a-convenient-risk",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "36",
-    "title": "The Asteroid Heist",
-    "authors": "Rex Hurst",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71SDXK_2BFCUL._SL1500_.jpg",
-    "source_url": "https://manybooks.net/titles/the-asteroid-heist",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

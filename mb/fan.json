@@ -82,19 +82,6 @@
   },
   {
     "rank": "7",
-    "title": "Grimms' Fairy Tales",
-    "authors": "Jacob Grimm / Wilhelm Grimm",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3050.jpg",
-    "source_url": "https://manybooks.net/titles/grimmetext01grimm10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "Based on translations of Kinder und Hausmarchen by Edgar Taylor and Marian Edwardes.",
-    "excerpt": "ing at the window where the merrymaking was, and called to him to come in; and he could not withstand the temptation, but went in, and forgot the golden bird and his country in the same manner.\n\nTime passed on again, and the youngest son too wished to set out into the wide world to seek for the golden bird; but his father would not listen to it for a long while, for he was very fond of his son, and was afraid that some ill luck might happen to him also, and prevent his coming back. However, at last it was agreed he should go, for he would not rest at home; and as he came to the wood, he met the fox, and heard the same good counsel. But he was thankful to the fox, and did not attempt his life as his brothers had done; so the fox said, 'Sit upon my tail, and you will travel faster.' So he sat down, and the fox began to run, and away they went over stock and stone so quick that their hair whistled in the wind.\n\nWhen they came to the village, the son followed the fox's counsel, and without looking about him w",
-    "pages": 238,
-    "downloads": 58534
-  },
-  {
-    "rank": "8",
     "title": "Clarimonde",
     "authors": "Théophile Gautier",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-18294.jpg",
@@ -108,7 +95,7 @@
     "downloads": 56027
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "Helga: Out of Hedgelands",
     "authors": "Rick Johnson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/47.jpg",
@@ -121,7 +108,7 @@
     "downloads": 49830
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "Beauty and the Beast",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15431.jpg",
@@ -130,7 +117,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "The Arabian Nights Entertainments",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-14.jpg",
@@ -139,7 +126,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "The Dunwich Horror",
     "authors": "H. P. Lovecraft",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-13096.jpg",
@@ -148,16 +135,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
-    "title": "Adventures of Pinocchio",
-    "authors": "Carlo Collodi",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12523.jpg",
-    "source_url": "https://manybooks.net/titles/collodic500500.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "14",
+    "rank": "12",
     "title": "Household Stories by the Brothers Grimm",
     "authors": "Jacob Grimm / Wilhelm Grimm",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-14705.jpg",
@@ -166,7 +144,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "13",
     "title": "The Coming of the Fairies",
     "authors": "Arthur Conan Doyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-47506.jpg",
@@ -175,16 +153,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
-    "title": "Ayesha",
-    "authors": "H. Rider Haggard",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3098.jpg",
-    "source_url": "https://manybooks.net/titles/haggardhetext04aysha10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "17",
+    "rank": "14",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5720.jpg",
@@ -193,7 +162,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "15",
     "title": "The Book of the Thousand Nights and a Night, vol 1",
     "authors": "Sir Richard Francis Burton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1423.jpg",
@@ -202,16 +171,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
-    "title": "She",
-    "authors": "H. Rider Haggard",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3131.jpg",
-    "source_url": "https://manybooks.net/titles/haggardhetext02shrhe10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "20",
+    "rank": "16",
     "title": "The Arabian Nights Entertainments",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-9.jpg",
@@ -220,7 +180,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "17",
     "title": "Alice's Abenteuer im Wonderland",
     "authors": "Lewis Carroll",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15230.jpg",
@@ -229,7 +189,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "18",
     "title": "Worlds Unseen",
     "authors": "Rachel Starr Thomson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28930.jpg",
@@ -238,7 +198,16 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "19",
+    "title": "The Paladin Chronicles",
+    "authors": "—",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "20",
     "title": "Sea Of Dreams",
     "authors": "DA Henneman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
@@ -247,7 +216,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "21",
     "title": "Breeze Spells and Bridegrooms",
     "authors": "Sarah Wallace and S.O. Callahan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
@@ -256,7 +225,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "22",
     "title": "Sister Witches",
     "authors": "Felicia Jedlicka",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71vkwDJ4xLL._SL1500_.jpg",
@@ -265,7 +234,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "23",
     "title": "We Are Voulhire",
     "authors": "Matthew Tysz",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/718FDOkkAOL._SY522_.jpg",
@@ -274,7 +243,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "24",
     "title": "The Eye of Nefertiti",
     "authors": "Maria Luisa Lang",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/818PzlMj_2B8L._SL1500__20_281_29.jpg",
@@ -283,7 +252,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "25",
     "title": "Heir To Magic",
     "authors": "Adam K. Watts",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/816llyMY73L._SL1500_.jpg",
@@ -292,7 +261,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "26",
     "title": "Bloodstone",
     "authors": "M. J. Mallon",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/911UqTqLvMS._SL1500_.jpg",
@@ -301,7 +270,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "27",
     "title": "Shadowland",
     "authors": "C.M. Gray",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91A1che6roL._SL1500_.jpg",
@@ -310,7 +279,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "28",
     "title": "Knowledge Revealed",
     "authors": "D.S. Williams",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/A1JBFNQThkL._SL1500_.jpg",
@@ -319,7 +288,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "29",
     "title": "Grave Cargo",
     "authors": "Jami Gray",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91NFFldIIqL._SL1500_.jpg",
@@ -328,20 +297,11 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "33",
+    "rank": "30",
     "title": "Trial by Sorcery",
     "authors": "Richard Fierce",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91qRbebr-zL._SL1500_.jpg",
     "source_url": "https://manybooks.net/titles/trial-by-sorcery",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "34",
-    "title": "War Of The Animals",
-    "authors": "Jonathan DeCoteau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/8157SgW4qjL._SL1500_.jpg",
-    "source_url": "https://manybooks.net/titles/war-of-the-animals",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

@@ -1,29 +1,20 @@
 [
   {
     "rank": "1",
-    "title": "Walden",
-    "authors": "Henry David Thoreau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6908.jpg",
-    "source_url": "https://manybooks.net/titles/thoreauhetext95waldn10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "When I wrote the following pages, or rather the bulk of them, I lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only. I lived there two years and two months. At present I am a sojourner in civilized life again.",
-    "excerpt": ", if not before. It is said that Deucalion and Pyrrha created men by throwing stones over their heads behind them:--\n\nInde genus durum sumus, experiensque laborum,\n\nEt documenta damus qua simus origine nati.\n\nOr, as Raleigh rhymes it in his sonorous way,--\n\n\"From thence our kind hard-hearted is, enduring pain and care, Approving that our bodies of a stony nature are.\"\n\nSo much for a blind obedience to a blundering oracle, throwing the stones over their heads behind them, and not seeing where they fell.\n\nMost men, even in this comparatively free country, through mere ignorance and mistake, are so occupied with the factitious cares and superfluously coarse labors of life that its finer fruits cannot be plucked by them. Their fingers, from excessive toil, are too clumsy and tremble too much for that. Actually, the laboring man has not leisure for a true integrity day by day; he cannot afford to sustain the manliest relations to men; his labor would be depreciated in the ma",
-    "published": 1854,
-    "pages": 244,
-    "downloads": 84361
-  },
-  {
-    "rank": "2",
     "title": "Autobiography of Benjamin Franklin",
     "authors": "Benjamin Franklin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15662.jpg",
     "source_url": "https://manybooks.net/titles/franklinben2020320203-8.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "Franklin told the story of his life, as he himself says, for the benefit of his posterity. He wanted to help them by the relation of his own rise from obscurity and poverty to eminence and wealth. He is not unmindful of the importance of his public services and their recognition, yet his accounts of these achievements are given only as a part of the story, and the vanity displayed is incidental and in keeping with the honesty of the recital. There is nothing of the impossible in the method and practice of Franklin as he sets them forth. The youth who reads the fascinating story is astonished to find that Franklin in his early years struggled with the same everyday passions and difficulties that he himself experiences, and he loses the sense of discouragement that comes from a realization of his own shortcomings and inability to attain. Edited by Frank Woodworth Pine.",
+    "excerpt": "Franklin's longest work, and yet it is only a fragment. The first part, written as a letter to his son, William Franklin, was not intended for publication; and the composition is more informal and the narrative more personal than in the second part, from 1730 on, which was written with a view to publication. The entire manuscript shows little evidence of revision. In fact, the expression is so homely and natural that his grandson, William Temple Franklin, in editing the work changed some of the phrases because he thought them inelegant and vulgar.\n\nFranklin began the story of his life while on a visit to his friend, Bishop Shipley, at Twyford, in Hampshire, southern England, in 1771. He took the manuscript, completed to 1731, with him when he returned to Philadelphia in 1775. It was left there with his other papers when he went to France in the following year, and disappeared during the confusion incident to the Revolution. Twenty-three pages of closely written manuscript fell into the hands of Abel Jam",
+    "published": 1916,
+    "pages": 176,
+    "downloads": 61361
   },
   {
-    "rank": "3",
+    "rank": "2",
     "title": "Hymns and Hymnwriters of Denmark",
     "authors": "Jens Christian Aaberg",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24959.jpg",
@@ -32,7 +23,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Alexander the Great",
     "authors": "Jacob Abbott",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-25970.jpg",
@@ -41,7 +32,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "Abraham Lincoln",
     "authors": "Thomas Mears Eddy",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13884.jpg",
@@ -50,7 +41,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "The Age of Invention",
     "authors": "Holland Thompson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6903.jpg",
@@ -59,7 +50,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "My Life and Work",
     "authors": "Henry Ford",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2658.jpg",
@@ -68,7 +59,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "The Autobiography of Ben Franklin",
     "authors": "Benjamin Franklin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2696.jpg",
@@ -77,7 +68,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "Abraham Lincoln",
     "authors": "George Haven Putnam",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12111.jpg",
@@ -86,7 +77,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "The Autobiography of Charles Darwin",
     "authors": "Charles Darwin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2025.jpg",
@@ -95,7 +86,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "An Iron Will",
     "authors": "Abner Bayley / Orison Swett Marden",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-17121.jpg",
@@ -104,7 +95,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "Leonardo da Vinci",
     "authors": "Sigmund Freud",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-29563.jpg",
@@ -113,7 +104,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Adventures in Friendship",
     "authors": "David Grayson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12246.jpg",
@@ -122,7 +113,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "Germinal",
     "authors": "Émile Zola",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-13875.jpg",
@@ -131,7 +122,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "Plutarch's Lives",
     "authors": "Plutarch",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5717.jpg",
@@ -140,7 +131,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "Beethoven",
     "authors": "Thomas Tapper",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-29991.jpg",
@@ -149,7 +140,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "Abraham Lincoln, a History -- Volume 2",
     "authors": "John Hay / John G. Nicolay",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-15608.jpg",
@@ -158,7 +149,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "Underground",
     "authors": "Suelette Dreyfus",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2326.jpg",
@@ -167,7 +158,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "'Indiscretions' of Lady Susan",
     "authors": "Lady Susan Townley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19417.jpg",
@@ -176,7 +167,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "Abraham Lincoln",
     "authors": "Baron Charnwood Godfrey Rathbone Benson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13551.jpg",
@@ -185,7 +176,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "Jesus the Christ",
     "authors": "James E. Talmage",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27258.jpg",
@@ -194,7 +185,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "The Diary of a U-boat Commander",
     "authors": "Sir King-Hall Stephen",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-194.jpg",
@@ -203,7 +194,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Napoleon Bonaparte",
     "authors": "John S. C. Abbott",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-442.jpg",
@@ -212,7 +203,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "Captains of Industry",
     "authors": "James Parton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-15517.jpg",
@@ -221,7 +212,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "24",
     "title": "Love for a Deaf Rebel",
     "authors": "Derrick King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Love_20for_20a_20Deaf_20Rebel_20eBook_20Edition.jpg",
@@ -230,20 +221,11 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "25",
     "title": "From Silicon Valley to Swaziland",
     "authors": "Rick & Wendy Walleigh",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/silicon.jpg",
     "source_url": "https://manybooks.net/titles/from-silicon-valley-to-swaziland",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "27",
-    "title": "Walden",
-    "authors": "Henry David Thoreau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6908.jpg",
-    "source_url": "https://manybooks.net/titles/thoreauhetext95waldn10.html",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

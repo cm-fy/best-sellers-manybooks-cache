@@ -29,34 +29,6 @@
   },
   {
     "rank": "3",
-    "title": "Anthem",
-    "authors": "Ayn Rand",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5832.jpg",
-    "source_url": "https://manybooks.net/titles/randaynetext98anthm10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "\"A dystopian fiction novella by Ayn Rand, first published in 1938. It takes place at some unspecified future date when mankind has entered another dark age as a result of the evils of irrationality and collectivism and the weaknesses of socialistic thinking and economics.\"--Wikipedia",
-    "excerpt": "hey reach their fifteenth year. Then they go to work. In the Home of the Students we arose when the big bell rang in the tower and we went to our beds when it rang again. Before we removed our garments, we stood in the great sleeping hall, and we raised our right arms, and we said all together with the three Teachers at the head:\n\n\"We are nothing. Mankind is all. By the grace of our brothers are we allowed our lives. We exist through, by and for our brothers who are the State. Amen.\"\n\nThen we slept. The sleeping halls were white and clean and bare of all things save one hundred beds.\n\nWe, Equality 7-2521, were not happy in those years in the Home of the Students. It was not that the learning was too hard for us. It was that the learning was too easy. This is a great sin, to be born with a head which is too quick. It is not good to be different from our brothers, but it is evil to be superior to them. The Teachers told us so, and they frowned when they looked upon us.\n\nSo we fought against thi",
-    "published": 1938,
-    "pages": 70,
-    "downloads": 71069
-  },
-  {
-    "rank": "4",
-    "title": "A Journey to the Centre of the Earth",
-    "authors": "Jules Verne",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-10748.jpg",
-    "source_url": "https://manybooks.net/titles/vernejul1885718857-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "First published in England by Griffith and Farran in 1871, this edition is not a translation at all but a complete re-write of the novel, with portions added and omitted, and names changed. A better translation is A Journey into the Interior of the Earth translated by Rev. F. A. Malleson.",
-    "excerpt": "ore to share our meal. To satisfy my conscience, I ate for both.\n\nThe old cook and housekeeper was nearly out of her mind. After taking so much trouble, to find her master not appear at dinner was to her a sad disappointment--which, as she occasionally watched the havoc I was making on the viands, became also alarm. If my uncle were to come to table after all?\n\nSuddenly, just as I had consumed the last apple and drunk the last glass of wine, a terrible voice was heard at no great distance. It was my uncle roaring for me to come to him. I made very nearly one leap of it--so loud, so fierce was his tone.\n\nCHAPTER 2\n\nTHE MYSTERIOUS PARCHMENT\n\n[Illustration: Runic Glyphs]\n\n\"I Declare,\" cried my uncle, striking the table fiercely with his fist, \"I declare to you it is Runic--and contains some wonderful secret, which I must get at, at any price.\"\n\nI was about to reply when he stopped me.\n\n\"Sit down,\" he said,",
-    "published": 1871,
-    "pages": 274,
-    "downloads": 65763
-  },
-  {
-    "rank": "5",
     "title": "The Machine Stops",
     "authors": "E. M. Forster",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-17173.jpg",
@@ -70,7 +42,7 @@
     "downloads": 57845
   },
   {
-    "rank": "6",
+    "rank": "4",
     "title": "After the Cure",
     "authors": "Deirdre Gould",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/48.jpg",
@@ -83,16 +55,7 @@
     "downloads": 58289
   },
   {
-    "rank": "7",
-    "title": "Accelerando",
-    "authors": "Charles Stross",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-10610.jpg",
-    "source_url": "https://manybooks.net/titles/strosscother05accelerando-txt.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "8",
+    "rank": "5",
     "title": "Agent to the Stars",
     "authors": "John Scalzi",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12996.jpg",
@@ -101,7 +64,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "6",
     "title": "''And That's How It Was, Officer''",
     "authors": "Ralph Sholto",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27939.jpg",
@@ -110,7 +73,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "7",
     "title": "2 B R O 2 B",
     "authors": "Kurt Vonnegut",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16767.jpg",
@@ -119,7 +82,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "8",
     "title": "For the Win",
     "authors": "Cory Doctorow",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27708.jpg",
@@ -128,7 +91,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "9",
     "title": "Accidental Death",
     "authors": "Peter Baily",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-19958.jpg",
@@ -137,7 +100,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "10",
     "title": "The Aliens",
     "authors": "Murray Leinster",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19571.jpg",
@@ -146,7 +109,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "11",
     "title": "...After a Few Words...",
     "authors": "Randall Garrett",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-19464.jpg",
@@ -155,16 +118,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
-    "title": "From the Earth to the Moon",
-    "authors": "Jules Verne",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7158.jpg",
-    "source_url": "https://manybooks.net/titles/vernejuletext93moon10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
+    "rank": "12",
     "title": "Abandoned",
     "authors": "Jules Verne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28789.jpg",
@@ -173,7 +127,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "13",
     "title": "At the Earth's Core",
     "authors": "Edgar Rice Burroughs",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1387.jpg",
@@ -182,7 +136,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "14",
     "title": "Advanced Chemistry",
     "authors": "Jack G. Huekels",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22417.jpg",
@@ -191,7 +145,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "15",
     "title": "Hellhounds of the Cosmos",
     "authors": "Clifford Donald Simak",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22509.jpg",
@@ -200,7 +154,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "16",
     "title": "Echoes Rising",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61ukauOWE-L._SL1500__0.jpg",
@@ -209,7 +163,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "17",
     "title": "The Ranch went Quiet",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover_md.jpg",
@@ -218,7 +172,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "18",
     "title": "The Asteroid Heist",
     "authors": "Rex Hurst",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71SDXK_2BFCUL._SL1500_.jpg",
@@ -227,7 +181,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "19",
     "title": "Hidden City",
     "authors": "M S Lawson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/08d1e7f9-199e-48f3-91e7-f5d2a1473026.jpg",
@@ -236,7 +190,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "20",
     "title": "Playing in The Rain",
     "authors": "Sandra. J. Jackson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91Ab0EH10BL._SL1500_.jpg",
@@ -245,7 +199,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "21",
     "title": "Dawn of Rebellion",
     "authors": "Michelle Lynn",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91HfHF_2BFNKL._SL1500_.jpg",
@@ -254,7 +208,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "22",
     "title": "Blackwing",
     "authors": "Stephen Drake",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91KbzQkmoUL._SL1500_.jpg",
@@ -263,7 +217,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "23",
     "title": "28 Days",
     "authors": "Sue Parritt",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81KTtaZUNbS._SL1500_.jpg",
@@ -272,7 +226,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "24",
     "title": "Genesis",
     "authors": "Nicolette Fuller",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81Ug4hbbK2L._SL1500_.jpg",
@@ -281,7 +235,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "25",
     "title": "War Of The Animals",
     "authors": "Jonathan DeCoteau",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/8157SgW4qjL._SL1500_.jpg",
@@ -290,7 +244,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "26",
     "title": "When Totems Fall",
     "authors": "Wayne C Stewart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41inUaUyziL.jpg",
@@ -299,7 +253,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "27",
     "title": "Desa Kincaid - Bounty Hunter",
     "authors": "R.S. Penney",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51QR6kx0DrL.jpeg",

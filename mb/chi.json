@@ -1,20 +1,6 @@
 [
   {
     "rank": "1",
-    "title": "Adventures of Huckleberry Finn",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7032.jpg",
-    "source_url": "https://manybooks.net/titles/twainmaretext93hfinn12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The drifting journey of Huck and his friend Jim, a runaway slave, down the Mississippi River on their raft may be one of the most enduring images of escape and freedom in all of American literature. Although the society it satirized was already history at the time of publication, the book was quite controversial, and has remained so to this day.",
-    "excerpt": "as stumped, and set still. I was most ready to cry; but all at once I thought of a way, and so I offered them Miss Watson--they could kill her. Everybody said:\n\n\"Oh, she'll do. That's all right. Huck can come in.\"\n\nThen they all stuck a pin in their fingers to get blood to sign with, and I made my mark on the paper.\n\n\"Now,\" says Ben Rogers, \"what's the line of business of this Gang?\"\n\n\"Nothing only robbery and murder,\" Tom said.\n\n\"But who are we going to rob?--houses, or cattle, or--\"\n\n\"Stuff! stealing cattle and such things ain't robbery; it's burglary,\" says Tom Sawyer. \"We ain't burglars. That ain't no sort of style. We are highwaymen. We stop stages and carriages on the road, with masks on, and kill the people and take their watches and money.\"\n\n\"Must we always kill the people?\"\n\n\"Oh, certainly. It's best. Some authorities think different, but mostly it's considered best to kill them--except some that you bring to the cave here, and keep them till they're ra",
-    "published": 1884,
-    "pages": 305,
-    "downloads": 210502
-  },
-  {
-    "rank": "2",
     "title": "A Pair of Schoolgirls",
     "authors": "Angela Brazil",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28679.jpg",
@@ -27,7 +13,7 @@
     "downloads": 98128
   },
   {
-    "rank": "3",
+    "rank": "2",
     "title": "ABC's of Science",
     "authors": "Charles Oliver",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5349.jpg",
@@ -36,7 +22,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Oliver Twist",
     "authors": "Charles Dickens",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-2199.jpg",
@@ -45,34 +31,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "5",
-    "title": "Aesop's Fables",
-    "authors": "Aesop",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-479.jpg",
-    "source_url": "https://manybooks.net/titles/aesopetext91aesop11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "6",
-    "title": "Grimms' Fairy Tales",
-    "authors": "Jacob Grimm / Wilhelm Grimm",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3050.jpg",
-    "source_url": "https://manybooks.net/titles/grimmetext01grimm10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
-    "title": "Through the Looking Glass",
-    "authors": "Lewis Carroll",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1571.jpg",
-    "source_url": "https://manybooks.net/titles/carrollletext91lglass19.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "8",
+    "rank": "4",
     "title": "Laughing Last",
     "authors": "Jane Abbott",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-46458.jpg",
@@ -81,7 +40,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "5",
     "title": "Beauty and the Beast",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15431.jpg",
@@ -90,16 +49,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
-    "title": "Adventures of Pinocchio",
-    "authors": "Carlo Collodi",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12523.jpg",
-    "source_url": "https://manybooks.net/titles/collodic500500.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "11",
+    "rank": "6",
     "title": "Household Stories by the Brothers Grimm",
     "authors": "Jacob Grimm / Wilhelm Grimm",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-14705.jpg",
@@ -108,7 +58,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "7",
     "title": "The Adventures of Odysseus and The Tales of Troy",
     "authors": "Padraic Colum",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-10779.jpg",
@@ -117,7 +67,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "8",
     "title": "For the Win",
     "authors": "Cory Doctorow",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27708.jpg",
@@ -126,7 +76,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "9",
     "title": "Kim",
     "authors": "Rudyard Kipling",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4141.jpg",
@@ -135,7 +85,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "10",
     "title": "Alice's Abenteuer im Wonderland",
     "authors": "Lewis Carroll",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15230.jpg",
@@ -144,7 +94,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "11",
     "title": "All the Way to Fairyland",
     "authors": "Evelyn Sharp",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-25720.jpg",
@@ -153,7 +103,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "12",
     "title": "A Wonder Book and Tanglewood Tales",
     "authors": "Nathaniel Hawthorne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-35377.jpg",
@@ -162,7 +112,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "13",
     "title": "Aesop's Fables",
     "authors": "Aesop",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-480.jpg",
@@ -171,7 +121,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "14",
     "title": "The Magic Nuts",
     "authors": "Mrs. Molesworth",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Group.png",
@@ -180,7 +130,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "15",
     "title": "The Jungle Book",
     "authors": "Rudyard Kipling",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4139.jpg",
@@ -189,7 +139,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "16",
     "title": "The Stinging Tree",
     "authors": "Luke King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28432.jpg",
@@ -198,7 +148,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "17",
     "title": "Across the Spanish Main",
     "authors": "Harry Collingwood",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19893.jpg",
@@ -207,7 +157,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "18",
     "title": "Harding's Luck",
     "authors": "E. Nesbit",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24110.jpg",
@@ -216,7 +166,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "19",
     "title": "The Elephant in the Ivy",
     "authors": "Alexander Greengaard",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/9154AjFyUfL._SL1500_.jpg",
@@ -225,7 +175,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "20",
     "title": "Sam Says NO!",
     "authors": "Dean R Giles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81iVW7uMLUL._SL1500_.jpg",
@@ -234,7 +184,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "21",
     "title": "Firmament: Radialloy",
     "authors": "J. Grace Pennington",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/512sIyTDRYL.jpeg",
@@ -243,7 +193,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "22",
     "title": "Artania: The Pharaoh's Cry",
     "authors": "Laurie Woodward",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51Nsb9uNuUL.jpeg",
@@ -252,7 +202,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "23",
     "title": "Marked",
     "authors": "Katrina Cope",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51Ft01zf3SL._SY346_.jpg",
@@ -261,7 +211,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "24",
     "title": "The Frights of Fiji",
     "authors": "Sunayna Prasad",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/fiji.jpg",
@@ -270,7 +220,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "25",
     "title": "Skylar Robbins: The Mystery of the Hidden Jewels",
     "authors": "Carrie Cross",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51Gp779TaUL.jpeg",
@@ -279,7 +229,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "26",
     "title": "Children of the Knight",
     "authors": "Michael J. Bowler",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51iuuouLesL.jpg",
@@ -288,7 +238,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "27",
     "title": "First Magic",
     "authors": "Raven Steele",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51rA3SCr4GL.jpg",
@@ -297,7 +247,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "33",
+    "rank": "28",
     "title": "Secrets and Guardians: Devious Intentions",
     "authors": "H. Chambers",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/secrets.jpg",
@@ -306,7 +256,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "34",
+    "rank": "29",
     "title": "Telescope Jim",
     "authors": "J. S. Lome",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/jim.jpg",
@@ -315,7 +265,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "35",
+    "rank": "30",
     "title": "The Ultimate Sacrifice",
     "authors": "Talia Jager",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/ultimate.jpg",

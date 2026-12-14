@@ -1,38 +1,19 @@
 [
   {
     "rank": "1",
-    "title": "Dracula",
-    "authors": "Bram Stoker",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6694.jpg",
-    "source_url": "https://manybooks.net/titles/stokerbretext95dracu12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The world's best-known vampire story begins by following a naive young Englishman as he visits Transylvania to meet a client, the mysterious Count Dracula. Upon revealing his true nature, Dracula boards a ship for England, where chilling and gruesome disasters begin to befall the people of London...",
-    "excerpt": "ll and opened up the lofty, snow-covered peak of a mountain, which seemed, as we wound on our serpentine way, to be right before us.\n\n\"Look! Isten szek!\"--\"God's seat!\"--and he crossed himself reverently.\n\nAs we wound on our endless way, and the sun sank lower and lower behind us, the shadows of the evening began to creep round us. This was emphasized by the fact that the snowy mountain-top still held the sunset, and seemed to glow out with a delicate cool pink. Here and there we passed Cszeks and slovaks, all in picturesque attire, but I noticed that goitre was painfully prevalent. By the roadside were many crosses, and as we swept by, my companions all crossed themselves. Here and there was a peasant man or woman kneeling before a shrine, who did not even turn round as we approached, but seemed in the self-surrender of devotion to have neither eyes nor ears for the outer world. There were many things new to me. For instance, hay-ricks in the trees, and here and there very beautiful masses of wee",
-    "published": 1897,
-    "pages": 347,
-    "downloads": 168946
-  },
-  {
-    "rank": "2",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5719.jpg",
     "source_url": "https://manybooks.net/titles/poeedgaretext00poe1v10.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "Edgar Allan Poe, An Appreciation Life of Poe, by James Russell Lowell Death of Poe, by N. P. Willis The Unparalled Adventures of One Hans Pfall The Gold Bug Four Beasts in One The Murders in the Rue Morgue (Audio version) The Mystery of Marie Rogêt The Balloon Hoax MS. Found in a Bottle The Oval Portrait",
+    "excerpt": "ly analyzing the mysteries of the human mind; such tales of illusion and banter as \"The Premature Burial\" and \"The System of Dr. Tarr and Professor Fether\"; such bits of extravaganza as \"The Devil in the Belfry\" and \"The Angel of the Odd\"; such tales of adventure as \"The Narrative of Arthur Gordon Pym\"; such papers of keen criticism and review as won for Poe the enthusiastic admiration of Charles Dickens, although they made him many enemies among the over-puffed minor American writers so mercilessly exposed by him; such poems of beauty and melody as \"The Bells,\" \"The Haunted Palace,\" \"Tamerlane,\" \"The City in the Sea\" and \"The Raven.\" What delight for the jaded senses of the reader is this enchanted domain of wonder-pieces! What an atmosphere of beauty, music, color! What resources of imagination, construction, analysis and absolute art! One might almost sympathize with Sarah Helen Whitman, who, confessing to a half faith in the old superstition of the significance of anagrams, found, in the transposed letter",
+    "pages": 207,
+    "downloads": 117928
   },
   {
-    "rank": "3",
-    "title": "Jane Eyre",
-    "authors": "Charlotte Brontë",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-1239.jpg",
-    "source_url": "https://manybooks.net/titles/brontechetext98janey11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "4",
+    "rank": "2",
     "title": "The Castle of Otranto",
     "authors": "Horace Walpole",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7218.jpg",
@@ -41,7 +22,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "5",
+    "rank": "3",
     "title": "Dracula's Guest",
     "authors": "Bram Stoker",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15180.jpg",
@@ -50,16 +31,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
-    "title": "The Mysteries of Udolpho",
-    "authors": "Ann Ward Radcliffe",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-5803.jpg",
-    "source_url": "https://manybooks.net/titles/radcliffetext02udolf10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
+    "rank": "4",
     "title": "Varney the Vampire",
     "authors": "Thomas Preskett Prest",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4914.jpg",
@@ -68,7 +40,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "5",
     "title": "The Romance of the Forest",
     "authors": "Ann Radcliffe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-11595.jpg",
@@ -77,7 +49,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "6",
     "title": "The Dead Alive",
     "authors": "Wilkie Collins",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1788.jpg",
@@ -86,7 +58,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "7",
     "title": "The Castle of Wolfenbach",
     "authors": "Eliza Parsons",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-19985.jpg",
@@ -95,7 +67,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "8",
     "title": "The Last Man",
     "authors": "Mary Wollstonecraft Shelley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13386.jpg",
@@ -104,7 +76,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "9",
     "title": "The Man",
     "authors": "Bram Stoker",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6698.jpg",
@@ -113,7 +85,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "10",
     "title": "The Castles of Athlin and Dunbayne",
     "authors": "Ann Radcliffe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11593.jpg",
@@ -122,7 +94,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "11",
     "title": "The Wyvern Mystery, vol. 1",
     "authors": "Joseph Sheridan Le Fanu",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24731.jpg",
@@ -131,7 +103,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "12",
     "title": "Nightmare Abbey",
     "authors": "Thomas Love Peacock",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12034.jpg",
@@ -140,7 +112,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "13",
     "title": "The Radio Detectives",
     "authors": "A. Hyatt Verrill",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-31500.jpg",
@@ -149,7 +121,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "14",
     "title": "I misteri del castello d'Udolfo, vol. 1",
     "authors": "Ann Ward Radcliffe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-29063.jpg",
@@ -158,7 +130,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "15",
     "title": "I misteri del castello d'Udolfo, vol. 2",
     "authors": "Ann Ward Radcliffe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-29064.jpg",
@@ -167,7 +139,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "16",
     "title": "The Wyvern Mystery, vol. 2",
     "authors": "Joseph Sheridan Le Fanu",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-25788.jpg",
@@ -176,7 +148,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "17",
     "title": "I misteri del castello d'Udolfo, vol. 4",
     "authors": "Ann Ward Radcliffe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-29066.jpg",
@@ -185,7 +157,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "18",
     "title": "Wylder's Hand",
     "authors": "Joseph Sheridan Le Fanu",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12366.jpg",
@@ -194,7 +166,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "19",
     "title": "Zastrozzi",
     "authors": "Percy Bysshe Shelley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24051.jpg",
@@ -203,7 +175,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "20",
     "title": "I misteri del castello d'Udolfo, vol. 3",
     "authors": "Ann Ward Radcliffe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-29065.jpg",
@@ -212,7 +184,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "21",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
@@ -221,20 +193,11 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "22",
     "title": "Collected Works of Poe",
     "authors": "Edgar Allan Poe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5719.jpg",
     "source_url": "https://manybooks.net/titles/poeedgaretext00poe1v10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "26",
-    "title": "Dracula",
-    "authors": "Bram Stoker",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6694.jpg",
-    "source_url": "https://manybooks.net/titles/stokerbretext95dracu12.html",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

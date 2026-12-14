@@ -15,20 +15,6 @@
   },
   {
     "rank": "2",
-    "title": "Accelerando",
-    "authors": "Charles Stross",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-10610.jpg",
-    "source_url": "https://manybooks.net/titles/strosscother05accelerando-txt.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The book is a collection of nine short stories telling the tale of three generations of a highly dysfunctional family before, during, and after a technological singularity. It was originally written as a series of novelettes and novellas, all published in Asimov's Science Fiction magazine in the period 2001 to 2004. The first three stories follow the character of \"venture altruist\" Manfred Macx starting in the early 21st Century, the second three stories follow his daughter Amber, and the final three focus largely on her son Sirhan in the completely transformed world at the end of the century. Winner of the 2006 Locus Award for Best Science Fiction Novel. Copyright (c) Charles Stross, 2005.",
-    "excerpt": "parody of bacterial plasmid exchange, so fast that, by the time the windfall tax demands are served, the targets don't exist anymore, even though the same staff are working on the same software in the same Mumbai cubicle farms.\n\nWelcome to the twenty-first century.\n\nThe permanent floating meatspace party Manfred is hooking up with is a strange attractor for some of the American exiles cluttering up the cities of Europe this decade - not trustafarians, but honest-to-God political dissidents, draft dodgers, and terminal outsourcing victims. It's the kind of place where weird connections are made and crossed lines make new short circuits into the future, like the street cafes of Switzerland where the pre Great War Russian exiles gathered. Right now it's located in the back of De Wildemann's, a three-hundred-year old brown cafe with a list of brews that runs to sixteen pages and wooden walls stained the color of stale beer. The air is thick with the smells of tobacco, brewer's yeast, and melatonin sp",
-    "published": 2005,
-    "pages": 819,
-    "downloads": 49405
-  },
-  {
-    "rank": "3",
     "title": "For the Win",
     "authors": "Cory Doctorow",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-27708.jpg",
@@ -42,7 +28,7 @@
     "downloads": 31231
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "2012",
     "authors": "Mike Cooper",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-23132.jpg",
@@ -56,7 +42,7 @@
     "downloads": 27653
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "This Unhappy Planet",
     "authors": "Marc Horne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-27842.jpg",
@@ -70,7 +56,7 @@
     "downloads": 25536
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "Living History",
     "authors": "Ben Essex",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-26371.jpg",
@@ -84,7 +70,7 @@
     "downloads": 22351
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "Binary",
     "authors": "Jay Caselberg",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-25220.jpg",
@@ -98,7 +84,7 @@
     "downloads": 21258
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "All Things Are Lights",
     "authors": "Robert J. Shea",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18680.jpg",
@@ -112,7 +98,7 @@
     "downloads": 19364
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "Delver Magic I: Sanctum's Breach",
     "authors": "Jeff Inlo",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-25947.jpg",
@@ -126,16 +112,21 @@
     "downloads": 18909
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "The Jargon File",
     "authors": "Eric S. Raymond",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-15892.jpg",
     "source_url": "https://manybooks.net/titles/raymondericetext02jarg422.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "This document is a collection of slang terms used by various subcultures of computer hackers. Though some technical material is included for background and flavor, it is not a technical dictionary; what we describe here is the language hackers use among themselves for fun, social communication, and technical debate. [20 Aug 2000]",
+    "excerpt": "ele-1983, but external conditions caused the `temporary' freeze to become permanent.\n\nThe AI Lab culture had been hit hard in the late 1970s by funding cuts and the resulting administrative decision to use vendor-supported hardware and software instead of homebrew whenever possible. At MIT, most AI work had turned to dedicated LISP Machines. At the same time, the commercialization of AI technology lured some of the AI Lab's best and brightest away to startups along the Route 128 strip in Massachusetts and out West in Silicon Valley. The startups built LISP machines for MIT; the central MIT-AI computer became a [45]TWENEX system rather than a host for the AI hackers' beloved [46]ITS.\n\nThe Stanford AI Lab had effectively ceased to exist by 1980, although the SAIL computer continued as a Computer Science Department resource until 1991. Stanford became a major [47]TWENEX site, at one point operating more than a dozen TOPS-20 systems; but by the mid-1980s most of the interesting software work was being",
+    "published": 2000,
+    "pages": 1569,
+    "downloads": 17730
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "Ancient and Modern Physics",
     "authors": "Thomas E. Willson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-8001.jpg",
@@ -144,7 +135,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "'The Bitter Chain of Slavery': Reflections on Slavery …",
     "authors": "Keith Bradley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16320.jpg",
@@ -153,7 +144,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Little Brother",
     "authors": "Cory Doctorow",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20764.jpg",
@@ -162,7 +153,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "The Beach Scene",
     "authors": "Albert Berg",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-29390.jpg",
@@ -171,7 +162,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "12 Steps",
     "authors": "Darren R. Hawkins",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-21550.jpg",
@@ -180,7 +171,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "Seven Swords",
     "authors": "Michael E. Shea",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24119.jpg",
@@ -189,7 +180,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "The Ware Tetralogy",
     "authors": "Rudy Rucker",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28266.jpg",
@@ -198,7 +189,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "Corvus",
     "authors": "L. Lee Lowe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28692.jpg",
@@ -207,7 +198,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "Buddy Holly is Alive and Well on Ganymede",
     "authors": "Bradley Denton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24994.jpg",
@@ -216,7 +207,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "Bicycle Shop Murder",
     "authors": "Robert Burton Robinson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22171.jpg",
@@ -225,7 +216,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "His Robot Girlfriend",
     "authors": "Wesley Allison",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-25167.jpg",
@@ -234,7 +225,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "(Nothing But) Flowers",
     "authors": "John G. McDaid",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-23932.jpg",
@@ -243,7 +234,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Geek Mafia",
     "authors": "Rick Dakan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-16146.jpg",
@@ -252,16 +243,16 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
-    "title": "Makers",
-    "authors": "Cory Doctorow",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-29792.jpg",
-    "source_url": "https://manybooks.net/titles/doctorow3452734527.html",
+    "rank": "23",
+    "title": "The Paladin Chronicles",
+    "authors": "—",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "24",
     "title": "The Meaning of Androsia",
     "authors": "Eric Bush",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71ptosLYoRL._SL1360_.jpg",
@@ -270,7 +261,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "25",
     "title": "Hope In Cripple Creek",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
@@ -279,7 +270,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "26",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
@@ -288,7 +279,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "27",
     "title": "Echoes Rising",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61ukauOWE-L._SL1500__0.jpg",
@@ -297,7 +288,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "28",
     "title": "The Ranch went Quiet",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover_md.jpg",
@@ -306,7 +297,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "29",
     "title": "Sea Of Dreams",
     "authors": "DA Henneman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
@@ -315,7 +306,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "30",
     "title": "Breeze Spells and Bridegrooms",
     "authors": "Sarah Wallace and S.O. Callahan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
@@ -324,7 +315,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "31",
     "title": "The Elephant in the Ivy",
     "authors": "Alexander Greengaard",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/9154AjFyUfL._SL1500_.jpg",
@@ -333,7 +324,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "33",
+    "rank": "32",
     "title": "Sam Says NO!",
     "authors": "Dean R Giles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81iVW7uMLUL._SL1500_.jpg",
@@ -342,7 +333,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "34",
+    "rank": "33",
     "title": "The Billionaire’s Secret Heart",
     "authors": "Ivy Layne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
@@ -351,20 +342,11 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "35",
+    "rank": "34",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
     "source_url": "https://manybooks.net/titles/a-convenient-risk",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "36",
-    "title": "The Asteroid Heist",
-    "authors": "Rex Hurst",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71SDXK_2BFCUL._SL1500_.jpg",
-    "source_url": "https://manybooks.net/titles/the-asteroid-heist",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

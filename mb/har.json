@@ -1,20 +1,6 @@
 [
   {
     "rank": "1",
-    "title": "Crime and Punishment",
-    "authors": "Fyodor Dostoyevsky",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-2262.jpg",
-    "source_url": "https://manybooks.net/titles/dostoyevetext018crmp10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "From the Russian master of psychological characterizations, this novel portrays the carefully planned murder of a miserly, aged pawnbroker by a destitute Saint Petersburg student named Raskolnikov, followed by the emotional, mental, and physical effects of that action. Translated by Constance Garnett.",
-    "excerpt": "u two roubles last time for your ring and one could buy it quite new at a jeweler's for a rouble and a half.\"\n\n\"Give me four roubles for it, I shall redeem it, it was my father's. I shall be getting some money soon.\"\n\n\"A rouble and a half, and interest in advance, if you like!\"\n\n\"A rouble and a half!\" cried the young man.\n\n\"Please yourself\"--and the old woman handed him back the watch. The young man took it, and was so angry that he was on the point of going away; but checked himself at once, remembering that there was nowhere else he could go, and that he had had another object also in coming.\n\n\"Hand it over,\" he said roughly.\n\nThe old woman fumbled in her pocket for her keys, and disappeared behind the curtain into the other room. The young man, left standing alone in the middle of the room, listened inquisitively, thinking. He could hear her unlocking the chest of drawers.\n\n\"It must be the top drawer,\" he reflected. \"So she carries the keys in a pocket on the right",
-    "published": 1866,
-    "pages": 491,
-    "downloads": 159634
-  },
-  {
-    "rank": "2",
     "title": "Don Quixote",
     "authors": "Miguel de Cervantes Saavedra",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-1621.jpg",
@@ -28,25 +14,7 @@
     "downloads": 112483
   },
   {
-    "rank": "3",
-    "title": "Anna Karenina",
-    "authors": "graf Tolstoy Leo",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6931.jpg",
-    "source_url": "https://manybooks.net/titles/tolstoyletext98nkrnn11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "4",
-    "title": "The Bhagavad-Gita",
-    "authors": "—",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-43.jpg",
-    "source_url": "https://manybooks.net/titles/anonetext00bgita10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
+    "rank": "2",
     "title": "The Prince",
     "authors": "Niccolò Machiavelli",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4652.jpg",
@@ -55,7 +23,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "3",
     "title": "The Pilgrim's Progress",
     "authors": "John Bunyan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1338.jpg",
@@ -64,7 +32,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "4",
     "title": "David Copperfield",
     "authors": "Charles Dickens",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2173.jpg",
@@ -73,7 +41,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "5",
     "title": "An Inquiry into the Nature and Causes of the Wealth of…",
     "authors": "Adam Smith / Germain Garnier",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6487.jpg",
@@ -82,7 +50,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "6",
     "title": "All For Love",
     "authors": "John Dryden",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2332.jpg",
@@ -91,7 +59,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "7",
     "title": "Vanity Fair",
     "authors": "William Makepeace Thackeray",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6884.jpg",
@@ -100,7 +68,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "8",
     "title": "The Confessions of Saint Augustine",
     "authors": "Saint Augustine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-689.jpg",
@@ -109,7 +77,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "9",
     "title": "Emerson's Essays",
     "authors": "Ralph Waldo Emerson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-10803.jpg",
@@ -118,7 +86,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "10",
     "title": "The Autobiography of Ben Franklin",
     "authors": "Benjamin Franklin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2696.jpg",
@@ -127,7 +95,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "11",
     "title": "History of the Peloponnesian War",
     "authors": "Thucydides",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6914.jpg",
@@ -136,7 +104,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "12",
     "title": "Household Tales",
     "authors": "Wilhelm Grimm / Jacob Grimm",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3051.jpg",
@@ -145,7 +113,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "13",
     "title": "Plutarch's Lives",
     "authors": "Plutarch",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5717.jpg",
@@ -154,7 +122,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "14",
     "title": "Father Goriot",
     "authors": "Honoré de Balzac",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-791.jpg",
@@ -163,7 +131,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "15",
     "title": "The Golden Sayings of Epictetus",
     "authors": "Epictetus",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2513.jpg",
@@ -172,7 +140,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "16",
     "title": "The History of Herodotus, volume 1",
     "authors": "Herodotus",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-3510.jpg",
@@ -181,7 +149,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "17",
     "title": "The Agamemnon of Aeschylus",
     "authors": "Aeschylus",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14109.jpg",
@@ -190,7 +158,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "18",
     "title": "Harvard Classics, vol 32",
     "authors": "Immanuel Kant / Ernest Renan / Giuseppe Mazzini / C. -A. Sainte-Beuve / Michel de Montaigne / Friedrich von Schiller / Gotthold Ephraim Lessing",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-232.jpg",
@@ -199,16 +167,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
-    "title": "Anna Karenina",
-    "authors": "graf Tolstoy Leo",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6931.jpg",
-    "source_url": "https://manybooks.net/titles/tolstoyletext98nkrnn11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "23",
+    "rank": "19",
     "title": "Don Quixote",
     "authors": "Miguel de Cervantes Saavedra",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-1621.jpg",

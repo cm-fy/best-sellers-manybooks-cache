@@ -1,20 +1,6 @@
 [
   {
     "rank": "1",
-    "title": "Adventures of Huckleberry Finn",
-    "authors": "Mark Twain",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7032.jpg",
-    "source_url": "https://manybooks.net/titles/twainmaretext93hfinn12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The drifting journey of Huck and his friend Jim, a runaway slave, down the Mississippi River on their raft may be one of the most enduring images of escape and freedom in all of American literature. Although the society it satirized was already history at the time of publication, the book was quite controversial, and has remained so to this day.",
-    "excerpt": "as stumped, and set still. I was most ready to cry; but all at once I thought of a way, and so I offered them Miss Watson--they could kill her. Everybody said:\n\n\"Oh, she'll do. That's all right. Huck can come in.\"\n\nThen they all stuck a pin in their fingers to get blood to sign with, and I made my mark on the paper.\n\n\"Now,\" says Ben Rogers, \"what's the line of business of this Gang?\"\n\n\"Nothing only robbery and murder,\" Tom said.\n\n\"But who are we going to rob?--houses, or cattle, or--\"\n\n\"Stuff! stealing cattle and such things ain't robbery; it's burglary,\" says Tom Sawyer. \"We ain't burglars. That ain't no sort of style. We are highwaymen. We stop stages and carriages on the road, with masks on, and kill the people and take their watches and money.\"\n\n\"Must we always kill the people?\"\n\n\"Oh, certainly. It's best. Some authorities think different, but mostly it's considered best to kill them--except some that you bring to the cave here, and keep them till they're ra",
-    "published": 1884,
-    "pages": 305,
-    "downloads": 210502
-  },
-  {
-    "rank": "2",
     "title": "The Call of the Wild",
     "authors": "Jack London",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4471.jpg",
@@ -28,7 +14,7 @@
     "downloads": 97823
   },
   {
-    "rank": "3",
+    "rank": "2",
     "title": "'Tween Snow and Fire",
     "authors": "Bertram Mitford",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28227.jpg",
@@ -41,7 +27,7 @@
     "downloads": 90733
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Fast as the Wind",
     "authors": "Nat Gould",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-35618.jpg",
@@ -50,7 +36,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "Around the World in 80 Days",
     "authors": "Jules Verne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7151.jpg",
@@ -59,16 +45,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
-    "title": "A Journey to the Centre of the Earth",
-    "authors": "Jules Verne",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-10748.jpg",
-    "source_url": "https://manybooks.net/titles/vernejul1885718857-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
+    "rank": "5",
     "title": "Robinson Crusoe",
     "authors": "Daniel Defoe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2118.jpg",
@@ -77,7 +54,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "6",
     "title": "20,000 Leagues Under the Seas (2nd version)",
     "authors": "Jules Verne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7146.jpg",
@@ -86,7 +63,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "7",
     "title": "Gulliver's Travels",
     "authors": "Jonathan Swift",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6763.jpg",
@@ -95,7 +72,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "8",
     "title": "The Thirty-Nine Steps",
     "authors": "John Buchan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1285.jpg",
@@ -104,7 +81,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "9",
     "title": "By Wit of Woman",
     "authors": "Arthur W. Marchmont",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-31012.jpg",
@@ -113,7 +90,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "10",
     "title": "The House of a Thousand Candles",
     "authors": "Meredith Nicholson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18658.jpg",
@@ -122,16 +99,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
-    "title": "Ayesha",
-    "authors": "H. Rider Haggard",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3098.jpg",
-    "source_url": "https://manybooks.net/titles/haggardhetext04aysha10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "14",
+    "rank": "11",
     "title": "King Solomon's Mines",
     "authors": "H. Rider Haggard",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3114.jpg",
@@ -140,7 +108,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "12",
     "title": "'Laramie'",
     "authors": "Charles King",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-26570.jpg",
@@ -149,7 +117,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "13",
     "title": "Kim",
     "authors": "Rudyard Kipling",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4141.jpg",
@@ -158,16 +126,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
-    "title": "She",
-    "authors": "H. Rider Haggard",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3131.jpg",
-    "source_url": "https://manybooks.net/titles/haggardhetext02shrhe10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "18",
+    "rank": "14",
     "title": "The Adventure of the Bruce-Partington Plans",
     "authors": "Arthur Conan Doyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2278.jpg",
@@ -176,7 +135,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "15",
     "title": "The Arabian Nights Entertainments",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-9.jpg",
@@ -185,7 +144,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "16",
     "title": "The Trojan Treasure Conspiracy",
     "authors": "Bruce Hutchison",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81BKM4odRLL._SL1500_.jpg",
@@ -194,7 +153,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "17",
     "title": "The Trials of the Core",
     "authors": "Michael E. Thies",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/510Lx9FrvQS.jpg",
@@ -203,7 +162,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "18",
     "title": "Induction",
     "authors": "T.K. Eldridge",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/induction.jpg",
@@ -212,7 +171,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "19",
     "title": "Fire & Water",
     "authors": "Bobbi Schemerhorn",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51UR0iKDqKL.jpeg",
@@ -221,7 +180,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "20",
     "title": "Bronze Magic",
     "authors": "Jennifer Ealey",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51R7Hxr7y1L.jpeg",
@@ -230,7 +189,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "21",
     "title": "Marked",
     "authors": "Katrina Cope",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51Ft01zf3SL._SY346_.jpg",
@@ -239,7 +198,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "22",
     "title": "Dillon Hunt And The Desert Oasis Resort",
     "authors": "Chad Stewart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51khmAhhxwL.jpeg",
@@ -248,7 +207,16 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "23",
+    "title": "Gulliver's Travels",
+    "authors": "Jonathan Swift",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6763.jpg",
+    "source_url": "https://manybooks.net/titles/swiftjonetext97gltrv10.html",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "24",
     "title": "The Thirty-Nine Steps",
     "authors": "John Buchan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1285.jpg",
@@ -257,7 +225,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "25",
     "title": "Robinson Crusoe",
     "authors": "Daniel Defoe",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-2118.jpg",
@@ -266,7 +234,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "26",
     "title": "The Man in the Iron Mask",
     "authors": "Alexandre Dumas",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3354.jpg",
@@ -275,20 +243,11 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "27",
     "title": "Around the World in 80 Days",
     "authors": "Jules Verne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7151.jpg",
     "source_url": "https://manybooks.net/titles/vernejuletext9480day11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "31",
-    "title": "The Curse of Capistrano",
-    "authors": "Harrington Strong",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-16521.jpg",
-    "source_url": "https://manybooks.net/titles/mcculleyjother07Curse_of_Capistrano.html",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

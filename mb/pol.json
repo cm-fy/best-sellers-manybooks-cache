@@ -1,20 +1,6 @@
 [
   {
     "rank": "1",
-    "title": "The Communist Manifesto",
-    "authors": "Karl Marx / Frederick Engels",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4741.jpg",
-    "source_url": "https://manybooks.net/titles/marxengelsetext93manif12.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "One of the world's most influential political manuscripts. Commissioned by the Communist League and written by communist theorists Karl Marx and Friedrich Engels, it laid out the League's purposes and program. It presents an analytical approach to the class struggle (historical and present) and the problems of capitalism, rather than a prediction of communism's potential future forms.--Wikipedia",
-    "excerpt": "we find almost everywhere a complicated arrangement of society into various orders, a manifold gradation of social rank. In ancient Rome we have patricians, knights, plebeians, slaves; in the Middle Ages, feudal lords, vassals, guild-masters, journeymen, apprentices, serfs; in almost all of these classes, again, subordinate gradations.\n\nThe modern bourgeois society that has sprouted from the ruins of feudal society has not done away with class antagonisms. It has but established new classes, new conditions of oppression, new forms of struggle in place of the old ones. Our epoch, the epoch of the bourgeoisie, possesses, however, this distinctive feature: it has simplified the class antagonisms: Society as a whole is more and more splitting up into two great hostile camps, into two great classes, directly facing each other: Bourgeoisie and Proletariat.\n\nFrom the serfs of the Middle Ages sprang the chartered burghers of the earliest towns. From these burgesses the first elements of the bourgeoisie we",
-    "published": 1888,
-    "pages": 43,
-    "downloads": 216953
-  },
-  {
-    "rank": "2",
     "title": "The Republic",
     "authors": "Plato",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5705.jpg",
@@ -27,30 +13,21 @@
     "downloads": 105203
   },
   {
-    "rank": "3",
-    "title": "Walden",
-    "authors": "Henry David Thoreau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6908.jpg",
-    "source_url": "https://manybooks.net/titles/thoreauhetext95waldn10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "When I wrote the following pages, or rather the bulk of them, I lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only. I lived there two years and two months. At present I am a sojourner in civilized life again.",
-    "excerpt": ", if not before. It is said that Deucalion and Pyrrha created men by throwing stones over their heads behind them:--\n\nInde genus durum sumus, experiensque laborum,\n\nEt documenta damus qua simus origine nati.\n\nOr, as Raleigh rhymes it in his sonorous way,--\n\n\"From thence our kind hard-hearted is, enduring pain and care, Approving that our bodies of a stony nature are.\"\n\nSo much for a blind obedience to a blundering oracle, throwing the stones over their heads behind them, and not seeing where they fell.\n\nMost men, even in this comparatively free country, through mere ignorance and mistake, are so occupied with the factitious cares and superfluously coarse labors of life that its finer fruits cannot be plucked by them. Their fingers, from excessive toil, are too clumsy and tremble too much for that. Actually, the laboring man has not leisure for a true integrity day by day; he cannot afford to sustain the manliest relations to men; his labor would be depreciated in the ma",
-    "published": 1854,
-    "pages": 244,
-    "downloads": 84361
-  },
-  {
-    "rank": "4",
+    "rank": "2",
     "title": "The Prince",
     "authors": "Niccolò Machiavelli",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4652.jpg",
     "source_url": "https://manybooks.net/titles/machiavelletext99tprnc11.html",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "Translated by W.K. Marriott.",
+    "excerpt": "r VI and his son, Cesare Borgia, the Duke Valentino, and these characters fill a large space of \"The Prince.\" Machiavelli never hesitates to cite the actions of the duke for the benefit of usurpers who wish to keep the states they have seized; he can, indeed, find no precepts to offer so good as the pattern of Cesare Borgia's conduct, insomuch that Cesare is acclaimed by some critics as the \"hero\" of \"The Prince.\" Yet in \"The Prince\" the duke is in point of fact cited as a type of the man who rises on the fortune of others, and falls with them; who takes every course that might be expected from a prudent man but the course which will save him; who is prepared for all eventualities but the one which happens; and who, when all his abilities fail to carry him through, exclaims that it was not his fault, but an extraordinary and unforeseen fatality.\n\nOn the death of Pius III, in 1503, Machiavelli was sent to Rome to watch the election of his successor, and there he saw Cesare Borgia cheated into allowing th",
+    "published": 1513,
+    "pages": 135,
+    "downloads": 77388
   },
   {
-    "rank": "5",
+    "rank": "3",
     "title": "An Inquiry into the Nature and Causes of the Wealth of…",
     "authors": "Adam Smith / Germain Garnier",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6487.jpg",
@@ -59,7 +36,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "4",
     "title": "The Rights of Man",
     "authors": "Thomas Paine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5424.jpg",
@@ -68,7 +45,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "5",
     "title": "On the Duty of Civil Disobedience",
     "authors": "Henry David Thoreau",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6906.jpg",
@@ -77,7 +54,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "6",
     "title": "A Poor Wise Man",
     "authors": "Mary Roberts Rinehart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5933.jpg",
@@ -86,7 +63,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "7",
     "title": "Democracy and Education",
     "authors": "John Dewey",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2159.jpg",
@@ -95,7 +72,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "8",
     "title": "Utopia",
     "authors": "Thomas More",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5066.jpg",
@@ -104,7 +81,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "9",
     "title": "'Indiscretions' of Lady Susan",
     "authors": "Lady Susan Townley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19417.jpg",
@@ -113,7 +90,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "10",
     "title": "Historical materialism and the economics of Karl Marx",
     "authors": "Benedetto Croce",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Group.png",
@@ -122,7 +99,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "11",
     "title": "The American Crisis",
     "authors": "Thomas Paine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5422.jpg",
@@ -131,7 +108,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "12",
     "title": "Democracy In America, vol 1",
     "authors": "Alexis de Tocqueville",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6927.jpg",
@@ -140,7 +117,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "13",
     "title": "The Panama Canal Conflict between Great Britain and th…",
     "authors": "Lassa Oppenheim",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-17723.jpg",
@@ -149,7 +126,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "14",
     "title": "With the Turks in Palestine",
     "authors": "Alexander Aaronsohn",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13196.jpg",
@@ -158,7 +135,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "15",
     "title": "The French Revolution",
     "authors": "Thomas Carlyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1529.jpg",
@@ -167,7 +144,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "16",
     "title": "Ragged Trousered Philanthropists",
     "authors": "Robert Tressell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6964.jpg",
@@ -176,7 +153,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "17",
     "title": "The Athenian Constitution",
     "authors": "Aristotle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-21563.jpg",
@@ -185,7 +162,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "18",
     "title": "Education in The Home, The Kindergarten, and The Prima…",
     "authors": "Elizabeth Palmer Peabody",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-35677.jpg",
@@ -194,7 +171,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "19",
     "title": "Two Treatises of Government",
     "authors": "John Locke",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-4455.jpg",
@@ -203,20 +180,110 @@
     "manybooks_format": "EPUB"
   },
   {
+    "rank": "20",
+    "title": "The Paladin Chronicles",
+    "authors": "—",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "21",
+    "title": "The Meaning of Androsia",
+    "authors": "Eric Bush",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71ptosLYoRL._SL1360_.jpg",
+    "source_url": "https://manybooks.net/titles/the-meaning-of-androsia",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
     "rank": "22",
-    "title": "Proposed Roads to Freedom",
-    "authors": "Bertrand Russell",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-6034.jpg",
-    "source_url": "https://manybooks.net/titles/russellbetext96rfree10.html",
+    "title": "Hope In Cripple Creek",
+    "authors": "Sara R Turnquist",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/hope-in-cripple-creek",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   },
   {
     "rank": "23",
-    "title": "Walden",
-    "authors": "Henry David Thoreau",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6908.jpg",
-    "source_url": "https://manybooks.net/titles/thoreauhetext95waldn10.html",
+    "title": "Grandfather's Pigments",
+    "authors": "Leo Di Lux",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/grandfathers-pigments",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "24",
+    "title": "Echoes Rising",
+    "authors": "Sandra Boyle",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61ukauOWE-L._SL1500__0.jpg",
+    "source_url": "https://manybooks.net/titles/echoes-rising",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "25",
+    "title": "The Ranch went Quiet",
+    "authors": "Sandra Boyle",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover_md.jpg",
+    "source_url": "https://manybooks.net/titles/the-ranch-went-quiet",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "26",
+    "title": "Sea Of Dreams",
+    "authors": "DA Henneman",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
+    "source_url": "https://manybooks.net/titles/sea-of-dreams",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "27",
+    "title": "Breeze Spells and Bridegrooms",
+    "authors": "Sarah Wallace and S.O. Callahan",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/breeze-spells-and-bridegrooms",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "28",
+    "title": "The Elephant in the Ivy",
+    "authors": "Alexander Greengaard",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/9154AjFyUfL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-elephant-in-the-ivy",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "29",
+    "title": "Sam Says NO!",
+    "authors": "Dean R Giles",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81iVW7uMLUL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/sam-says-no",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "30",
+    "title": "The Billionaire’s Secret Heart",
+    "authors": "Ivy Layne",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-billionaires-secret-heart",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "31",
+    "title": "A Convenient Risk",
+    "authors": "Sara R Turnquist",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
+    "source_url": "https://manybooks.net/titles/a-convenient-risk",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

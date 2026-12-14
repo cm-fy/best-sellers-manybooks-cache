@@ -190,15 +190,6 @@
   },
   {
     "rank": "21",
-    "title": "The Craft of Fiction",
-    "authors": "Percy Lubbock",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14533.jpg",
-    "source_url": "https://manybooks.net/titles/lubbockp1896118961-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "22",
     "title": "English Literature: Its History and Significance for t…",
     "authors": "William J. Long",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12515.jpg",
@@ -207,7 +198,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "Custom and Myth",
     "authors": "Andrew Lang",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28536.jpg",
@@ -216,11 +207,20 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "Lectures on Art",
     "authors": "John Ruskin",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14362.jpg",
     "source_url": "https://manybooks.net/titles/ruskinjo1916419164-8.html",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "24",
+    "title": "The Paladin Chronicles",
+    "authors": "—",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   },
@@ -320,15 +320,6 @@
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
     "source_url": "https://manybooks.net/titles/a-convenient-risk",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "36",
-    "title": "The Asteroid Heist",
-    "authors": "Rex Hurst",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71SDXK_2BFCUL._SL1500_.jpg",
-    "source_url": "https://manybooks.net/titles/the-asteroid-heist",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

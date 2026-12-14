@@ -29,19 +29,6 @@
   },
   {
     "rank": "3",
-    "title": "The Coral Island",
-    "authors": "Robert Michael Ballantyne",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-748.jpg",
-    "source_url": "https://manybooks.net/titles/ballantyetext96coril10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "Three boys, Ralph, Peterkin and Jack, are stranded on an island - not a realistic portrayal of such a situation, but still successful and popular in its day. Its interesting to note that The Lord of the Flies was written in response to the unrealistic behavour and racism in this book.",
-    "excerpt": "balmy breeze fanned my cheek, and I thought of home, and the garden at the back of my father's cottage, with its luxuriant flowers, and the sweet-scented honey-suckle that my dear mother trained so carefully upon the trellised porch. But the roaring of the surf put these delightful thoughts to flight, and I was back again at sea, watching the dolphins and the flying-fish, and reefing topsails off the wild and stormy Cape Horn. Gradually the roar of the surf became louder and more distinct. I thought of being wrecked far far away from my native land, and slowly opened my eyes to meet those of my companion Jack, who, with a look of intense anxiety, was gazing into my face.\n\n\"Speak to us, my dear Ralph,\" whispered Jack, tenderly, \"are you better now?\"\n\nI smiled and looked up, saying, \"Better; why, what do you mean, Jack? I'm quite well\"\n\n\"Then what are you shamming for, and frightening us in this way?\" said Peterkin, smiling through his tears; for the poor boy had been really under the impressi",
-    "published": 1857,
-    "downloads": 12633
-  },
-  {
-    "rank": "4",
     "title": "Among Malay Pirates",
     "authors": "G. A. Henty",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-3471.jpg",
@@ -54,7 +41,7 @@
     "downloads": 11434
   },
   {
-    "rank": "5",
+    "rank": "4",
     "title": "Blackbeard",
     "authors": "B. Barker",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12963.jpg",
@@ -63,7 +50,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "6",
+    "rank": "5",
     "title": "The Ghost Pirates",
     "authors": "William Hope Hodgson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-8050.jpg",
@@ -72,7 +59,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "6",
     "title": "Blackbeard: Buccaneer",
     "authors": "Ralph Delahaye Paine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20898.jpg",
@@ -81,7 +68,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
+    "rank": "7",
     "title": "The Book of Buried Treasure",
     "authors": "Ralph Delahaye Paine",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28615.jpg",
@@ -90,7 +77,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "9",
+    "rank": "8",
     "title": "The Lady and the Pirate",
     "authors": "Emerson Hough",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20403.jpg",
@@ -99,7 +86,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
+    "rank": "9",
     "title": "Caribbee",
     "authors": "Thomas Hoover",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28573.jpg",
@@ -108,7 +95,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "11",
+    "rank": "10",
     "title": "Peter and Wendy",
     "authors": "J. M. Barrie",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22096.jpg",
@@ -117,7 +104,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "11",
     "title": "On the Trail of the Space Pirates",
     "authors": "Carey Rockwell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-16595.jpg",
@@ -126,7 +113,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "12",
     "title": "Westward Ho!",
     "authors": "Charles Kingsley",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4127.jpg",
@@ -135,7 +122,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
+    "rank": "13",
     "title": "Doctor Syn",
     "authors": "Russell Thorndyke",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-27828.jpg",
@@ -144,7 +131,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "15",
+    "rank": "14",
     "title": "Ella Eris and the Pirates of Redemption",
     "authors": "Albert Berg",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28987.jpg",
@@ -153,7 +140,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "15",
     "title": "Captain Brand of the ''Centipede''",
     "authors": "Henry A. Wise",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24369.jpg",
@@ -162,7 +149,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "16",
     "title": "Kate Bonnet",
     "authors": "Frank R. Stockton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-11694.jpg",
@@ -171,7 +158,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "17",
     "title": "Famous Privateersmen and Adventurers of the Sea",
     "authors": "Charles Haven Ladd Johnston",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-22420.jpg",
@@ -180,7 +167,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "18",
     "title": "The Corsair King",
     "authors": "Mór Jókai",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-22314.jpg",
@@ -189,7 +176,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "19",
     "title": "The Great Quest",
     "authors": "Charles Boardman Hawes",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19946.jpg",
@@ -198,7 +185,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "20",
     "title": "Sir Henry Morgan, Buccaneer",
     "authors": "Cyrus Townsend Brady",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24614.jpg",
@@ -207,7 +194,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "21",
     "title": "The Expedition to Borneo of H.M.S. Dido",
     "authors": "Sir Keppel Henry / James Brooke",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-18366.jpg",
@@ -216,7 +203,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "22",
     "title": "A Pirate of the Caribbees",
     "authors": "Harry Collingwood",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-16576.jpg",
@@ -225,11 +212,20 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "23",
     "title": "The Pirate Woman",
     "authors": "Aylward Edward Dingle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-25351.jpg",
     "source_url": "https://manybooks.net/titles/dinglea3005730057-8.html",
+    "manybooks_download_url": "",
+    "manybooks_format": "EPUB"
+  },
+  {
+    "rank": "24",
+    "title": "The Paladin Chronicles",
+    "authors": "—",
+    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
+    "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   },
@@ -329,15 +325,6 @@
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
     "source_url": "https://manybooks.net/titles/a-convenient-risk",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "36",
-    "title": "The Asteroid Heist",
-    "authors": "Rex Hurst",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71SDXK_2BFCUL._SL1500_.jpg",
-    "source_url": "https://manybooks.net/titles/the-asteroid-heist",
     "manybooks_download_url": "",
     "manybooks_format": "EPUB"
   }

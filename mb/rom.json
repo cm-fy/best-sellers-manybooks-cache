@@ -1,20 +1,6 @@
 [
   {
     "rank": "1",
-    "title": "Emma",
-    "authors": "Jane Austen",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-693.jpg",
-    "source_url": "https://manybooks.net/titles/austenjaetext94emma11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "The main character, Emma Woodhouse, is described in the opening paragraph as ''handsome, clever, and rich'' but is also rather spoiled. As a result of the recent marriage of her former governess, Emma prides herself on her ability to matchmake, and proceeds to take under her wing an illegitimate orphan, Harriet Smith, whom she hopes to marry off to the vicar, Mr Elton. So confident is she that she persuades Harriet to reject a proposal from a young farmer who is a much more suitable partner for the girl.",
-    "excerpt": "sly.\"\n\n\"Only one more, papa; only for Mr. Elton. Poor Mr. Elton! You like Mr. Elton, papa,--I must look about for a wife for him. There is nobody in Highbury who deserves him--and he has been here a whole year, and has fitted up his house so comfortably, that it would be a shame to have him single any longer--and I thought when he was joining their hands to-day, he looked so very much as if he would like to have the same kind office done for him! I think very well of Mr. Elton, and this is the only way I have of doing him a service.\"\n\n\"Mr. Elton is a very pretty young man, to be sure, and a very good young man, and I have a great regard for him. But if you want to shew him any attention, my dear, ask him to come and dine with us some day. That will be a much better thing. I dare say Mr. Knightley will be so kind as to meet him.\"\n\n\"With a great deal of pleasure, sir, at any time,\" said Mr. Knightley, laughing, \"and I agree with you entirely, that it will be a much better thing. Invite him to",
-    "published": 1815,
-    "pages": 380,
-    "downloads": 306554
-  },
-  {
-    "rank": "2",
     "title": "Healing Her Heart",
     "authors": "Laura Scott",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/LauraScott_HealingHerHeart_2500.jpg",
@@ -27,7 +13,7 @@
     "downloads": 264941
   },
   {
-    "rank": "3",
+    "rank": "2",
     "title": "The Unveiling",
     "authors": "Tamara Leigh",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/49.jpg",
@@ -36,7 +22,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "4",
+    "rank": "3",
     "title": "Le Morte D'Arthur, vol 1",
     "authors": "Sir Malory Thomas",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4691.jpg",
@@ -45,16 +31,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "5",
-    "title": "Persuasion",
-    "authors": "Jane Austen",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-698.jpg",
-    "source_url": "https://manybooks.net/titles/austenjaetext94persu11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "6",
+    "rank": "4",
     "title": "Don Quixote",
     "authors": "Miguel de Cervantes Saavedra",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-1621.jpg",
@@ -63,7 +40,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "7",
+    "rank": "5",
     "title": "Taking Chances",
     "authors": "Ann Omasta",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/44.jpg",
@@ -72,16 +49,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "8",
-    "title": "Jane Eyre",
-    "authors": "Charlotte Brontë",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-1239.jpg",
-    "source_url": "https://manybooks.net/titles/brontechetext98janey11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "9",
+    "rank": "6",
     "title": "The Demon Girl",
     "authors": "Penelope Fletcher",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-29439.jpg",
@@ -90,16 +58,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "10",
-    "title": "Anna Karenina",
-    "authors": "graf Tolstoy Leo",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-6931.jpg",
-    "source_url": "https://manybooks.net/titles/tolstoyletext98nkrnn11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "11",
+    "rank": "7",
     "title": "'Tween Snow and Fire",
     "authors": "Bertram Mitford",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28227.jpg",
@@ -108,7 +67,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "12",
+    "rank": "8",
     "title": "Mademoiselle At Arms",
     "authors": "Elizabeth Bailey",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51.jpg",
@@ -117,7 +76,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "13",
+    "rank": "9",
     "title": "Fast as the Wind",
     "authors": "Nat Gould",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-35618.jpg",
@@ -126,16 +85,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "14",
-    "title": "Anthem",
-    "authors": "Ayn Rand",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5832.jpg",
-    "source_url": "https://manybooks.net/titles/randaynetext98anthm10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "15",
+    "rank": "10",
     "title": "All For Love",
     "authors": "John Dryden",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2332.jpg",
@@ -144,7 +94,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "16",
+    "rank": "11",
     "title": "'Smiles'",
     "authors": "Eliot H. Robinson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-17894.jpg",
@@ -153,7 +103,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "17",
+    "rank": "12",
     "title": "The After House",
     "authors": "Mary Roberts Rinehart",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-5924.jpg",
@@ -162,7 +112,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "18",
+    "rank": "13",
     "title": "Beauty and the Beast",
     "authors": "Anonymous",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15431.jpg",
@@ -171,7 +121,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "14",
     "title": "North and South",
     "authors": "Elizabeth Gaskell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2819.jpg",
@@ -180,7 +130,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "15",
     "title": "Jennie Gerhardt",
     "authors": "Theodore Dreiser",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24313.jpg",
@@ -189,7 +139,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "16",
     "title": "Daddy-Long-Legs",
     "authors": "Jean Webster",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7313.jpg",
@@ -198,7 +148,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "17",
     "title": "Hope In Cripple Creek",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
@@ -207,7 +157,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "18",
     "title": "Sea Of Dreams",
     "authors": "DA Henneman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
@@ -216,7 +166,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "19",
     "title": "Breeze Spells and Bridegrooms",
     "authors": "Sarah Wallace and S.O. Callahan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
@@ -225,7 +175,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "20",
     "title": "The Billionaire’s Secret Heart",
     "authors": "Ivy Layne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
@@ -234,7 +184,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "21",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
@@ -243,7 +193,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "22",
     "title": "the moment we met was a lie - Volume 1",
     "authors": "Kari Wiethop",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71i5Q9aL07L._SL1500_.jpg",
@@ -252,7 +202,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "23",
     "title": "Dreams for Stones",
     "authors": "Ann Warner",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/719xUgn2vNL._SL1500_.jpg",
@@ -261,7 +211,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "24",
     "title": "Claiming Her Forever",
     "authors": "Alexis Winter",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81udF61wBbL._SL1500__20_281_29.jpg",
@@ -270,7 +220,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "25",
     "title": "My Heart Wants",
     "authors": "Mark Heckler",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Screenshot_202025-06-17_20at_2012.56.37.png",
@@ -279,7 +229,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "26",
     "title": "The Necklace - The Dusky Club, June 1962",
     "authors": "Linda. S. Rice",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71S_2BFFdhWpL._SL1280_.jpg",
@@ -288,7 +238,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "27",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/AConvenientRisk_Huge.jpg",
@@ -297,7 +247,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "33",
+    "rank": "28",
     "title": "Luck and Love in 1902",
     "authors": "Jody Gorran",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81vHxrusMQL._SL1500_.jpg",
