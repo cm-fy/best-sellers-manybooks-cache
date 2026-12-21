@@ -1,163 +1,19 @@
 [
   {
     "rank": "1",
-    "title": "Healing Her Heart",
-    "authors": "Laura Scott",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/LauraScott_HealingHerHeart_2500.jpg",
-    "source_url": "https://manybooks.net/titles/scottlauraother16healingherheart.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "Dr. Gabe Allen has a rule about dating colleagues but when he meets ER nurse Larissa Brockman he's tempted to break his vow. Larissa's faith draws him back to the church he'd left behind, but when their lives are on the line Gabe discovers that Larissa is the one who needs to learn about the true meaning of forgiveness. And only Gabe can help heal her heart.",
-    "published": 2013,
-    "pages": 57,
-    "downloads": 264941
-  },
-  {
-    "rank": "2",
-    "title": "The Unveiling",
-    "authors": "Tamara Leigh",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/49.jpg",
-    "source_url": "https://manybooks.net/titles/leightother16theunveiling.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "3",
-    "title": "Le Morte D'Arthur, vol 1",
-    "authors": "Sir Malory Thomas",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4691.jpg",
-    "source_url": "https://manybooks.net/titles/malorythetext981mart10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "4",
-    "title": "Don Quixote",
-    "authors": "Miguel de Cervantes Saavedra",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-1621.jpg",
-    "source_url": "https://manybooks.net/titles/cervantesetext971donq10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
-    "title": "Taking Chances",
-    "authors": "Ann Omasta",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/44.jpg",
-    "source_url": "https://manybooks.net/titles/omastaaother15takingchances.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "6",
-    "title": "The Demon Girl",
-    "authors": "Penelope Fletcher",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-29439.jpg",
-    "source_url": "https://manybooks.net/titles/fletcherpother10demon_girl.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
-    "title": "'Tween Snow and Fire",
-    "authors": "Bertram Mitford",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28227.jpg",
-    "source_url": "https://manybooks.net/titles/mitfordb3289632896.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "8",
-    "title": "Mademoiselle At Arms",
-    "authors": "Elizabeth Bailey",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51.jpg",
-    "source_url": "https://manybooks.net/titles/baileyeother16mademoiselleatarms.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "9",
-    "title": "Fast as the Wind",
-    "authors": "Nat Gould",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-35618.jpg",
-    "source_url": "https://manybooks.net/titles/gouldn3561835618.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "10",
-    "title": "All For Love",
-    "authors": "John Dryden",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2332.jpg",
-    "source_url": "https://manybooks.net/titles/drydenjoetext00al4lv10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "11",
-    "title": "'Smiles'",
-    "authors": "Eliot H. Robinson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-17894.jpg",
-    "source_url": "https://manybooks.net/titles/robinsoneh2228722287-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "12",
-    "title": "The After House",
-    "authors": "Mary Roberts Rinehart",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-5924.jpg",
-    "source_url": "https://manybooks.net/titles/rinehartetext00ftrhs10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "13",
-    "title": "Beauty and the Beast",
-    "authors": "Anonymous",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15431.jpg",
-    "source_url": "https://manybooks.net/titles/anon1996719967-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "14",
-    "title": "North and South",
-    "authors": "Elizabeth Gaskell",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2819.jpg",
-    "source_url": "https://manybooks.net/titles/gaskelleetext03ecgns10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "15",
-    "title": "Jennie Gerhardt",
-    "authors": "Theodore Dreiser",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24313.jpg",
-    "source_url": "https://manybooks.net/titles/dreisert2898828988.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
-    "title": "Daddy-Long-Legs",
-    "authors": "Jean Webster",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-7313.jpg",
-    "source_url": "https://manybooks.net/titles/websterjeanetext94dlleg10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "17",
     "title": "Hope In Cripple Creek",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
     "source_url": "https://manybooks.net/titles/hope-in-cripple-creek",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "Tragedy strikes Katherine Matthews and the small town of Cripple Creek, Colorado. An epidemic teams her with an old enemy, Wyatt Sullivan, the town’s doctor. In the midst of desperation and death, Katherine has decisions to make. But she has no idea to what extent they will affect her daily life and livelihood. The town is turned upside-down when the gold miners go on strike. The owners bring in outside reinforcements, ready to break the resolve of the Western Federation of Miners. Everything in an upheaval, Katherine faces a crisis of faith and hard choices. Will life ever be normal again? Recommended Reading Order Hope in Cripple Creek Christmas in Cripple Creek Faith in Cripple Creek Prequels - can be read before, between, or after the others Leaving Waverly Leaving Stoneybrook",
+    "published": 2020,
+    "pages": 326,
+    "downloads": 260
   },
   {
-    "rank": "18",
+    "rank": "2",
     "title": "Sea Of Dreams",
     "authors": "DA Henneman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
@@ -166,7 +22,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "19",
+    "rank": "3",
     "title": "Breeze Spells and Bridegrooms",
     "authors": "Sarah Wallace and S.O. Callahan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
@@ -175,7 +31,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "20",
+    "rank": "4",
     "title": "The Billionaire’s Secret Heart",
     "authors": "Ivy Layne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
@@ -184,7 +40,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "21",
+    "rank": "5",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",
@@ -193,7 +49,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "6",
     "title": "the moment we met was a lie - Volume 1",
     "authors": "Kari Wiethop",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71i5Q9aL07L._SL1500_.jpg",
@@ -202,7 +58,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "7",
     "title": "Dreams for Stones",
     "authors": "Ann Warner",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/719xUgn2vNL._SL1500_.jpg",
@@ -211,7 +67,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "8",
     "title": "Claiming Her Forever",
     "authors": "Alexis Winter",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81udF61wBbL._SL1500__20_281_29.jpg",
@@ -220,7 +76,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "9",
     "title": "My Heart Wants",
     "authors": "Mark Heckler",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Screenshot_202025-06-17_20at_2012.56.37.png",
@@ -229,7 +85,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "10",
     "title": "The Necklace - The Dusky Club, June 1962",
     "authors": "Linda. S. Rice",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71S_2BFFdhWpL._SL1280_.jpg",
@@ -238,7 +94,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "11",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/AConvenientRisk_Huge.jpg",
@@ -247,7 +103,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "12",
     "title": "Luck and Love in 1902",
     "authors": "Jody Gorran",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81vHxrusMQL._SL1500_.jpg",

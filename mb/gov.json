@@ -1,240 +1,18 @@
 [
   {
     "rank": "1",
-    "title": "The 2008 CIA World Factbook",
-    "authors": "United States. Central Intelligence Agency",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24527.jpg",
-    "source_url": "https://manybooks.net/titles/uscia2923329233-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "blurb": "In addition to the regular information updates, The World Factbook 2008 features several new additions. In the Geography category, two new fields focus on the increasingly vital resource of water: \"Total renewable water resources\" and \"Freshwater withdrawal.\"",
-    "excerpt": "estimates, and changes the relative sizes of many of the world's economies.\n\nConcise descriptions of the major religions mentioned in the Factbook have been added to the Notes and Definitions. France 's redesignation of some of its overseas possessions caused the five former Indian Ocean island possessions making up Iles Eparses to be incorporated into the French Southern and Antarctic Lands, while two new Caribbean entities, St. Barthelemy and St. Martin, were created.\n\nRevision of some individual country maps, first introduced in the 2001 edition, is continued in this edition. The revised maps include elevation extremes and a partial geographic grid. Several regional maps have also been updated to reflect boundary changes and place name spelling changes.\n\nAbbreviations: This information is included in Appendix A: Abbreviations, which includes all abbreviations and acronyms used in the Factbook, with their expansions.\n\nAcronyms: An acronym is an abbreviation coined from the initial letter of each",
-    "published": 2008,
-    "pages": 1,
-    "downloads": 41388
-  },
-  {
-    "rank": "2",
-    "title": "The 2007 CIA World Factbook",
-    "authors": "United States. Central Intelligence Agency",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-22730.jpg",
-    "source_url": "https://manybooks.net/titles/uscia2734827348.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "excerpt": "re in the health sector. The age structure can also be used to help predict potential political issues. For example, the rapid growth of a young adult population unable to find employment can lead to unrest.\n\nAgriculture - products: This entry is an ordered listing of major crops and products starting with the most important.\n\nAirports: This entry gives the total number of airports or airfields recognizable from the air. The runway(s) may be paved (concrete or asphalt surfaces) or unpaved (grass, earth, sand, or gravel surfaces) but may include closed or abandoned installations. Airports or airfields that are no longer recognizable (overgrown, no facilities, etc.) are not included. Note that not all airports have accomodations for refueling, maintenance, or air traffic control.\n\nAirports - with paved runways: This entry gives the total number of airports with paved runways (concrete or asphalt surfaces) by length. For airports with more than one runway, only the longest runway is included according t",
-    "published": 2007,
-    "pages": 1,
-    "downloads": 9906
-  },
-  {
-    "rank": "3",
-    "title": "The 2002 CIA World Factbook",
-    "authors": "United States. Central Intelligence Agency",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-7104.jpg",
-    "source_url": "https://manybooks.net/titles/usciaetext04world02.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "4",
-    "title": "CIA Machinations in Chile in 1970",
-    "authors": "Kristian C. Gustafson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13356.jpg",
-    "source_url": "https://manybooks.net/titles/gustafsonkother06cia_machinations.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
-    "title": "The Declaration of Independence of The United States o…",
-    "authors": "Thomas Jefferson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-10967.jpg",
-    "source_url": "https://manybooks.net/titles/americau1678016780-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "6",
-    "title": "The 2004 CIA World Factbook",
-    "authors": "United States. Central Intelligence Agency",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-22905.jpg",
-    "source_url": "https://manybooks.net/titles/uscia2755927559.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
-    "title": "In Time of Emergency",
-    "authors": "United States. Office of Civil Defense",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-9733.jpg",
-    "source_url": "https://manybooks.net/titles/defensed15151515815158.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "8",
-    "title": "Troika",
-    "authors": "Hersch L. Zitt",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-16492.jpg",
-    "source_url": "https://manybooks.net/titles/zitthother07troika.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "9",
-    "title": "The 2003 CIA World Factbook",
-    "authors": "United States. Central Intelligence Agency",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-22902.jpg",
-    "source_url": "https://manybooks.net/titles/uscia2755827558.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "10",
-    "title": "Archeological Investigations",
-    "authors": "Gerard Fowke",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14442.jpg",
-    "source_url": "https://manybooks.net/titles/fowkeg1893118931-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "11",
-    "title": "National Strategy for Combating Terrorism",
-    "authors": "U. S.",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24509.jpg",
-    "source_url": "https://manybooks.net/titles/national_security_council2918629186.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "12",
-    "title": "Project Trinity 1945-1946",
-    "authors": "Carl Maag",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14321.jpg",
-    "source_url": "https://manybooks.net/titles/maagcetext96prjtr10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "13",
-    "title": "The Earliest Electromagnetic Instruments",
-    "authors": "Robert A. Chipman",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-29250.jpg",
-    "source_url": "https://manybooks.net/titles/chipmanr3406134061-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "14",
-    "title": "National Strategy for Combating Terrorism",
-    "authors": "United States. Executive Office of the President",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-24508.jpg",
-    "source_url": "https://manybooks.net/titles/united_statese2918529185.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "15",
-    "title": "Tolkachev, A Worthy Successor to Penkovsky",
-    "authors": "Barry G. Royden",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11630.jpg",
-    "source_url": "https://manybooks.net/titles/roydenbother05tolkachev.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
-    "title": "'Return Loads' to Increase Transport Resources by Avoi…",
-    "authors": "United States. Council of National Defense. Highways Transport Committee",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-15215.jpg",
-    "source_url": "https://manybooks.net/titles/governmentu1975719757.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "17",
-    "title": "Slave Narratives, Oklahoma",
-    "authors": "Work Projects Administration",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16235.jpg",
-    "source_url": "https://manybooks.net/titles/various2078520785-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "18",
-    "title": "USAF Fact Sheet 95-03",
-    "authors": "United States. Air Force",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-21104.jpg",
-    "source_url": "https://manybooks.net/titles/usaf2567425674.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "19",
-    "title": "Slave Narratives Vol. XIV",
-    "authors": "Work Projects Administration",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14354.jpg",
-    "source_url": "https://manybooks.net/titles/various1891218912-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "20",
-    "title": "The House Fly and How to Suppress It",
-    "authors": "Leland Ossian Howard / Fred Corry Bishopp",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-12889.jpg",
-    "source_url": "https://manybooks.net/titles/bishopf1805018050-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "21",
-    "title": "Animal Carvings from Mounds of the Mississippi Valley",
-    "authors": "Henry W. Henshaw",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13408.jpg",
-    "source_url": "https://manybooks.net/titles/henshawh1818418184-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "22",
-    "title": "An Assessment of the Consequences and Preparations for…",
-    "authors": "United States. Federal Emergency Management Agency",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13858.jpg",
-    "source_url": "https://manybooks.net/titles/various1852718527-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "23",
-    "title": "Integration of the Armed Forces",
-    "authors": "Morris J. MacGregor",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16062.jpg",
-    "source_url": "https://manybooks.net/titles/macgregorm2058720587-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "24",
-    "title": "A Treatise of Witchcraft",
-    "authors": "Alexander Roberts",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-12043.jpg",
-    "source_url": "https://manybooks.net/titles/robertsa1720917209-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "25",
     "title": "The Paladin Chronicles",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
     "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "Mega book bundle. Over 1700 pages (600,000 words) of Epic Fantasy, adventure, love, some historical fantasy and a light sprinkling of humour. All set in ancient times and exotic locations. The story begins with Hakeem, a mercenary from the desert city of Karsh (in what is now Syria). Growing up in a monastery, all he ever wanted was to become a religious monk. He can’t understand why he was refused by the Grand Abbot, whom he loved like a father. The old man told him he was destined to become something called a 'paladin'. Broken hearted and penniless, he runs away making a long journey to join the desert mercenaries fighting in the Greek colonies on the western coast of Turkey. Paladins were very rare , and the Shayvist monks believed they were sent by their God, each with a great task. The old Abbot didn't know that a second child had already been 'sent' but what possible task would require two paladins? After fighting in a war in Greek Turkey, Hakeem rises to the level of a senior commander and is summoned home by the new Grand Abbot of his people. Little does he realise, then, that he will soon be caught up in events that were prophesied two thousands years before. The once mighty Elves are fading.They have lost almost all their magic. Their numbers are shrinking. They no longer live longer than humans and each year they have fewer and fewer children. Their final destruction has been foretold and now the time is all but upon them. They are destined to face barbarian hordes greater than the time of the Aryans accompanied by an ancient sorcerer who can command a demon army. There seems little hope that it wont overwhelm them completely and destroy them without a trace. Only through an ancient prophecy can they be saved. Hakeem, an Elvish Princess and their adopted daughter join to flee assassins and begin the search for a way to save the Elves. Readers Favorites Reviews: “Historical fantasy really doesn't get better than this” “first-rate … truly memorable” \"A brilliant job of writing ... merges elves into Greek mythology and creates strong and fascinating characters.",
+    "published": 2023,
+    "pages": 2337
   },
   {
-    "rank": "26",
+    "rank": "2",
     "title": "The Meaning of Androsia",
     "authors": "Eric Bush",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71ptosLYoRL._SL1360_.jpg",
@@ -243,7 +21,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "3",
     "title": "Hope In Cripple Creek",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
@@ -252,7 +30,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "4",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
@@ -261,7 +39,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "5",
     "title": "Echoes Rising",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61ukauOWE-L._SL1500__0.jpg",
@@ -270,7 +48,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "6",
     "title": "The Ranch went Quiet",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover_md.jpg",
@@ -279,7 +57,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "7",
     "title": "Sea Of Dreams",
     "authors": "DA Henneman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
@@ -288,7 +66,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "8",
     "title": "Breeze Spells and Bridegrooms",
     "authors": "Sarah Wallace and S.O. Callahan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
@@ -297,7 +75,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "33",
+    "rank": "9",
     "title": "The Elephant in the Ivy",
     "authors": "Alexander Greengaard",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/9154AjFyUfL._SL1500_.jpg",
@@ -306,7 +84,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "34",
+    "rank": "10",
     "title": "Sam Says NO!",
     "authors": "Dean R Giles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81iVW7uMLUL._SL1500_.jpg",
@@ -315,7 +93,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "35",
+    "rank": "11",
     "title": "The Billionaire’s Secret Heart",
     "authors": "Ivy Layne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
@@ -324,7 +102,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "36",
+    "rank": "12",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",

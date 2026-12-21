@@ -1,190 +1,19 @@
 [
   {
     "rank": "1",
-    "title": "'Tween Snow and Fire",
-    "authors": "Bertram Mitford",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28227.jpg",
-    "source_url": "https://manybooks.net/titles/mitfordb3289632896.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "excerpt": "me here as I stand. Shoot again, Umlilwane--shoot again, if you dare.\n\nHau\n\n! Hear my `word.' You have slain my dog--my white hunting dog, the last of his breed--who can outrun every other hunting dog in the land, even as the wind outstrippeth the crawling ox-wagon, and you have shed my blood, the blood of a chief. You had better first have cut off your right hand,\n\nfor it is better to lose a hand than one's mind\n\n. This is my `word,' Umlilwane--bear it in memory,\n\nfor you have struck a chief\n\n--a man of the House of Gcaleka.\"\n\n[Umlilwane: \"Little Fire\"--Kafirs are fond of bestowing nicknames. This one referred to its bearer's habitually short temper.]\n\n\"Damn the House of Gcaleka, anyway,\" said Carhayes, with a sneer as the savage, having vented his denunciation, stalked scowlingly away with his compatriots. \"Look here, isidenge,\" [fool], he continued. \"This is my word. Keep clear of me, for the next time you fall foul of me I'll shoot you dead. And now, Eustace,\" turni",
-    "published": 1892,
-    "pages": 323,
-    "downloads": 90733
-  },
-  {
-    "rank": "2",
-    "title": "Noli Me Tangere",
-    "authors": "José Rizal",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15687.jpg",
-    "source_url": "https://manybooks.net/titles/rizaljos2022820228-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "3",
-    "title": "Autobiography of Benjamin Franklin",
-    "authors": "Benjamin Franklin",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-15662.jpg",
-    "source_url": "https://manybooks.net/titles/franklinben2020320203-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "4",
-    "title": "The Origin of the Family Private Property and the State",
-    "authors": "Frederick Engels",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-28410.jpg",
-    "source_url": "https://manybooks.net/titles/engelsf3311133111-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
-    "title": "A Brief History of the Internet",
-    "authors": "Maxwell Fuller / Michael Hart",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3300.jpg",
-    "source_url": "https://manybooks.net/titles/hartmichetext95bhoti01.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "6",
-    "title": "A History of China",
-    "authors": "Wolfram Eberhard",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-8235.jpg",
-    "source_url": "https://manybooks.net/titles/eberhardw11361136711367-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
-    "title": "Ten Days That Shook the World",
-    "authors": "John Reed",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-5859.jpg",
-    "source_url": "https://manybooks.net/titles/reedjohnetext0210daz10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "8",
-    "title": "Hymns and Hymnwriters of Denmark",
-    "authors": "Jens Christian Aaberg",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24959.jpg",
-    "source_url": "https://manybooks.net/titles/aabergj2966629666-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "9",
-    "title": "The Rights of Man",
-    "authors": "Thomas Paine",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5424.jpg",
-    "source_url": "https://manybooks.net/titles/painethoetext03twtp210.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "10",
-    "title": "'A Comedy of Errors' in Seven Acts",
-    "authors": "Spokeshave",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16490.jpg",
-    "source_url": "https://manybooks.net/titles/spokeshave2098920989-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "11",
-    "title": "The River War",
-    "authors": "Winston Churchill",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1722.jpg",
-    "source_url": "https://manybooks.net/titles/churchillwsetext048rivr10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "12",
-    "title": "Alexander the Great",
-    "authors": "Jacob Abbott",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-25970.jpg",
-    "source_url": "https://manybooks.net/titles/abbottjac3062430624-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "13",
-    "title": "Anne of the Island",
-    "authors": "Lucy Maud Montgomery",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-5037.jpg",
-    "source_url": "https://manybooks.net/titles/montgomeetext93iland10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "14",
-    "title": "The Decameron of Giovanni Boccaccio",
-    "authors": "Giovanni Boccaccio",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-19242.jpg",
-    "source_url": "https://manybooks.net/titles/boccacci2370023700-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "15",
-    "title": "Abraham Lincoln",
-    "authors": "Thomas Mears Eddy",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-13884.jpg",
-    "source_url": "https://manybooks.net/titles/eddyr1854018540.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
-    "title": "Hackers, Heroes of the Computer Revolution",
-    "authors": "Steven Levy",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-4377.jpg",
-    "source_url": "https://manybooks.net/titles/levystevetext96hckrs10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "17",
-    "title": "The Antiquities of the Jews",
-    "authors": "Flavius Josephus",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4043.jpg",
-    "source_url": "https://manybooks.net/titles/josephusetext01taofj10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "18",
-    "title": "...After a Few Words...",
-    "authors": "Randall Garrett",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-19464.jpg",
-    "source_url": "https://manybooks.net/titles/garrettgr2396023960-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "19",
-    "title": "The Age of Invention",
-    "authors": "Holland Thompson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6903.jpg",
-    "source_url": "https://manybooks.net/titles/thompsonholetext01nvent10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "20",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
     "source_url": "https://manybooks.net/titles/grandfathers-pigments",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "The face opens its eyes before he finishes painting them. Milan, 1497. Leonardo da Vinci has spent fourteen months unable to finish the face of Judas in The Last Supper. The plaster keeps moving. The pigment dries wrong. And something on the other side of the wall is learning to use his own voice. Then a locked wooden box arrives from Vinci, sealed thirty years ago by his grandfather Antonio, the man the family called mad. Inside: seven pots of pigment that should not exist, a half-finished portrait of a woman with the wrong smile, and a journal that explains why every keeper before him is dead. She has been waiting in the dark far longer than he has been alive. She has read his notebooks. She is offering to finish his masterpiece. A Renaissance supernatural thriller with the historical depth of Dan Brown, the literary horror of Mexican Gothic, and the slow dread of Susanna Clarke's Piranesi. The prequel to THE MONA LISA CAGE, Book One of The Painted Souls. Read this first.",
+    "published": 2026,
+    "pages": 112,
+    "downloads": 116
   },
   {
-    "rank": "21",
+    "rank": "2",
     "title": "Luck and Love in 1902",
     "authors": "Jody Gorran",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81vHxrusMQL._SL1500_.jpg",
@@ -193,7 +22,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "22",
+    "rank": "3",
     "title": "No Room For Regret",
     "authors": "Janeen Ann O'Connell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81hak1VUzmL._SL1500_.jpg",
@@ -202,7 +31,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "23",
+    "rank": "4",
     "title": "The Legend Is Born",
     "authors": "Gerald Knight",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51afeKdygtL.jpg",
@@ -211,7 +40,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "5",
     "title": "The Making of a Matchmaker",
     "authors": "Tess Thompson",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51BWlPvGsHL.jpg",
@@ -220,7 +49,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "6",
     "title": "Olivia, Mourning",
     "authors": "Yael Politis",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/A1HwyYcs8uL._SL1500_.jpg",
@@ -229,7 +58,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "7",
     "title": "Infinity: The Fifth Bride of Pharaoh",
     "authors": "Catalina DuBois",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/2a_20swap_0.jpg",
@@ -238,7 +67,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "8",
     "title": "High Plains Holiday",
     "authors": "Simone Beaudelaire",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/514cFos_2BVZL.jpeg",
@@ -247,7 +76,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "9",
     "title": "If Not For The Knight",
     "authors": "Debbie Boek",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41urtL1-cFL.jpeg",
@@ -256,7 +85,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "10",
     "title": "From Across the Room",
     "authors": "Gina L. Mulligan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/fromacrosstheroom.jpg",
@@ -265,7 +94,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "11",
     "title": "Mail Order Bride: Westward Winds",
     "authors": "Linda Bridey",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/mail.jpg",
@@ -274,7 +103,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "12",
     "title": "A Queen's Spy",
     "authors": "Sam Burnell",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/queen.jpg",

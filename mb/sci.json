@@ -1,216 +1,18 @@
 [
   {
     "rank": "1",
-    "title": "ABC's of Science",
-    "authors": "Charles Oliver",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-5349.jpg",
-    "source_url": "https://manybooks.net/titles/oliverchetext98abcos10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "excerpt": "unt of vapor for animals and vegetables to flourish.\n\n5. Venus has the brightest lustre of our planets which is caused from enormous amount of vapor. It is carried over its orbit at about 67,000,000 miles from the sun, which requires 224 7/10 days to complete its course. Rotates once every 23 hours and 21 minutes. Diameter, 7,700 miles.\n\n6. The earth is carried over its orbit; main distance being 93,000,000 miles from the sun, which requires one year to complete its course, which is 680,000,000 miles:\n\nMILES Earth's diameter 8,000 Greater or equatorial 7,925 Less or polar 7,899 Difference on comparison 26\n\nThe earth rotates once every 23 hours, 56 minutes, and 4 seconds; has one satellite, which is carried over its orbit at a distance of 238,850 miles from the earth. Its diameter is 2,160 miles. The moon completes its orbit in 29 days, 12 hours, 44 minutes, and 2 seconds. Its currents touch the earth and cause the tide; also affects some plants of the phenomena verita; these plants are",
-    "pages": 25,
-    "downloads": 68635
-  },
-  {
-    "rank": "2",
-    "title": "Criminal Psychology",
-    "authors": "Hans Gross",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3055.jpg",
-    "source_url": "https://manybooks.net/titles/grosshanetext98crmsy10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "3",
-    "title": "Amusements in Mathematics",
-    "authors": "Henry Ernest Dudeney",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11606.jpg",
-    "source_url": "https://manybooks.net/titles/dudeneyh1671316713-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "4",
-    "title": "An Elementary Study of Chemistry",
-    "authors": "William McPherson / William Edwards Henderson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-16317.jpg",
-    "source_url": "https://manybooks.net/titles/hendersonw2084820848-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
-    "title": "The Chemistry of Food and Nutrition",
-    "authors": "A. W. Duncan",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-9895.jpg",
-    "source_url": "https://manybooks.net/titles/duncana15231523715237-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "6",
-    "title": "The Age of Invention",
-    "authors": "Holland Thompson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-6903.jpg",
-    "source_url": "https://manybooks.net/titles/thompsonholetext01nvent10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
-    "title": "Popular scientific lectures",
-    "authors": "Ernst Mach",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-31480.jpg",
-    "source_url": "https://manybooks.net/titles/mach3950839508-0.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "8",
-    "title": "Alcohol: A Dangerous and Unnecessary Medicine, How and…",
-    "authors": "Martha Meir Allen",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-22237.jpg",
-    "source_url": "https://manybooks.net/titles/allenmm2677426774-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "9",
-    "title": "The Autobiography of Charles Darwin",
-    "authors": "Charles Darwin",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2025.jpg",
-    "source_url": "https://manybooks.net/titles/darwinchetext99adrwn10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "10",
-    "title": "The Einstein Theory of Relativity",
-    "authors": "H. A. Lorentz",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-8227.jpg",
-    "source_url": "https://manybooks.net/titles/lorentzh11331133511335.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "11",
-    "title": "Aesthetic as Science of Expression and General Linguis…",
-    "authors": "Benedetto Croce",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-54618.jpg",
-    "source_url": "https://manybooks.net/titles/crocebenetext058asth10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "12",
-    "title": "Diet and Health",
-    "authors": "Lulu Hunt Peters",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-9634.jpg",
-    "source_url": "https://manybooks.net/titles/petersl15061506915069-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "13",
-    "title": "The Descent of Man",
-    "authors": "Charles Darwin",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2026.jpg",
-    "source_url": "https://manybooks.net/titles/darwinchetext00dscmn10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "14",
-    "title": "Decline of Science in England",
-    "authors": "Charles Babbage",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-707.jpg",
-    "source_url": "https://manybooks.net/titles/babbagecetext98dosie10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "15",
-    "title": "General Science",
-    "authors": "Bertha May Clark",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11537.jpg",
-    "source_url": "https://manybooks.net/titles/clarkb1659316593-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
-    "title": "The Expression of Emotion in Man and Animals",
-    "authors": "Charles Darwin",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-2029.jpg",
-    "source_url": "https://manybooks.net/titles/darwinchetext98eemaa10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "17",
-    "title": "Anthropology",
-    "authors": "Robert Ranulph Marett",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-11914.jpg",
-    "source_url": "https://manybooks.net/titles/marettr1728017280.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "18",
-    "title": "Disease and Its Causes",
-    "authors": "William Thomas Councilman",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-9957.jpg",
-    "source_url": "https://manybooks.net/titles/councilmanw15281528315283-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "19",
-    "title": "Aids to Forensic Medicine and Toxicology",
-    "authors": "W. G. Aitchison Robertson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-14650.jpg",
-    "source_url": "https://manybooks.net/titles/robertsonw1901919019-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "20",
-    "title": "An Elementary Study of Insects",
-    "authors": "Leonard Haseman",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18983.jpg",
-    "source_url": "https://manybooks.net/titles/hasemanl2343423434-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "21",
-    "title": "Famous Men of Science",
-    "authors": "Sarah Knowles Bolton",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-30716.jpg",
-    "source_url": "https://manybooks.net/titles/boltons3548935489.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "22",
-    "title": "The Standard Electrical Dictionary",
-    "authors": "T. O'Conor Sloane",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-21989.jpg",
-    "source_url": "https://manybooks.net/titles/slonet2653526535-0.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "23",
     "title": "The Paladin Chronicles",
     "authors": "—",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91vHK3us6jL._SL1500_.jpg",
     "source_url": "https://manybooks.net/titles/the-paladin-chronicles",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "Mega book bundle. Over 1700 pages (600,000 words) of Epic Fantasy, adventure, love, some historical fantasy and a light sprinkling of humour. All set in ancient times and exotic locations. The story begins with Hakeem, a mercenary from the desert city of Karsh (in what is now Syria). Growing up in a monastery, all he ever wanted was to become a religious monk. He can’t understand why he was refused by the Grand Abbot, whom he loved like a father. The old man told him he was destined to become something called a 'paladin'. Broken hearted and penniless, he runs away making a long journey to join the desert mercenaries fighting in the Greek colonies on the western coast of Turkey. Paladins were very rare , and the Shayvist monks believed they were sent by their God, each with a great task. The old Abbot didn't know that a second child had already been 'sent' but what possible task would require two paladins? After fighting in a war in Greek Turkey, Hakeem rises to the level of a senior commander and is summoned home by the new Grand Abbot of his people. Little does he realise, then, that he will soon be caught up in events that were prophesied two thousands years before. The once mighty Elves are fading.They have lost almost all their magic. Their numbers are shrinking. They no longer live longer than humans and each year they have fewer and fewer children. Their final destruction has been foretold and now the time is all but upon them. They are destined to face barbarian hordes greater than the time of the Aryans accompanied by an ancient sorcerer who can command a demon army. There seems little hope that it wont overwhelm them completely and destroy them without a trace. Only through an ancient prophecy can they be saved. Hakeem, an Elvish Princess and their adopted daughter join to flee assassins and begin the search for a way to save the Elves. Readers Favorites Reviews: “Historical fantasy really doesn't get better than this” “first-rate … truly memorable” \"A brilliant job of writing ... merges elves into Greek mythology and creates strong and fascinating characters.",
+    "published": 2023,
+    "pages": 2337
   },
   {
-    "rank": "24",
+    "rank": "2",
     "title": "The Meaning of Androsia",
     "authors": "Eric Bush",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71ptosLYoRL._SL1360_.jpg",
@@ -219,7 +21,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "25",
+    "rank": "3",
     "title": "Hope In Cripple Creek",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81l4_2BCj1-lL._SL1500_.jpg",
@@ -228,7 +30,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "26",
+    "rank": "4",
     "title": "Grandfather's Pigments",
     "authors": "Leo Di Lux",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/91usobRecxL._SL1500_.jpg",
@@ -237,7 +39,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "27",
+    "rank": "5",
     "title": "Echoes Rising",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61ukauOWE-L._SL1500__0.jpg",
@@ -246,7 +48,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "28",
+    "rank": "6",
     "title": "The Ranch went Quiet",
     "authors": "Sandra Boyle",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover_md.jpg",
@@ -255,7 +57,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "29",
+    "rank": "7",
     "title": "Sea Of Dreams",
     "authors": "DA Henneman",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/61sNPQbb8kL._SL1350_.jpg",
@@ -264,7 +66,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "30",
+    "rank": "8",
     "title": "Breeze Spells and Bridegrooms",
     "authors": "Sarah Wallace and S.O. Callahan",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/716QPT19odL._SL1500_.jpg",
@@ -273,7 +75,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "31",
+    "rank": "9",
     "title": "The Elephant in the Ivy",
     "authors": "Alexander Greengaard",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/9154AjFyUfL._SL1500_.jpg",
@@ -282,7 +84,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "32",
+    "rank": "10",
     "title": "Sam Says NO!",
     "authors": "Dean R Giles",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/81iVW7uMLUL._SL1500_.jpg",
@@ -291,7 +93,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "33",
+    "rank": "11",
     "title": "The Billionaire’s Secret Heart",
     "authors": "Ivy Layne",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/71sVXwszHJL._SL1500_.jpg",
@@ -300,7 +102,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "34",
+    "rank": "12",
     "title": "A Convenient Risk",
     "authors": "Sara R Turnquist",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/51XwEhjwGpL._SY445_SX342_.jpg",

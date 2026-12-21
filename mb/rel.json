@@ -1,207 +1,19 @@
 [
   {
     "rank": "1",
-    "title": "Samlede Værker, Tredie Bind",
-    "authors": "Jeppe Aakjær",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/Group.png",
-    "source_url": "https://manybooks.net/titles/aakjaerj3972239722-h.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB",
-    "published": 1918,
-    "pages": 356,
-    "downloads": 185770
-  },
-  {
-    "rank": "2",
-    "title": "The Age of Reason",
-    "authors": "D. J. Medley",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-5421.jpg",
-    "source_url": "https://manybooks.net/titles/painethoetext03twtp410.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "3",
-    "title": "Siddhartha",
-    "authors": "Herman Hesse",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3520.jpg",
-    "source_url": "https://manybooks.net/titles/hesseheretext01siddh10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "4",
-    "title": "The Pilgrim's Progress",
-    "authors": "John Bunyan",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-1338.jpg",
-    "source_url": "https://manybooks.net/titles/bunyanjoetext94plgrm11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "5",
-    "title": "The Bible",
-    "authors": "Anonymous",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-44.jpg",
-    "source_url": "https://manybooks.net/titles/anonetext90kjv10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "6",
-    "title": "The Bishop's Apron",
-    "authors": "W. Somerset Maugham",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-47523.jpg",
-    "source_url": "https://manybooks.net/titles/maughamw4752347523-h.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "7",
-    "title": "Hymns and Hymnwriters of Denmark",
-    "authors": "Jens Christian Aaberg",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-24959.jpg",
-    "source_url": "https://manybooks.net/titles/aabergj2966629666-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "8",
-    "title": "Sowing and Reaping",
-    "authors": "Dwight L. Moody",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-26126.jpg",
-    "source_url": "https://manybooks.net/titles/moodydl3076830768.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "9",
-    "title": "'Jesus Himself'",
-    "authors": "Andrew Murray",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-21459.jpg",
-    "source_url": "https://manybooks.net/titles/murraya2600326003.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "10",
-    "title": "The Antichrist",
-    "authors": "Friedrich Wilhelm Nietzsche",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-14453.jpg",
-    "source_url": "https://manybooks.net/titles/nietzsche1932219322-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "11",
-    "title": "The Imitation of Christ",
-    "authors": "Thomas À Kempis",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-4081.jpg",
-    "source_url": "https://manybooks.net/titles/kempisthetext99mcrst11.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "12",
-    "title": "Humility",
-    "authors": "Andrew Murray",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-20080.jpg",
-    "source_url": "https://manybooks.net/titles/murrayaother08Humility.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "13",
-    "title": "The Confessions of Saint Augustine",
-    "authors": "Saint Augustine",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-689.jpg",
-    "source_url": "https://manybooks.net/titles/augustinetext02tcosa10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "14",
-    "title": "The Antiquities of the Jews",
-    "authors": "Flavius Josephus",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-4043.jpg",
-    "source_url": "https://manybooks.net/titles/josephusetext01taofj10.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "15",
-    "title": "Worlds Unseen",
-    "authors": "Rachel Starr Thomson",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-28930.jpg",
-    "source_url": "https://manybooks.net/titles/thomsonrsother10worlds_unseen.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "16",
-    "title": "The King James Bible",
-    "authors": "Various Authors",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-20394.jpg",
-    "source_url": "https://manybooks.net/titles/variousother08KJV.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "17",
-    "title": "Fourteen Lessons in Yogi Philosophy and Oriental Occul…",
-    "authors": "Yogi Ramacharaka",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14900.jpg",
-    "source_url": "https://manybooks.net/titles/ramacharakayother06yogi.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "18",
-    "title": "Fox's Book of Martyrs",
-    "authors": "John Foxe",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-18015.jpg",
-    "source_url": "https://manybooks.net/titles/foxej2240022400-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "19",
-    "title": "'Me and Nobbles'",
-    "authors": "Amy le Feuvre",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-orig-17903.jpg",
-    "source_url": "https://manybooks.net/titles/feuvrea2229022290.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "20",
-    "title": "The Abiding Presence of the Holy Ghost in the Soul",
-    "authors": "Bede Jarrett",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-30068.jpg",
-    "source_url": "https://manybooks.net/titles/jarrettb3485534855-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "21",
-    "title": "Summa Theologica",
-    "authors": "Saint Thomas Aquinas",
-    "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-auto-14066.jpg",
-    "source_url": "https://manybooks.net/titles/aquinast1875518755-8.html",
-    "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
-  },
-  {
-    "rank": "22",
     "title": "Deadly Alliances",
     "authors": "Candle Sutton",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/41azwFGlKeL.jpg",
     "source_url": "https://manybooks.net/titles/deadly-alliances",
     "manybooks_download_url": "",
-    "manybooks_format": "EPUB"
+    "manybooks_format": "EPUB",
+    "blurb": "Her past is as shadowy as the criminals she hunts. US Marshal Milana Tanner doesn’t know where she came from. Abandoned as a toddler, she was adopted into a pastor’s family and raised as their own. Her brother is the sole witness to a murder… and the intended target. She’ll do whatever it takes to keep him safe from the infamous assassin hunting him, even if it means confronting the demons from her own mysterious past. It will test her training, her skills, and her faith. Now more than ever, failure is not an option. The hitman knows things he shouldn’t. As the killer closes in, she and her team fight to stay one step ahead, but he counters their moves with uncanny stealth. If someone is feeding him intel, it must be someone on her team. Who can she trust when her brother’s life is on the line? She already lost one family. She can’t lose another. But how can she stop a killer so embroiled in the shadows that he’s indistinguishable from the darkness surrounding him? Deadly Alliances is a riveting story of Christian suspense combining danger, intrigue, and the power of God to work through His people in any situation. Pick up your copy today!",
+    "published": 2015,
+    "pages": 294,
+    "downloads": 6352
   },
   {
-    "rank": "23",
+    "rank": "2",
     "title": "Breadcrumbs: A Collection of Spiritual and Philosophic…",
     "authors": "Francis J. Shaw",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/bread.jpg",
@@ -210,7 +22,7 @@
     "manybooks_format": "EPUB"
   },
   {
-    "rank": "24",
+    "rank": "3",
     "title": "Siddhartha",
     "authors": "Herman Hesse",
     "cover_url": "https://cm-fy.github.io/best-sellers-manybooks-cache/mb/covers/cover-cust-3520.jpg",
